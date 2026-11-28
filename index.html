@@ -479,9 +479,9 @@ a{color:inherit}
        </section>
 
         <section class="reconciliation-card" id="ozon110x-docs" aria-labelledby="ozon110x-title">
-           <h3 id="ozon110x-title">Семь чеков Ozon: по документам 12 525,00 ₽, оплачено 7 676,00 ₽</h3>
+           <h3 id="ozon110x-title">Девять чеков Ozon: по документам 13 873,00 ₽, оплачено 9 024,00 ₽</h3>
           <p>Суммы чеков показываем полностью. Зачёт аванса — закрытие ранее внесённой оплаты, а не новое списание. Три зачёта на 3 444 ₽ закрыли предоплату № 1112 от 4 ноября; зачёт на 1 405 ₽ закрыл предоплату № 1894 от 25 ноября.</p>
-           <div class="purchase-table-wrap" style="margin-top:12px" tabindex="0" role="region" aria-label="Семь документов Ozon">
+           <div class="purchase-table-wrap" style="margin-top:12px" tabindex="0" role="region" aria-label="Девять документов Ozon">
             <table class="purchase-table" style="min-width: 540px">
               <thead><tr><th scope="col">Дата</th><th scope="col">Чек и вид расчёта</th><th scope="col">По чеку</th><th scope="col">Новая оплата</th></tr></thead>
               <tbody>
@@ -490,10 +490,12 @@ a{color:inherit}
                 <tr><td>06.11.2026</td><td>№ 328 · Зачёт аванса<br><small>IMG_1105.png</small></td><td>409,00 ₽</td><td>0,00 ₽</td></tr>
                  <tr><td>07.11.2026</td><td>№ 3923 · Зачёт аванса<br><small>IMG_1103.png</small></td><td>1 066,00 ₽</td><td>0,00 ₽</td></tr>
                  <tr><td>25.11.2026</td><td>№ 1894 · Предоплата, полностью зачтена<br><small>IMG_1109.png</small></td><td>1 405,00 ₽</td><td>1 405,00 ₽</td></tr>
+                 <tr><td>26.11.2026</td><td>№ 688 · Предоплата, зачёт не подтверждён<br><small>IMG_1118.png · ФД 133521</small></td><td>464,00 ₽</td><td>464,00 ₽</td></tr>
+                 <tr><td>26.11.2026</td><td>№ 3057 · Предоплата, зачёт не подтверждён<br><small>IMG_1119.png · ФД 242190</small></td><td>884,00 ₽</td><td>884,00 ₽</td></tr>
                  <tr><td>26.11.2026</td><td>№ 827 · Полный расчёт зачётом предоплаты № 1894<br><small>IMG_1117.png · ФД 94371</small></td><td>1 405,00 ₽</td><td>0,00 ₽</td></tr>
                  <tr><td>Дата не видна</td><td>ФД 248546 · Предоплата<br><small>IMG_1107.png</small></td><td>2 827,00 ₽</td><td>2 827,00 ₽</td></tr>
               </tbody>
-                <tfoot><tr><th scope="row" colspan="2">Итого</th><td><strong>12 525,00 ₽</strong></td><td><strong>7 676,00 ₽</strong></td></tr></tfoot>
+                <tfoot><tr><th scope="row" colspan="2">Итого</th><td><strong>13 873,00 ₽</strong></td><td><strong>9 024,00 ₽</strong></td></tr></tfoot>
             </table>
           </div>
            <p>Зачтено из авансов: <strong>4 849,00 ₽</strong>. Дата предоплаты на 2 827 ₽ (ФД 248546) не видна, поэтому она учтена только в общем итоге.</p>
@@ -7657,6 +7659,83 @@ const importedPurchases = [
     {"product":"Доставка Подмосковье 10–20 км от МКАД","quantity":1,"unit":"услуга","unitPrice":1000,"amount":1000}
   ],
   "source": "IMG_1115.jpeg: счёт ИП Иванов № ЦБ-261 от 26.11.2026, оплата подтверждена пользователем. Учтён один итог с НДС 8 633,60 ₽: говядина 7 633,60 ₽ и доставка 1 000 ₽. Дата учёта — дата счёта; дата и способ платежа не сообщены. Получение товара не подтверждено."
+},
+{
+  "id": "c474",
+  "date": "2026-11-26",
+  "product": "Предоплата Ozon № 688 — мисо-паста и доставка",
+  "supplier": "Ozon",
+  "category": "Крупы и бакалея",
+  "price": 464,
+  "detailLevel": "undetailed",
+  "priceComparisonEligible": false,
+  "supplierKnown": true,
+  "sourceDocuments": ["IMG_1118.png"],
+  "documentKey": "ozon-prepayment-20261126-fd133521",
+  "documentNumber": "688",
+  "fiscalDocumentNumber": "133521",
+  "documentTime": "09:46",
+  "dateBasis": "fiscal_receipt",
+  "amountBasis": "fiscal_prepayment",
+  "paymentConfirmed": true,
+  "paymentStage": "prepayment",
+  "paymentMethod": "cashless",
+  "documentLines": [
+    {"product":"Мисо-паста из соевых бобов тёмная, Genso, Китай, 1 кг","quantity":1,"unitPrice":439.39,"amount":439.39},
+    {"product":"Доставка","quantity":1,"unitPrice":24.61,"amount":24.61}
+  ],
+  "source": "IMG_1118.png: чек Ozon № 688 от 26.11.2026 09:46, ФД 133521. Безналичная предоплата 464 ₽: мисо-паста 439,39 ₽ и доставка 24,61 ₽. Получение товара и зачёт аванса не подтверждены."
+},
+{
+  "id": "c475",
+  "date": "2026-11-26",
+  "product": "Предоплата Ozon № 3057 — рисовый уксус, соевый соус и доставка",
+  "supplier": "Ozon",
+  "category": "Крупы и бакалея",
+  "price": 884,
+  "detailLevel": "undetailed",
+  "priceComparisonEligible": false,
+  "supplierKnown": true,
+  "sourceDocuments": ["IMG_1119.png"],
+  "documentKey": "ozon-prepayment-20261126-fd242190",
+  "documentNumber": "3057",
+  "fiscalDocumentNumber": "242190",
+  "documentTime": "13:00",
+  "dateBasis": "fiscal_receipt",
+  "amountBasis": "fiscal_prepayment",
+  "paymentConfirmed": true,
+  "paymentStage": "prepayment",
+  "paymentMethod": "cashless",
+  "documentLines": [
+    {"product":"Уксус рисовый Tamaki, 470 мл","quantity":1,"unitPrice":223.48,"amount":223.48},
+    {"product":"Соевый соус WADAKAN Honjozo Koikuchi, тёмный без сахара, Япония, 1 л","quantity":1,"unitPrice":613.64,"amount":613.64},
+    {"product":"Доставка","quantity":1,"unitPrice":46.88,"amount":46.88}
+  ],
+  "source": "IMG_1119.png: чек Ozon № 3057 от 26.11.2026 13:00, ФД 242190. Безналичная предоплата 884 ₽: товары 837,12 ₽ и доставка 46,88 ₽. Получение товаров и зачёт аванса не подтверждены."
+},
+{
+  "id": "c476",
+  "date": "unknown",
+  "product": "Сливки, йогурт и сахарная пудра — чек ВкусВилла № 11492",
+  "supplier": "ВкусВилл",
+  "category": "Прочее",
+  "price": 250,
+  "documentTotal": 250,
+  "paidCash": 250,
+  "paymentConfirmed": true,
+  "paymentMethod": "cash",
+  "detailLevel": "itemized",
+  "supplierKnown": true,
+  "priceComparisonEligible": false,
+  "documentNumber": "11492",
+  "documentKey": "vkusvill-kkm8506-3-check11492",
+  "sourceDocuments": ["image.jpg"],
+  "documentLines": [
+    {"product":"Сливки безлактозные ультрапастеризованные 10%, 200 мл","quantity":1,"unit":"шт","unitPrice":98,"amount":98},
+    {"product":"Йогурт термостатный безлактозный 2,5%","quantity":1,"unit":"шт","unitPrice":87,"amount":87},
+    {"product":"Пудра сахарная","quantity":1,"unit":"шт","unitPrice":65,"amount":65}
+  ],
+  "source": "image.jpg: кассовый чек ВкусВилла № 11492. Три позиции на 98 + 87 + 65 = 250 ₽, оплата наличными 250 ₽. Дата на фото не видна. Сумма входит один раз только в общий итог, не распределяется на день или месяц и не используется для сравнения цен."
 }
 ];
   let purchases = [];
