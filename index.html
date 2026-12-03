@@ -479,9 +479,9 @@ a{color:inherit}
        </section>
 
         <section class="reconciliation-card" id="ozon110x-docs" aria-labelledby="ozon110x-title">
-           <h3 id="ozon110x-title">Девять чеков Ozon: по документам 13 873,00 ₽, оплачено 9 024,00 ₽</h3>
+           <h3 id="ozon110x-title">Десять чеков Ozon: по документам 21 183,00 ₽, оплачено 16 334,00 ₽</h3>
           <p>Суммы чеков показываем полностью. Зачёт аванса — закрытие ранее внесённой оплаты, а не новое списание. Три зачёта на 3 444 ₽ закрыли предоплату № 1112 от 4 ноября; зачёт на 1 405 ₽ закрыл предоплату № 1894 от 25 ноября.</p>
-           <div class="purchase-table-wrap" style="margin-top:12px" tabindex="0" role="region" aria-label="Девять документов Ozon">
+           <div class="purchase-table-wrap" style="margin-top:12px" tabindex="0" role="region" aria-label="Десять документов Ozon">
             <table class="purchase-table" style="min-width: 540px">
               <thead><tr><th scope="col">Дата</th><th scope="col">Чек и вид расчёта</th><th scope="col">По чеку</th><th scope="col">Новая оплата</th></tr></thead>
               <tbody>
@@ -494,11 +494,12 @@ a{color:inherit}
                  <tr><td>26.11.2026</td><td>№ 3057 · Предоплата, зачёт не подтверждён<br><small>IMG_1119.png · ФД 242190</small></td><td>884,00 ₽</td><td>884,00 ₽</td></tr>
                  <tr><td>26.11.2026</td><td>№ 827 · Полный расчёт зачётом предоплаты № 1894<br><small>IMG_1117.png · ФД 94371</small></td><td>1 405,00 ₽</td><td>0,00 ₽</td></tr>
                  <tr><td>Дата не видна</td><td>ФД 248546 · Предоплата<br><small>IMG_1107.png</small></td><td>2 827,00 ₽</td><td>2 827,00 ₽</td></tr>
+                 <tr><td>Дата не видна</td><td>ФД 237043 · Предоплата, зачёт не подтверждён<br><small>IMG_1163.png</small></td><td>7 310,00 ₽</td><td>7 310,00 ₽</td></tr>
               </tbody>
-                <tfoot><tr><th scope="row" colspan="2">Итого</th><td><strong>13 873,00 ₽</strong></td><td><strong>9 024,00 ₽</strong></td></tr></tfoot>
+                <tfoot><tr><th scope="row" colspan="2">Итого</th><td><strong>21 183,00 ₽</strong></td><td><strong>16 334,00 ₽</strong></td></tr></tfoot>
             </table>
           </div>
-           <p>Зачтено из авансов: <strong>4 849,00 ₽</strong>. Дата предоплаты на 2 827 ₽ (ФД 248546) не видна, поэтому она учтена только в общем итоге.</p>
+           <p>Зачтено из авансов: <strong>4 849,00 ₽</strong>. Даты предоплат на 2 827 ₽ (ФД 248546) и 7 310 ₽ (ФД 237043) не видны, поэтому они учтены только в общем итоге.</p>
         </section>
 
        <section class="procurement-layout">
@@ -7796,6 +7797,64 @@ const importedPurchases = [
   "documentKey": "foodcity-user-20261203-turkey",
   "priceComparisonEligible": false,
   "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — голень индейки на 1 450 ₽ за покупку. Вес и количество не сообщены; сумма не используется для сравнения цен."
+},
+{
+  "id": "c481",
+  "date": "2026-12-01",
+  "product": "Заказ ВкусВилл № 755027460-1 — фактическая покупка",
+  "supplier": "ВкусВилл",
+  "category": "Прочее",
+  "price": 1274,
+  "documentTotal": 1274,
+  "detailLevel": "undetailed",
+  "supplierKnown": true,
+  "priceComparisonEligible": false,
+  "documentKey": "vkusvill-order755027460-1",
+  "orderNumber": "755027460-1",
+  "sourceDocuments": ["IMG_1162.png"],
+  "amountBasis": "order_total_purchase_confirmed_by_user",
+  "dateBasis": "order_day_month_year_from_context",
+  "purchaseConfirmed": true,
+  "purchaseConfirmationBasis": "user_message",
+  "deliveryAmount": 0,
+  "orderWeightKg": 1.323,
+  "documentLines": [
+    {"product":"Смесь для компота «Таёжная», быстрозамороженная","quantity":1,"unit":"шт","amount":285}
+  ],
+  "unallocatedAmount": 989,
+  "source": "IMG_1162.png: заказ ВкусВилла № 755027460-1 от 1 декабря 16:29 на 1 274 ₽, доставка 0 ₽. Год 2026 — из текущего периода учёта. Пользователь подтвердил, что покупка произведена и является фактической; кассовый чек пока недоступен. Видна полностью одна позиция: смесь для компота «Таёжная» 285 ₽; оставшиеся 989 ₽ не распределены. Заказ учтён одной записью, без начисления товарной строки поверх итога."
+},
+{
+  "id": "c482",
+  "date": "unknown",
+  "product": "Предоплата Ozon — продукты, бумага для выпечки и доставка (ФД 237043)",
+  "supplier": "Ozon",
+  "category": "Прочее",
+  "price": 7310,
+  "documentTotal": 7310,
+  "detailLevel": "undetailed",
+  "supplierKnown": true,
+  "priceComparisonEligible": false,
+  "documentKey": "ozon-prepayment-fd237043-fn121705",
+  "fiscalDocumentNumber": "237043",
+  "sourceDocuments": ["IMG_1163.png"],
+  "amountBasis": "fiscal_prepayment",
+  "paymentConfirmed": true,
+  "paymentStage": "prepayment",
+  "paymentMethod": "cashless",
+  "documentLines": [
+    {"lineNumber":9,"product":"Макароны Pasteroni Ризо № 121, 1000 г","quantity":1,"unitPrice":73,"amount":73},
+    {"lineNumber":10,"product":"Бумага для выпечки силиконизированная Bakery Line, 50 м, 38 см","quantity":1,"unitPrice":337.47,"amount":337.47},
+    {"lineNumber":11,"product":"Макароны Pasteroni Ризо № 121, 1000 г","quantity":1,"unitPrice":73,"amount":73},
+    {"lineNumber":12,"product":"Томаты Mutti протёртые, 500 г","quantity":2,"unitPrice":296.27,"amount":592.54},
+    {"lineNumber":13,"product":"Масло оливковое Extra Vergine De Cecco, Италия, 1 л","quantity":1,"unitPrice":1120.20,"amount":1120.20},
+    {"lineNumber":14,"product":"Каперсы Federici маринованные, 100 г","quantity":2,"unitPrice":163.86,"amount":327.72},
+    {"lineNumber":15,"product":"Бумага для выпечки без силикона, пергамент, 50 м","quantity":1,"unitPrice":301.56,"amount":301.56},
+    {"lineNumber":16,"product":"Макароны без глютена Фузилли № 48 Rummo, 400 г","quantity":1,"unitPrice":396.34,"amount":396.34},
+    {"lineNumber":17,"product":"Доставка","quantity":1,"unitPrice":640.44,"amount":640.44}
+  ],
+  "unallocatedAmount": 3447.73,
+  "source": "IMG_1163.png: фрагмент чека Ozon, ФД 237043. Предварительная оплата безналичными 7 310 ₽, включая доставку 640,44 ₽. Дата и номер кассового чека не видны, сумма включена только в общий итог. Полностью видны строки 9–17 на 3 862,27 ₽; 3 447,73 ₽ не распределены. Две одинаковые строки макарон по 73 ₽ сохранены как две строки одного чека. Начало документа отсутствует; получение товаров и зачёт аванса не подтверждены. Строки и доставка не прибавляются поверх итога."
 }
 ];
   let purchases = [];
