@@ -339,7 +339,7 @@ a{color:inherit}
       <div class="header-right">
         <div class="header-meta">
       <div class="header-title">Меню и закупки</div>
-      <div class="header-sub">Меню: 22–26 сентября 2026 · закупки: 11 августа — 26 ноября 2026</div>
+      <div class="header-sub">Меню: 22–26 сентября 2026 · закупки: 11 августа — 3 декабря 2026</div>
         </div>
         <button class="theme-toggle" type="button" aria-label="Переключить тему" aria-pressed="false">
           <span class="theme-toggle-icon" aria-hidden="true">☀</span>
@@ -7736,6 +7736,66 @@ const importedPurchases = [
     {"product":"Пудра сахарная","quantity":1,"unit":"шт","unitPrice":65,"amount":65}
   ],
   "source": "image.jpg: кассовый чек ВкусВилла № 11492. Три позиции на 98 + 87 + 65 = 250 ₽, оплата наличными 250 ₽. Дата на фото не видна. Сумма входит один раз только в общий итог, не распределяется на день или месяц и не используется для сравнения цен."
+},
+{
+  "id": "c477",
+  "date": "2026-12-03",
+  "product": "Кимчи, солёные огурцы, оливки Каламата и зелёные оливки — общая сумма",
+  "supplier": "Фуд Сити",
+  "category": "Овощи и фрукты",
+  "price": 2950,
+  "detailLevel": "undetailed",
+  "supplierKnown": true,
+  "amountBasis": "user_message",
+  "dateBasis": "user_message",
+  "documentKey": "foodcity-user-20261203-pickles-olives",
+  "priceComparisonEligible": false,
+  "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — кимчи, солёные огурцы, Каламата и зелёные оливки общей суммой 2 950 ₽. Вес, количество и разбивка по товарам не сообщены; сумма не используется для сравнения цен."
+},
+{
+  "id": "c478",
+  "date": "2026-12-03",
+  "product": "Гранадила, маракуйя, манго и драгон фрукт — общая сумма",
+  "supplier": "Фуд Сити",
+  "category": "Овощи и фрукты",
+  "price": 7300,
+  "detailLevel": "undetailed",
+  "supplierKnown": true,
+  "amountBasis": "user_message",
+  "dateBasis": "user_message",
+  "documentKey": "foodcity-user-20261203-fruits",
+  "priceComparisonEligible": false,
+  "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — гранадила, маракуйя, манго и драгон фрукт общей суммой 7 300 ₽. Вес, количество и разбивка по товарам не сообщены; сумма не используется для сравнения цен."
+},
+{
+  "id": "c479",
+  "date": "2026-12-03",
+  "product": "Творог и пармезан — общая сумма",
+  "supplier": "Фуд Сити",
+  "category": "Молочные продукты",
+  "price": 2490,
+  "detailLevel": "undetailed",
+  "supplierKnown": true,
+  "amountBasis": "user_message",
+  "dateBasis": "user_message",
+  "documentKey": "foodcity-user-20261203-dairy",
+  "priceComparisonEligible": false,
+  "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — творог и пармезан общей суммой 2 490 ₽. Вес, количество и разбивка по товарам не сообщены; сумма не используется для сравнения цен."
+},
+{
+  "id": "c480",
+  "date": "2026-12-03",
+  "product": "Голень индейки",
+  "supplier": "Фуд Сити",
+  "category": "Мясо и птица",
+  "price": 1450,
+  "detailLevel": "undetailed",
+  "supplierKnown": true,
+  "amountBasis": "user_message",
+  "dateBasis": "user_message",
+  "documentKey": "foodcity-user-20261203-turkey",
+  "priceComparisonEligible": false,
+  "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — голень индейки на 1 450 ₽ за покупку. Вес и количество не сообщены; сумма не используется для сравнения цен."
 }
 ];
   let purchases = [];
@@ -7897,6 +7957,7 @@ const remainingInvoiceIds = new Set(['u15', 'u16', 'u17', 'u18', 'u19', 'u20', '
      document.getElementById('reconciliation-note').textContent += " Чек Ozon № 1894 от 25.11.2026 (IMG_1109, ФД 6483): безналичная предоплата 1 405 ₽, из них 1 209,03 ₽ за товары и 195,97 ₽ за доставку. Чек полного расчёта № 827 от 26.11.2026 (IMG_1117, ФД 94371) зачёл все 1 405 ₽. Совпадают четыре товарные позиции, количества, цены и доставка. Расход остаётся на дате оплаты 25.11; 26.11 нового списания нет. ";
      document.getElementById('reconciliation-note').textContent += " За 26.11.2026 по сообщению пользователя учтены четыре покупки Фуд Сити на 8 900 ₽. Гранадила с маракуйей и два вида оливок внесены по общей сумме на каждую группу, без распределения по товарам. Вес и количество не указаны; эти суммы не используются для сравнения цен. ";
       document.getElementById('reconciliation-note').textContent += " Дополнение за 26.11.2026: четыре документа Фуд Сити на 15 424 ₽ учтены по итогам (1 100 + 3 000 + 1 194 + 10 130 ₽). Отдельные оплаты по накладным не подтверждены и не прибавлялись поверх их сумм. В IMG_1113 расчёт по строке даёт 1 193,50 ₽; внесён итог документа 1 194 ₽. Отдельный наличный чек ВкусВилла (IMG_1116, ФД 11181) на 488 ₽ включён только в общий итог: полная дата на фото срезана. По пяти документам 15 912 ₽, без повторного начисления товарных строк или оплаты.";
+      document.getElementById('reconciliation-note').textContent += " За 03.12.2026 по сообщению пользователя учтены четыре покупки Фуд Сити: кимчи, солёные огурцы и оливки — 2 950 ₽; гранадила, маракуйя, манго и драгон фрукт — 7 300 ₽; творог и пармезан — 2 490 ₽; голень индейки — 1 450 ₽. Всего 14 190 ₽, общий итог отдельно не начисляется. Вес, количество и разбивка групповых сумм не сообщены; суммы не используются для сравнения товарных цен. Поставщик, дата и суммы — со слов пользователя.";
      document.getElementById('selected-date-total').textContent = currency.format(total(filtered));
     renderSuppliers();
     tableBody.replaceChildren();
