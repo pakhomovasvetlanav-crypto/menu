@@ -494,12 +494,12 @@ a{color:inherit}
                  <tr><td>26.11.2026</td><td>№ 3057 · Предоплата, зачёт не подтверждён<br><small>IMG_1119.png · ФД 242190</small></td><td>884,00 ₽</td><td>884,00 ₽</td></tr>
                  <tr><td>26.11.2026</td><td>№ 827 · Полный расчёт зачётом предоплаты № 1894<br><small>IMG_1117.png · ФД 94371</small></td><td>1 405,00 ₽</td><td>0,00 ₽</td></tr>
                  <tr><td>Дата не видна</td><td>ФД 248546 · Предоплата<br><small>IMG_1107.png</small></td><td>2 827,00 ₽</td><td>2 827,00 ₽</td></tr>
-                 <tr><td>Дата не видна</td><td>ФД 237043 · Предоплата, зачёт не подтверждён<br><small>IMG_1163.png</small></td><td>7 310,00 ₽</td><td>7 310,00 ₽</td></tr>
+                 <tr><td>01.12.2026</td><td>№ 4177 · Предоплата, зачёт не подтверждён<br><small>IMG_1163.png, IMG_1164.png · ФД 237043</small></td><td>7 310,00 ₽</td><td>7 310,00 ₽</td></tr>
               </tbody>
                 <tfoot><tr><th scope="row" colspan="2">Итого</th><td><strong>21 183,00 ₽</strong></td><td><strong>16 334,00 ₽</strong></td></tr></tfoot>
             </table>
           </div>
-           <p>Зачтено из авансов: <strong>4 849,00 ₽</strong>. Даты предоплат на 2 827 ₽ (ФД 248546) и 7 310 ₽ (ФД 237043) не видны, поэтому они учтены только в общем итоге.</p>
+           <p>Зачтено из авансов: <strong>4 849,00 ₽</strong>. Предоплата на 2 827 ₽ (ФД 248546) остаётся без даты. Для предоплаты 7 310 ₽ (ФД 237043) по началу чека установлена дата 01.12.2026; повторного расхода нет.</p>
         </section>
 
        <section class="procurement-layout">
@@ -7826,8 +7826,8 @@ const importedPurchases = [
 },
 {
   "id": "c482",
-  "date": "unknown",
-  "product": "Предоплата Ozon — продукты, бумага для выпечки и доставка (ФД 237043)",
+  "date": "2026-12-01",
+  "product": "Предоплата Ozon № 4177 — продукты, бумага для выпечки и доставка (ФД 237043)",
   "supplier": "Ozon",
   "category": "Прочее",
   "price": 7310,
@@ -7837,12 +7837,23 @@ const importedPurchases = [
   "priceComparisonEligible": false,
   "documentKey": "ozon-prepayment-fd237043-fn121705",
   "fiscalDocumentNumber": "237043",
-  "sourceDocuments": ["IMG_1163.png"],
+  "documentNumber": "4177",
+  "documentTime": "10:13",
+  "dateBasis": "fiscal_receipt",
+  "sourceDocuments": ["IMG_1163.png", "IMG_1164.png"],
   "amountBasis": "fiscal_prepayment",
   "paymentConfirmed": true,
   "paymentStage": "prepayment",
   "paymentMethod": "cashless",
   "documentLines": [
+    {"lineNumber":1,"product":"Молоко безлактозное 1,8%, 1 л × 12 шт., Parmalat Comfort","quantity":1,"unitPrice":1706.56,"amount":1706.56},
+    {"lineNumber":2,"product":"Сито металлическое 6 см с ободом и ручкой","quantity":1,"unitPrice":111.21,"amount":111.21},
+    {"lineNumber":3,"product":"Рис Жасмин длиннозерный Агро-Альянс, 500 г","quantity":2,"unitPrice":129.54,"amount":259.08},
+    {"lineNumber":4,"product":"Смесь бурого и дикого риса Агро-Альянс, 500 г","quantity":2,"unitPrice":161.57,"amount":323.14},
+    {"lineNumber":5,"product":"Рис Мистраль Италика круглозерный, 500 г","quantity":3,"unitPrice":63.59,"amount":190.77},
+    {"lineNumber":6,"product":"Пакет майка OZON FRESH 35+14×61","quantity":1,"unitPrice":7.75,"amount":7.75},
+    {"lineNumber":7,"product":"Рис бурый Агро-Альянс, 800 г","quantity":2,"unitPrice":81.76,"amount":163.52},
+    {"lineNumber":8,"product":"Томаты Mutti протёртые, 700 г","quantity":2,"unitPrice":342.85,"amount":685.70},
     {"lineNumber":9,"product":"Макароны Pasteroni Ризо № 121, 1000 г","quantity":1,"unitPrice":73,"amount":73},
     {"lineNumber":10,"product":"Бумага для выпечки силиконизированная Bakery Line, 50 м, 38 см","quantity":1,"unitPrice":337.47,"amount":337.47},
     {"lineNumber":11,"product":"Макароны Pasteroni Ризо № 121, 1000 г","quantity":1,"unitPrice":73,"amount":73},
@@ -7853,8 +7864,8 @@ const importedPurchases = [
     {"lineNumber":16,"product":"Макароны без глютена Фузилли № 48 Rummo, 400 г","quantity":1,"unitPrice":396.34,"amount":396.34},
     {"lineNumber":17,"product":"Доставка","quantity":1,"unitPrice":640.44,"amount":640.44}
   ],
-  "unallocatedAmount": 3447.73,
-  "source": "IMG_1163.png: фрагмент чека Ozon, ФД 237043. Предварительная оплата безналичными 7 310 ₽, включая доставку 640,44 ₽. Дата и номер кассового чека не видны, сумма включена только в общий итог. Полностью видны строки 9–17 на 3 862,27 ₽; 3 447,73 ₽ не распределены. Две одинаковые строки макарон по 73 ₽ сохранены как две строки одного чека. Начало документа отсутствует; получение товаров и зачёт аванса не подтверждены. Строки и доставка не прибавляются поверх итога."
+  "unallocatedAmount": 0,
+  "source": "IMG_1163.png и IMG_1164.png: две части одного чека Ozon № 4177 от 01.12.2026 10:13, ФД 237043. Сопоставлены по совпадающим строкам 9–15, количествам, ценам и суммам. Предварительная оплата безналичными 7 310 ₽: товары 6 669,56 ₽ и доставка 640,44 ₽. Все 17 строк расшифрованы; их сумма равна итогу. Ранее учтённая сумма без даты перенесена на 01.12.2026, нового расхода нет. Две строки макарон по 73 ₽ сохранены раздельно. Получение товаров и зачёт аванса не подтверждены; строки и доставка не прибавляются поверх итога."
 }
 ];
   let purchases = [];
