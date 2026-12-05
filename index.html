@@ -244,6 +244,32 @@ a{color:inherit}
   .filter-row label { flex: 1; }
   .date-expense { min-width: 153px; padding: 10px 12px; border-left: 3px solid #9a6544; color: #72503b; font: 700 .8rem/1.35 Inter, Arial, sans-serif; }
   .date-expense strong { display: block; margin-top: 3px; color: #4d3020; font: 700 1.05rem/1.2 Georgia, 'Times New Roman', serif; }
+  .period-explorer { margin: 0 0 20px; padding: 22px; border: 1px solid #d9bc96; border-radius: 17px; background: #fffaf2; }
+  .period-explorer h3 { margin: 0 0 16px; color: #563522; font: 700 1.25rem/1.25 Georgia, 'Times New Roman', serif; }
+  .period-explorer .filter-row { display: grid; grid-template-columns: minmax(130px,.7fr) minmax(230px,1.2fr) minmax(180px,1fr); align-items: center; padding: 0; margin: 0; background: none; }
+  .period-explorer label { min-width: 0; }
+  .period-explorer select { min-width: 0; max-width: 100%; min-height: 46px; }
+  .period-explorer select:disabled { opacity: .75; cursor: default; }
+  .period-explorer .date-expense { min-width: 0; padding: 12px 16px; }
+  .period-explorer .date-expense strong { margin: 6px 0; font-size: clamp(1.55rem,2.5vw,2rem); }
+  .period-explorer small { display: block; font-weight: 500; }
+  .period-explorer__note { margin: 14px 0 0; color: #745a49; font-size: .82rem; line-height: 1.5; }
+  .period-explorer__button { display: inline-block; margin-top: 12px; padding: 10px 14px; border: 1px solid #9a6544; border-radius: 9px; background: #6c422d; color: #fffaf2; cursor: pointer; font: 700 .85rem/1.35 Inter,Arial,sans-serif; }
+  .period-explorer__button:hover { background: #55301e; }
+  .period-explorer__button:focus-visible { outline: 3px solid #b5835d; outline-offset: 3px; }
+  .procurement-global-label { margin: 0 0 10px; color: #745a49; font-size: .82rem; line-height: 1.4; }
+  #purchase-register { scroll-margin-top: 110px; }
+  #purchase-register-title:focus { outline: 2px solid #9a6544; outline-offset: 4px; }
+  @media (max-width: 840px) {
+    .period-explorer .filter-row { grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); }
+    .period-explorer .date-expense { grid-column: 1 / -1; }
+  }
+  @media (max-width: 580px) {
+    .period-explorer { padding: 18px 15px; }
+    .period-explorer .filter-row { grid-template-columns: minmax(0,1fr); gap: 14px; }
+    .period-explorer .date-expense { grid-column: auto; padding-left: 12px; }
+    .period-explorer__button { width: 100%; }
+  }
   .purchase-table-wrap { overflow-x: auto; border: 1px solid #eadbc9; border-radius: 11px; }
   .purchase-table { width: 100%; min-width: 560px; border-collapse: collapse; color: #5c4030; font-size: .84rem; }
   .purchase-table th { padding: 11px 12px; background: #f7eddf; color: #76533e; font: 800 .68rem/1.2 Inter, Arial, sans-serif; letter-spacing: .075em; text-align: left; text-transform: uppercase; }
@@ -450,7 +476,33 @@ a{color:inherit}
         <div class="procurement-period-badge"><span>Период учёта</span><strong id="procurement-period-label">Нет данных</strong></div>
       </section>
 
-      <section class="procurement-kpis" aria-label="Итоги расходов за период">
+      <section class="period-explorer" aria-labelledby="period-explorer-title">
+        <h3 id="period-explorer-title">Расходы за выбранный месяц, неделю или день</h3>
+        <div class="filter-row">
+          <label for="purchase-period-type">Какой период показать
+            <select id="purchase-period-type">
+              <option value="month" selected>Месяц</option>
+              <option value="week">Неделя · пн–вс</option>
+              <option value="day">День</option>
+              <option value="all">Весь период учёта</option>
+              <option value="undated">Без установленной даты</option>
+            </select>
+          </label>
+          <label for="purchase-date-filter"><span id="period-value-label">Выберите месяц</span>
+            <select id="purchase-date-filter" aria-describedby="selected-period-note"><option value="all">Все даты</option></select>
+          </label>
+          <div class="date-expense" role="status" aria-live="polite" aria-atomic="true">
+            <span id="selected-period-caption">Учтённые расходы и авансы</span>
+            <strong id="selected-date-total">0 ₽</strong>
+            <small id="selected-period-count">0 записей</small>
+          </div>
+        </div>
+        <p class="period-explorer__note" id="selected-period-note">Недели — с понедельника по воскресенье. Итоги включают только внесённые в учёт записи, а не подтверждение отсутствия других покупок.</p>
+        <button class="period-explorer__button" id="show-period-records" type="button">Показать записи за этот период ↓</button>
+      </section>
+
+      <p class="procurement-global-label">Общие показатели ниже не зависят от выбранного периода. Расходы выбранного месяца, недели или дня — в блоке выше и в реестре.</p>
+      <section class="procurement-kpis" aria-label="Общие итоги, не зависящие от выбранного периода">
           <article class="procurement-kpi"><span>Учтённые расходы и авансы, включая записи без даты</span><strong id="period-total">0 ₽</strong></article>
          <article class="procurement-kpi"><span>Расходы за текущий месяц</span><strong id="current-month-total">0 ₽</strong></article>
          <article class="procurement-kpi"><span>Расходы за текущую неделю</span><strong id="current-week-total">0 ₽</strong></article>
@@ -521,13 +573,9 @@ a{color:inherit}
 
         </article>
 
-        <article class="procurement-card">
-          <h3>Реестр закупок</h3>
-          <p>Выберите дату, чтобы просмотреть только её позиции. Итоги сверху не меняются — это расходы за весь период учёта.</p>
-          <div class="filter-row">
-            <label for="purchase-date-filter">Показать дату<select id="purchase-date-filter"><option value="all">Все даты</option></select></label>
-            <div class="date-expense">Расходы в выборке<strong id="selected-date-total">0 ₽</strong></div>
-          </div>
+        <article class="procurement-card" id="purchase-register">
+          <h3 id="purchase-register-title" tabindex="-1">Реестр закупок за выбранный период</h3>
+          <p id="purchase-register-summary">Выберите месяц, неделю или день в блоке над общими показателями.</p>
           <div class="purchase-table-wrap">
             <table class="purchase-table">
               <thead><tr><th scope="col">Дата</th><th scope="col">Продукт / расход</th><th scope="col">Поставщик</th><th scope="col">Категория</th><th scope="col">Статус</th><th scope="col">Цена</th></tr></thead>
@@ -694,6 +742,7 @@ a{color:inherit}
   const categoryInput = document.getElementById('purchase-category');
   const priceInput = document.getElementById('purchase-price');
   const dateFilter = document.getElementById('purchase-date-filter');
+  const periodType = document.getElementById('purchase-period-type');
   const tableBody = document.getElementById('purchase-table-body');
   const formStatus = document.getElementById('form-status');
   const supplierForm = document.getElementById('supplier-form');
@@ -8176,7 +8225,7 @@ const importedPurchases = [
       purchases = [...importedPurchases, ...manualPurchases];
       save();
     }
-  const total = rows => rows.reduce((sum, item) => sum + Number(item.price), 0);
+  const total = rows => rows.reduce((sum, item) => sum + Math.round(Number(item.price) * 100), 0) / 100;
 
     function setPanel(name, updateHash = true) {
       const target = Object.prototype.hasOwnProperty.call(panels, name) ? name : 'menu';
@@ -8197,14 +8246,80 @@ const importedPurchases = [
       }
     }
 
+  const isoDate = date => date.toISOString().slice(0, 10);
+  const utcDate = iso => new Date(iso + 'T12:00:00Z');
+  const addDays = (iso, count) => { const date = utcDate(iso); date.setUTCDate(date.getUTCDate() + count); return isoDate(date); };
+  const weekStartOf = iso => { const date = utcDate(iso); return addDays(iso, -((date.getUTCDay() + 6) % 7)); };
+  const numericDate = iso => iso.split('-').reverse().join('.');
+  const monthName = month => {
+    const name = new Intl.DateTimeFormat('ru-RU', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(utcDate(month + '-01'));
+    return name.charAt(0).toUpperCase() + name.slice(1);
+  };
+  const dateBounds = item => {
+    if (item.dateRangeStart && item.dateRangeEnd) return [item.dateRangeStart, item.dateRangeEnd];
+    return /^\d{4}-\d{2}-\d{2}$/.test(item.date) ? [item.date, item.date] : null;
+  };
+
   function updateDateOptions() {
-    const current = dateFilter.value || 'all';
-    const dates = [...new Set(purchases.map(item => item.date))].sort().reverse();
+    const current = dateFilter.value;
+    const mode = periodType.value;
+    const bounds = purchases.map(dateBounds).filter(Boolean);
+    const options = [];
+    if (mode === 'month') {
+      const months = [...new Set(purchases.map(item => item.date.slice(0, 7)).filter(value => /^\d{4}-\d{2}$/.test(value)))].sort().reverse();
+      months.forEach(month => options.push([month, monthName(month)]));
+    } else if (mode === 'week' && bounds.length) {
+      const first = bounds.map(pair => pair[0]).sort()[0];
+      const last = bounds.map(pair => pair[1]).sort().at(-1);
+      for (let start = weekStartOf(first); start <= last; start = addDays(start, 7)) {
+        options.push([start, `${numericDate(start)} — ${numericDate(addDays(start, 6))}`]);
+      }
+      options.reverse();
+    } else if (mode === 'day') {
+      const dates = [...new Set(purchases.filter(item => !item.dateRangeStart && /^\d{4}-\d{2}-\d{2}$/.test(item.date)).map(item => item.date))].sort().reverse();
+      dates.forEach(date => options.push([date, formatDate(date)]));
+    } else if (mode === 'all') {
+      options.push(['all', 'Все записи, включая записи без даты']);
+    } else if (mode === 'undated') {
+      options.push(['unknown', 'Дата не установлена']);
+    }
+    if (!options.length) options.push(['empty', 'Нет датированных записей']);
     dateFilter.replaceChildren();
-    const allOption = new Option('Все даты', 'all');
-    dateFilter.add(allOption);
-    dates.forEach(date => dateFilter.add(new Option(formatDate(date), date)));
-    dateFilter.value = dates.includes(current) || current === 'all' ? current : 'all';
+    options.forEach(([value, label]) => dateFilter.add(new Option(label, value)));
+    dateFilter.value = options.some(([value]) => value === current) ? current : options[0][0];
+    dateFilter.disabled = mode === 'all' || mode === 'undated' || options[0][0] === 'empty';
+    document.getElementById('period-value-label').textContent = ({month:'Выберите месяц', week:'Выберите неделю · пн–вс', day:'Выберите день', all:'Охват данных', undated:'Охват данных'})[mode];
+  }
+
+  function belongsToSelectedPeriod(item) {
+    const mode = periodType.value, value = dateFilter.value;
+    if (mode === 'all') return true;
+    if (mode === 'undated') return item.date === 'unknown';
+    if (value === 'empty' || item.date === 'unknown') return false;
+    const bounds = dateBounds(item);
+    if (mode === 'month') {
+      return bounds ? bounds.every(date => date.slice(0, 7) === value) : item.date === value;
+    }
+    if (mode === 'week') return !!bounds && bounds[0] >= value && bounds[1] <= addDays(value, 6);
+    return !item.dateRangeStart && item.date === value;
+  }
+
+  function renderSelectedPeriod(filtered) {
+    const mode = periodType.value;
+    const label = dateFilter.selectedOptions[0]?.textContent || 'Нет данных';
+    const amount = currency.format(total(filtered));
+    const limitedRows = purchases.filter(item => item.date !== 'unknown' && !/^\d{4}-\d{2}-\d{2}$/.test(item.date));
+    document.getElementById('selected-period-caption').textContent = label;
+    document.getElementById('selected-date-total').textContent = amount;
+    document.getElementById('selected-period-count').textContent = `Записей в учёте: ${filtered.length}`;
+    document.getElementById('purchase-register-summary').textContent = `${label} · Учтённые расходы и авансы: ${amount} · Записей: ${filtered.length}. Итог каждого документа включён один раз.`;
+    let note = 'Показаны учтённые расходы и авансы, а не только полученные товары. Отсутствие записей не доказывает отсутствие покупок. ';
+    if (mode === 'week') note += 'Календарная неделя: понедельник–воскресенье, включая даты на границе месяцев. Запись с диапазоном дат входит в неделю только целиком. Записи без дня и без подходящего диапазона не распределяются по неделям. ';
+    if (mode === 'day' && limitedRows.length) note += `Не распределены по отдельным дням: ${currency.format(total(limitedRows))} с неполной датой или диапазоном. `;
+    if (mode === 'month') note += 'Записи с известным месяцем и неизвестным днём входят в свой месяц. Диапазон включается, только если целиком относится к месяцу. ';
+    if (mode !== 'all' && mode !== 'undated') note += `Без установленной даты — ${currency.format(total(purchases.filter(item => item.date === 'unknown')))}: эти суммы здесь исключены, доступны в режиме «Без установленной даты». `;
+    if (!filtered.length) note += 'За выбранный период записей нет.';
+    document.getElementById('selected-period-note').textContent = note;
   }
 
   function render() {
@@ -8213,7 +8328,8 @@ const importedPurchases = [
     const itemizedRows = purchases.filter(item => item.detailLevel !== 'undetailed');
     const undetailedRows = purchases.filter(item => item.detailLevel === 'undetailed');
     const dates = purchases.map(item => item.date).filter(value => /^\d{4}-\d{2}-\d{2}$/.test(value)).sort();
-    const filtered = dateFilter.value === 'all' ? purchases : purchases.filter(item => item.date === dateFilter.value);
+    const filtered = purchases.filter(belongsToSelectedPeriod);
+    renderSelectedPeriod(filtered);
     document.getElementById('period-total').textContent = currency.format(allTotal);
     let undatedNotice = document.getElementById('undated-expense-note');
     if (!undatedNotice) {
@@ -8321,6 +8437,7 @@ const remainingInvoiceIds = new Set(['u15', 'u16', 'u17', 'u18', 'u19', 'u20', '
     }
     filtered.slice().sort((a, b) => b.date.localeCompare(a.date)).forEach(item => {
       const row = document.createElement('tr');
+      row.dataset.purchaseId = item.id;
       [item.dateRangeStart ? `${formatDate(item.dateRangeStart)} — ${formatDate(item.dateRangeEnd)} (день не установлен)` : formatDate(item.date), item.product, item.supplier, item.category].forEach(value => { const cell = document.createElement('td'); cell.textContent = value; row.append(cell); });
        const statusCell = document.createElement('td'); const status = document.createElement('span'); status.className = `expense-status${item.detailLevel === 'undetailed' ? ' expense-status--limited' : ''}`; status.textContent = item.paymentStage === 'prepayment' ? 'Предоплата' : (item.detailLevel === 'undetailed' ? 'Нет деталей' : (item.source && item.source.length > 38 ? 'По документу' : (item.source || 'Вручную'))); status.title = item.source || 'Вручную'; statusCell.append(status); row.append(statusCell);
       const priceCell = document.createElement('td'); priceCell.textContent = currency.format(Number(item.price)); row.append(priceCell);
@@ -8389,6 +8506,11 @@ const remainingInvoiceIds = new Set(['u15', 'u16', 'u17', 'u18', 'u19', 'u20', '
     });
   window.addEventListener('hashchange', () => setPanel(['#procurement', '#suppliers'].includes(location.hash) ? location.hash.slice(1) : 'menu', false));
   dateFilter.addEventListener('change', render);
+  periodType.addEventListener('change', () => { dateFilter.value = ''; render(); });
+  document.getElementById('show-period-records').addEventListener('click', () => {
+    document.getElementById('purchase-register').scrollIntoView({ behavior: 'auto', block: 'start' });
+    document.getElementById('purchase-register-title').focus({ preventScroll: true });
+  });
   form.addEventListener('submit', event => {
     event.preventDefault();
     const price = Number(priceInput.value);
