@@ -567,6 +567,22 @@ a{color:inherit}
           <p>Наличными 0 ₽, безналичными 0 ₽. Способ первоначальной оплаты не указан. Предоплата и чек полного расчёта не суммируются между собой.</p>
         </section>
 
+        <section class="reconciliation-card" id="dec1011-settlement-docs" aria-labelledby="dec1011-settlement-title">
+          <h3 id="dec1011-settlement-title">Два чека зачёта: 1 615,20 ₽ по документам, повторная оплата — 0 ₽</h3>
+          <p>Ранее не отражённые авансы учтены один раз: ВкусВилл 383 ₽ за 10.12.2026, Ozon 1 232,20 ₽ за 11.12.2026. Даты первоначальных оплат подтвердил пользователь. Чеки ниже подтверждают полный расчёт авансом и не создают второго расхода. Способ первоначальных платежей не указан.</p>
+          <div class="purchase-table-wrap" style="margin-top:12px" tabindex="0" role="region" aria-label="Два чека зачёта авансов за 10 и 11 декабря">
+            <table class="purchase-table" style="min-width:640px">
+              <thead><tr><th scope="col">Дата</th><th scope="col">Документ</th><th scope="col">По чеку</th><th scope="col">Зачтённый аванс</th><th scope="col">Новая оплата по чеку</th></tr></thead>
+              <tbody>
+                <tr><td>10.12.2026</td><td>ВкусВилл № 2972 · ФД 88202<br><small>IMG_1202.png</small></td><td>383,00 ₽</td><td>383,00 ₽</td><td>0,00 ₽</td></tr>
+                <tr><td>11.12.2026</td><td>Ozon № 150 · ФД 206150<br><small>IMG_1207.png · доставка 145,28 ₽ включена</small></td><td>1 232,20 ₽</td><td>1 232,20 ₽</td><td>0,00 ₽</td></tr>
+              </tbody>
+              <tfoot><tr><th scope="row" colspan="2">Итого</th><td>1 615,20 ₽</td><td>1 615,20 ₽</td><td>0,00 ₽</td></tr></tfoot>
+            </table>
+          </div>
+          <p>Повторные загрузки файлов 210/213 и 211/212 не являются новыми покупками. Три строки ВкусВилла и шесть строк Ozon, включая доставку, сохранены внутри двух покупок; их суммы не прибавляются поверх итогов.</p>
+        </section>
+
        <section class="procurement-layout">
         <article class="procurement-card">
           <h3>Добавить позицию</h3>
@@ -7023,80 +7039,80 @@ const importedPurchases = [
     "fiscalDocumentNumber": "8857",
     "source": "IMG_1090.jpeg: Чек № 8857, ФД 8857, безналичная оплата 78 ₽. Дата и время не читаются, поэтому чек включён в общий итог, но не отнесён к дню или месяцу."
   },
-{
-  "id": "c452",
-  "date": "2026-11-20",
-  "product": "Заказ ВкусВилл № 748570962-1 — аванс зачтён",
-  "supplier": "ВкусВилл",
-  "category": "Без детализации",
-  "price": 1686.56,
-  "detailLevel": "undetailed",
-  "priceComparisonEligible": false,
-  "supplierKnown": true,
-  "sourceDocuments": [
-    "IMG_1097.png",
-    "IMG_1098.png",
-    "IMG_1100.png"
-  ],
-  "documentKey": "vkusvill-order-748570962-1",
-  "orderNumber": "748570962-1",
-  "orderStatus": "delivered",
-  "amountBasis": "order_total_confirmed_by_advance_settlement",
-  "dateBasis": "order_day_month_year_from_reconciliation_context",
-  "documentTime": "11:16",
-  "fiscalReceiptPending": false,
-  "source": "IMG_1100.png: Чек полного расчёта IMG_1100 сопоставлен с заказом по итогу 1 686,56 ₽ и двум совпадающим позициям: мандарины 253,50 ₽ и яйца 387 ₽. Вся сумма зачтена из аванса; наличными и безналичными по этому чеку — 0 ₽. Нового расхода нет. Видны пять товарных строк на 1 151,86 ₽; оставшиеся 534,70 ₽ не распределены. Шапка чека не видна, поэтому дата учёта заказа остаётся 20.11.2026. Исходное подтверждение заказа: IMG_1097.png, IMG_1098.png и сообщение пользователя.",
-  "fiscalReceiptPartial": true,
-  "settlement": {
-    "type": "prepayment_offset",
-    "receiptTotal": 1686.56,
-    "advanceOffset": 1686.56,
-    "cashPaid": 0,
-    "cashlessPaid": 0,
-    "additionalExpense": 0,
-    "headerVisible": false
+  {
+    "id": "c452",
+    "date": "2026-11-20",
+    "product": "Заказ ВкусВилл № 748570962-1 — аванс зачтён",
+    "supplier": "ВкусВилл",
+    "category": "Без детализации",
+    "price": 1686.56,
+    "detailLevel": "undetailed",
+    "priceComparisonEligible": false,
+    "supplierKnown": true,
+    "sourceDocuments": [
+      "IMG_1097.png",
+      "IMG_1098.png",
+      "IMG_1100.png"
+    ],
+    "documentKey": "vkusvill-order-748570962-1",
+    "orderNumber": "748570962-1",
+    "orderStatus": "delivered",
+    "amountBasis": "order_total_confirmed_by_advance_settlement",
+    "dateBasis": "order_day_month_year_from_reconciliation_context",
+    "documentTime": "11:16",
+    "fiscalReceiptPending": false,
+    "source": "IMG_1100.png: Чек полного расчёта IMG_1100 сопоставлен с заказом по итогу 1 686,56 ₽ и двум совпадающим позициям: мандарины 253,50 ₽ и яйца 387 ₽. Вся сумма зачтена из аванса; наличными и безналичными по этому чеку — 0 ₽. Нового расхода нет. Видны пять товарных строк на 1 151,86 ₽; оставшиеся 534,70 ₽ не распределены. Шапка чека не видна, поэтому дата учёта заказа остаётся 20.11.2026. Исходное подтверждение заказа: IMG_1097.png, IMG_1098.png и сообщение пользователя.",
+    "fiscalReceiptPartial": true,
+    "settlement": {
+      "type": "prepayment_offset",
+      "receiptTotal": 1686.56,
+      "advanceOffset": 1686.56,
+      "cashPaid": 0,
+      "cashlessPaid": 0,
+      "additionalExpense": 0,
+      "headerVisible": false
+    },
+    "documentLines": [
+      {
+        "product": "Яблоко садовое",
+        "quantity": 0.82,
+        "unit": "кг",
+        "unitPrice": 98,
+        "amount": 80.36
+      },
+      {
+        "product": "Томаты черри красные на ветке, 250 г",
+        "quantity": 1,
+        "unit": "шт.",
+        "unitPrice": 235,
+        "amount": 235
+      },
+      {
+        "product": "Морковь мытая, 600 г",
+        "quantity": 2,
+        "unit": "шт.",
+        "unitPrice": 98,
+        "amount": 196
+      },
+      {
+        "product": "Мандарины с листочком",
+        "quantity": 0.78,
+        "unit": "кг",
+        "unitPrice": 325,
+        "amount": 253.5
+      },
+      {
+        "product": "Яйцо куриное С1 белое",
+        "quantity": 3,
+        "unit": "шт.",
+        "unitPrice": 129,
+        "amount": 387
+      }
+    ],
+    "documentLinesComplete": false,
+    "visibleLineTotal": 1151.86,
+    "unitemizedRemainder": 534.7
   },
-  "documentLines": [
-    {
-      "product": "Яблоко садовое",
-      "quantity": 0.82,
-      "unit": "кг",
-      "unitPrice": 98,
-      "amount": 80.36
-    },
-    {
-      "product": "Томаты черри красные на ветке, 250 г",
-      "quantity": 1,
-      "unit": "шт.",
-      "unitPrice": 235,
-      "amount": 235
-    },
-    {
-      "product": "Морковь мытая, 600 г",
-      "quantity": 2,
-      "unit": "шт.",
-      "unitPrice": 98,
-      "amount": 196
-    },
-    {
-      "product": "Мандарины с листочком",
-      "quantity": 0.78,
-      "unit": "кг",
-      "unitPrice": 325,
-      "amount": 253.5
-    },
-    {
-      "product": "Яйцо куриное С1 белое",
-      "quantity": 3,
-      "unit": "шт.",
-      "unitPrice": 129,
-      "amount": 387
-    }
-  ],
-  "documentLinesComplete": false,
-  "visibleLineTotal": 1151.86,
-  "unitemizedRemainder": 534.7
-},
   {
     "id": "c453",
     "date": "2026-11-25",
@@ -7296,1232 +7312,2008 @@ const importedPurchases = [
     "priceComparisonEligible": false,
     "source": "IMG_1099.png: ВкусВилл, чек № 24, ФД 11197, 25.11.2026 11:25, строка 7 из 7 — 8,00 ₽. Общий итог 829 ₽, безналичный полный расчёт; итог отдельно не начисляется."
   },
-{
-  "id": "c460",
-  "date": "unknown",
-  "product": "Предоплата Ozon — товары и доставка (ФД 248546)",
-  "supplier": "Ozon",
-  "category": "Без детализации",
-  "price": 2827,
-  "detailLevel": "undetailed",
-  "priceComparisonEligible": false,
-  "supplierKnown": true,
-  "sourceDocuments": [
-    "IMG_1107.png"
-  ],
-  "documentKey": "ozon-prepayment-fd248546",
-  "fiscalDocumentNumber": "248546",
-  "amountBasis": "fiscal_prepayment",
-  "dateBasis": "not_visible",
-  "paymentConfirmed": true,
-  "paymentStage": "prepayment",
-  "paymentMethod": "cashless",
-  "documentLines": [
-    {
-      "product": "Пакет-майка Ozon Fresh 35+18×61",
-      "quantity": 1,
-      "unitPrice": 8.46,
-      "amount": 8.46
+  {
+    "id": "c460",
+    "date": "unknown",
+    "product": "Предоплата Ozon — товары и доставка (ФД 248546)",
+    "supplier": "Ozon",
+    "category": "Без детализации",
+    "price": 2827,
+    "detailLevel": "undetailed",
+    "priceComparisonEligible": false,
+    "supplierKnown": true,
+    "sourceDocuments": [
+      "IMG_1107.png"
+    ],
+    "documentKey": "ozon-prepayment-fd248546",
+    "fiscalDocumentNumber": "248546",
+    "amountBasis": "fiscal_prepayment",
+    "dateBasis": "not_visible",
+    "paymentConfirmed": true,
+    "paymentStage": "prepayment",
+    "paymentMethod": "cashless",
+    "documentLines": [
+      {
+        "product": "Пакет-майка Ozon Fresh 35+18×61",
+        "quantity": 1,
+        "unitPrice": 8.46,
+        "amount": 8.46
+      },
+      {
+        "product": "Соль Setra морская мелкая йодированная, 250 г",
+        "quantity": 2,
+        "unitPrice": 108.92,
+        "amount": 217.84
+      },
+      {
+        "product": "Макароны Barilla Пенне Ригате № 73, 450 г",
+        "quantity": 2,
+        "unitPrice": 83.36,
+        "amount": 166.72
+      },
+      {
+        "product": "Кукуруза Бондюэль сладкая, 170 г",
+        "quantity": 2,
+        "unitPrice": 97.27,
+        "amount": 194.54
+      },
+      {
+        "product": "Рис Жасмин Агро-Альянс, 500 г",
+        "quantity": 2,
+        "unitPrice": 117.67,
+        "amount": 235.34
+      },
+      {
+        "product": "Кускус Агро-Альянс, 450 г",
+        "quantity": 2,
+        "unitPrice": 123.1,
+        "amount": 246.2
+      },
+      {
+        "product": "Кокосовый напиток Aroy-d 70%, 500 мл",
+        "quantity": 4,
+        "unitPrice": 219.98,
+        "amount": 879.92
+      },
+      {
+        "product": "Соль Полесье Экстра, 1 кг",
+        "quantity": 1,
+        "unitPrice": 20,
+        "amount": 20
+      },
+      {
+        "product": "Лавровый лист Ozon Fresh, 40 г",
+        "quantity": 1,
+        "unitPrice": 196.17,
+        "amount": 196.17
+      },
+      {
+        "product": "Перец чёрный Kotanyi горошком, 15 г",
+        "quantity": 2,
+        "unitPrice": 76.35,
+        "amount": 152.7
+      },
+      {
+        "product": "Приправа Kotanyi для картофеля с копчёной паприкой, 20 г",
+        "quantity": 2,
+        "unitPrice": 57.37,
+        "amount": 114.74
+      },
+      {
+        "product": "Томаты сушёные Ozon Fresh, 150 г",
+        "quantity": 1,
+        "unitPrice": 193.44,
+        "amount": 193.44
+      },
+      {
+        "product": "Доставка",
+        "quantity": 1,
+        "unitPrice": 200.93,
+        "amount": 200.93
+      }
+    ],
+    "source": "IMG_1107.png: Ozon, ФД 248546, предоплата безналичными 2 827 ₽, включая доставку 200,93 ₽. Дата и номер кассового чека не видны; учтено один раз только в общем итоге, без распределения по дням или месяцам. Предоплата не подтверждает получение товара."
+  },
+  {
+    "id": "c461",
+    "date": "2026-11-04",
+    "product": "Предоплата Ozon № 1112 — зачтена тремя чеками",
+    "supplier": "Ozon",
+    "category": "Без детализации",
+    "price": 3444,
+    "detailLevel": "undetailed",
+    "priceComparisonEligible": false,
+    "supplierKnown": true,
+    "sourceDocuments": [
+      "IMG_1108.png",
+      "IMG_1106.png",
+      "IMG_1105.png",
+      "IMG_1103.png"
+    ],
+    "documentKey": "ozon-prepayment-fd187691",
+    "documentNumber": "1112",
+    "fiscalDocumentNumber": "187691",
+    "documentTime": "10:37",
+    "dateBasis": "fiscal_receipt",
+    "amountBasis": "fiscal_prepayment",
+    "paymentConfirmed": true,
+    "paymentStage": "prepayment",
+    "paymentMethod": "cashless",
+    "documentLines": [
+      {
+        "product": "Масло кунжутное Real Tang, 150 мл",
+        "quantity": 1,
+        "unitPrice": 245.63,
+        "amount": 245.63
+      },
+      {
+        "product": "Булгур Агро-Альянс, 450 г",
+        "quantity": 2,
+        "unitPrice": 39,
+        "amount": 78
+      },
+      {
+        "product": "Средство для кухни SYNERGETIC, 0,5 л",
+        "quantity": 1,
+        "unitPrice": 202.4,
+        "amount": 202.4
+      },
+      {
+        "product": "Фетучини Rummo № 89, набор 500 г × 2",
+        "quantity": 1,
+        "unitPrice": 870,
+        "amount": 870
+      },
+      {
+        "product": "Средство для кухни BioMio, сменный блок 500 мл × 2",
+        "quantity": 1,
+        "unitPrice": 401.97,
+        "amount": 401.97
+      },
+      {
+        "product": "Гречка зелёная Агро-Альянс, 450 г",
+        "quantity": 2,
+        "unitPrice": 73.77,
+        "amount": 147.54
+      },
+      {
+        "product": "Перловая крупа Мистраль Барли, 500 г",
+        "quantity": 2,
+        "unitPrice": 153.76,
+        "amount": 307.52
+      },
+      {
+        "product": "Томаты Mutti протёртые, 500 г",
+        "quantity": 2,
+        "unitPrice": 278.8,
+        "amount": 557.6
+      },
+      {
+        "product": "Лапша SONOKO Удон, 300 г",
+        "quantity": 1,
+        "unitPrice": 112.76,
+        "amount": 112.76
+      },
+      {
+        "product": "Доставка",
+        "quantity": 1,
+        "unitPrice": 520.58,
+        "amount": 520.58
+      }
+    ],
+    "advanceStatus": "fully_offset",
+    "settlements": [
+      {
+        "date": "2026-11-05",
+        "documentNumber": "416",
+        "fiscalDocumentNumber": "44993",
+        "receiptTotal": 1969,
+        "delivery": 195.98,
+        "sourceDocument": "IMG_1106.png"
+      },
+      {
+        "date": "2026-11-06",
+        "documentNumber": "328",
+        "fiscalDocumentNumber": "54637",
+        "receiptTotal": 409,
+        "delivery": 128.6,
+        "sourceDocument": "IMG_1105.png"
+      },
+      {
+        "date": "2026-11-07",
+        "documentNumber": "3923",
+        "fiscalDocumentNumber": "47297",
+        "receiptTotal": 1066,
+        "delivery": 196,
+        "sourceDocument": "IMG_1103.png"
+      }
+    ],
+    "source": "IMG_1108.png: безналичная предоплата 3 444 ₽ от 04.11.2026 10:37. Все три зачёта сопоставлены с предоплатой Ozon № 1112 от 04.11.2026 (IMG_1108, ФД 187691) по составу, количествам, ценам и суммам доставки. Ранее предоплата на 3 444 ₽ не была учтена; она внесена один раз за 04.11.2026. Зачёты отдельно не начисляются."
+  },
+  {
+    "id": "c462",
+    "date": "2026-11-24",
+    "product": "Креветки",
+    "supplier": "Фуд Сити",
+    "category": "Рыба и морепродукты",
+    "price": 1700,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261124-shrimp",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 24.11.2026 — креветки, 1 700 ₽ за покупку. Вес и количество не указаны, чек не приложен."
+  },
+  {
+    "id": "c463",
+    "date": "2026-11-25",
+    "product": "Предоплата Ozon № 1894 — хозяйственные товары и доставка",
+    "supplier": "Ozon",
+    "category": "Прочее",
+    "price": 1405,
+    "detailLevel": "undetailed",
+    "priceComparisonEligible": false,
+    "supplierKnown": true,
+    "sourceDocuments": [
+      "IMG_1109.png",
+      "IMG_1117.png"
+    ],
+    "documentKey": "ozon-prepayment-20261125-fd6483",
+    "documentNumber": "1894",
+    "fiscalDocumentNumber": "6483",
+    "documentTime": "15:42",
+    "dateBasis": "fiscal_receipt",
+    "amountBasis": "fiscal_prepayment",
+    "paymentConfirmed": true,
+    "paymentStage": "prepayment",
+    "paymentMethod": "cashless",
+    "documentLines": [
+      {
+        "product": "Губки Clean cat ЛОФТ, чёрные, 10 шт.",
+        "quantity": 1,
+        "unitPrice": 122.82,
+        "amount": 122.82
+      },
+      {
+        "product": "Мешки для мусора, 30 л, 70 шт.",
+        "quantity": 1,
+        "unitPrice": 212.13,
+        "amount": 212.13
+      },
+      {
+        "product": "Бумажные полотенца Zemma Стандарт, 1/2 листа, 4 рулона",
+        "quantity": 3,
+        "unitPrice": 151.78,
+        "amount": 455.34
+      },
+      {
+        "product": "Пакеты для мусора прочные, 300 л, 10 шт.",
+        "quantity": 2,
+        "unitPrice": 209.37,
+        "amount": 418.74
+      },
+      {
+        "product": "Доставка",
+        "quantity": 1,
+        "unitPrice": 195.97,
+        "amount": 195.97
+      }
+    ],
+    "settlementReceipt": {
+      "documentNumber": "827",
+      "fiscalDocumentNumber": "94371",
+      "date": "2026-11-26",
+      "time": "19:04",
+      "amount": 1405,
+      "advanceOffset": 1405,
+      "newPayment": 0,
+      "source": "IMG_1117.png"
     },
-    {
-      "product": "Соль Setra морская мелкая йодированная, 250 г",
-      "quantity": 2,
-      "unitPrice": 108.92,
-      "amount": 217.84
+    "source": "IMG_1109.png: чек Ozon № 1894 от 25.11.2026 15:42, ФД 6483. Безналичная предоплата 1 405 ₽: хозяйственные товары 1 209,03 ₽ и доставка 195,97 ₽. Полностью зачтена чеком № 827 от 26.11.2026 19:04, ФД 94371 (IMG_1117.png): совпадают позиции, количества, цены и доставка. Нового списания нет."
+  },
+  {
+    "id": "c464",
+    "date": "2026-11-26",
+    "product": "Мочёные яблоки",
+    "supplier": "Фуд Сити",
+    "category": "Овощи и фрукты",
+    "price": 1000,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261126-soaked-apples",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 26.11.2026 — мочёные яблоки, 1 000 ₽ за покупку. Вес и количество не указаны."
+  },
+  {
+    "id": "c465",
+    "date": "2026-11-26",
+    "product": "Гранадила и маракуйя — общая сумма",
+    "supplier": "Фуд Сити",
+    "category": "Овощи и фрукты",
+    "price": 3100,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261126-granadilla-passionfruit",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 26.11.2026 — гранадила и маракуйя, 3 100 ₽ вместе. Разбивка суммы, вес и количество не указаны."
+  },
+  {
+    "id": "c466",
+    "date": "2026-11-26",
+    "product": "Баранья нога",
+    "supplier": "Фуд Сити",
+    "category": "Мясо и птица",
+    "price": 2850,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261126-lamb-leg",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 26.11.2026 — баранья нога, 2 850 ₽ за покупку. Вес и количество не указаны."
+  },
+  {
+    "id": "c467",
+    "date": "2026-11-26",
+    "product": "Оливки Каламата и крупные зелёные оливки — общая сумма",
+    "supplier": "Фуд Сити",
+    "category": "Овощи и фрукты",
+    "price": 1950,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261126-olives",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 26.11.2026 — оливки Каламата и крупные зелёные оливки, 1 950 ₽ вместе. Разбивка суммы, вес и количество не указаны."
+  },
+  {
+    "id": "c468",
+    "date": "2026-11-26",
+    "product": "Орехи и сухофрукты — общая сумма",
+    "supplier": "Фуд Сити",
+    "category": "Бакалея",
+    "price": 1100,
+    "documentTotal": 1100,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "documentKey": "foodcity-20261126-img1111",
+    "priceComparisonEligible": false,
+    "source": "IMG_1111.jpeg: товарный чек на 1 100 ₽, орехи и сухофрукты без разбивки. Поставщик и дата подтверждены сообщением; отдельного подтверждения оплаты нет."
+  },
+  {
+    "id": "c469",
+    "date": "2026-11-26",
+    "product": "Накладная на 3 000 ₽ — без расшифровки товара",
+    "supplier": "Фуд Сити",
+    "category": "Прочее",
+    "price": 3000,
+    "documentTotal": 3000,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "documentKey": "foodcity-20261126-img1112",
+    "priceComparisonEligible": false,
+    "source": "IMG_1112.jpeg: итог 3 000 ₽ по накладной и сообщению. Наименование и единица измерения не подтверждены. Дата учёта и поставщик — из сообщения; отдельного подтверждения оплаты нет."
+  },
+  {
+    "id": "c470",
+    "date": "2026-11-26",
+    "product": "Накладная «кур.»",
+    "supplier": "Фуд Сити",
+    "category": "Мясо и птица",
+    "price": 1194,
+    "documentTotal": 1194,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "documentKey": "foodcity-20261126-img1113",
+    "priceComparisonEligible": false,
+    "documentLines": [
+      {
+        "product": "кур.",
+        "qty": 2.17,
+        "unitPrice": 550,
+        "amount": 1194
+      }
+    ],
+    "source": "IMG_1113.jpeg: «кур.», количество 2,170, цена 550 ₽ без указанной единицы; 2,170 × 550 = 1 193,50 ₽, записанный и подтверждённый итог — 1 194 ₽. Поставщик из сообщения; отдельного подтверждения оплаты нет."
+  },
+  {
+    "id": "c471",
+    "date": "2026-11-26",
+    "product": "Овощи и фрукты — общая сумма по накладной",
+    "supplier": "Фуд Сити",
+    "category": "Овощи и фрукты",
+    "price": 10130,
+    "documentTotal": 10130,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "documentKey": "foodcity-20261126-img1114",
+    "priceComparisonEligible": false,
+    "source": "IMG_1114.jpeg: накладная на овощи и фрукты, 10 130 ₽ без разбивки. Поставщик и полная дата из сообщения; отдельного подтверждения оплаты нет."
+  },
+  {
+    "id": "c472",
+    "date": "unknown",
+    "product": "Сметана, хлеб и два вида киселя — чек ВкусВилла",
+    "supplier": "ВкусВилл",
+    "category": "Прочее",
+    "price": 488,
+    "documentTotal": 488,
+    "paidCash": 488,
+    "detailLevel": "itemized",
+    "supplierKnown": true,
+    "documentKey": "vkusvill-fd11181-check197154",
+    "priceComparisonEligible": false,
+    "documentLines": [
+      {
+        "product": "Сметана 15% Вологодская, 300 г",
+        "qty": 1,
+        "unit": "шт",
+        "unitPrice": 135,
+        "amount": 135
+      },
+      {
+        "product": "Хлеб Бородинский бездрожжевой, нарезка, 270 г",
+        "qty": 1,
+        "unit": "шт",
+        "unitPrice": 95,
+        "amount": 95
+      },
+      {
+        "product": "Вишнёвый кисель, 30 г",
+        "qty": 2,
+        "unit": "шт",
+        "unitPrice": 65,
+        "amount": 130
+      },
+      {
+        "product": "Кисель Чёрная смородина",
+        "qty": 2,
+        "unit": "шт",
+        "unitPrice": 64,
+        "amount": 128
+      }
+    ],
+    "source": "IMG_1116.jpeg: ВкусВилл, продажа № 197154, ФД 11181. Итог и оплата наличными — 488 ₽. 1 000 ₽ получено, 512 ₽ сдача; учитывается только итог. Полная дата срезана на фото."
+  },
+  {
+    "id": "c473",
+    "date": "2026-11-26",
+    "product": "Говядина, тонкий край и доставка — оплаченный счёт № ЦБ-261",
+    "supplier": "ИП Иванов",
+    "category": "Мясо и птица",
+    "price": 8633.6,
+    "documentTotal": 8633.6,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "priceComparisonEligible": false,
+    "amountBasis": "invoice_total_payment_confirmed_by_user",
+    "paymentConfirmed": true,
+    "paymentConfirmationBasis": "user_message",
+    "paymentDate": null,
+    "accountingDateBasis": "invoice_date",
+    "documentDate": "2026-11-26",
+    "documentNumber": "ЦБ-261",
+    "documentKey": "ivanov-20261126-cb261",
+    "sourceDocuments": [
+      "IMG_1115.jpeg"
+    ],
+    "documentLines": [
+      {
+        "product": "Говядина, тонкий край (поясничный отруб без кости), замороженная, в вакуумной упаковке",
+        "quantity": 2.936,
+        "unit": "кг",
+        "unitPrice": 2600,
+        "amount": 7633.6
+      },
+      {
+        "product": "Доставка Подмосковье 10–20 км от МКАД",
+        "quantity": 1,
+        "unit": "услуга",
+        "unitPrice": 1000,
+        "amount": 1000
+      }
+    ],
+    "source": "IMG_1115.jpeg: счёт ИП Иванов № ЦБ-261 от 26.11.2026, оплата подтверждена пользователем. Учтён один итог с НДС 8 633,60 ₽: говядина 7 633,60 ₽ и доставка 1 000 ₽. Дата учёта — дата счёта; дата и способ платежа не сообщены. Получение товара не подтверждено."
+  },
+  {
+    "id": "c474",
+    "date": "2026-11-26",
+    "product": "Предоплата Ozon № 688 — мисо-паста и доставка",
+    "supplier": "Ozon",
+    "category": "Крупы и бакалея",
+    "price": 464,
+    "detailLevel": "undetailed",
+    "priceComparisonEligible": false,
+    "supplierKnown": true,
+    "sourceDocuments": [
+      "IMG_1118.png"
+    ],
+    "documentKey": "ozon-prepayment-20261126-fd133521",
+    "documentNumber": "688",
+    "fiscalDocumentNumber": "133521",
+    "documentTime": "09:46",
+    "dateBasis": "fiscal_receipt",
+    "amountBasis": "fiscal_prepayment",
+    "paymentConfirmed": true,
+    "paymentStage": "prepayment",
+    "paymentMethod": "cashless",
+    "documentLines": [
+      {
+        "product": "Мисо-паста из соевых бобов тёмная, Genso, Китай, 1 кг",
+        "quantity": 1,
+        "unitPrice": 439.39,
+        "amount": 439.39
+      },
+      {
+        "product": "Доставка",
+        "quantity": 1,
+        "unitPrice": 24.61,
+        "amount": 24.61
+      }
+    ],
+    "source": "IMG_1118.png: чек Ozon № 688 от 26.11.2026 09:46, ФД 133521. Безналичная предоплата 464 ₽: мисо-паста 439,39 ₽ и доставка 24,61 ₽. Получение товара и зачёт аванса не подтверждены."
+  },
+  {
+    "id": "c475",
+    "date": "2026-11-26",
+    "product": "Предоплата Ozon № 3057 — рисовый уксус, соевый соус и доставка",
+    "supplier": "Ozon",
+    "category": "Крупы и бакалея",
+    "price": 884,
+    "detailLevel": "undetailed",
+    "priceComparisonEligible": false,
+    "supplierKnown": true,
+    "sourceDocuments": [
+      "IMG_1119.png"
+    ],
+    "documentKey": "ozon-prepayment-20261126-fd242190",
+    "documentNumber": "3057",
+    "fiscalDocumentNumber": "242190",
+    "documentTime": "13:00",
+    "dateBasis": "fiscal_receipt",
+    "amountBasis": "fiscal_prepayment",
+    "paymentConfirmed": true,
+    "paymentStage": "prepayment",
+    "paymentMethod": "cashless",
+    "documentLines": [
+      {
+        "product": "Уксус рисовый Tamaki, 470 мл",
+        "quantity": 1,
+        "unitPrice": 223.48,
+        "amount": 223.48
+      },
+      {
+        "product": "Соевый соус WADAKAN Honjozo Koikuchi, тёмный без сахара, Япония, 1 л",
+        "quantity": 1,
+        "unitPrice": 613.64,
+        "amount": 613.64
+      },
+      {
+        "product": "Доставка",
+        "quantity": 1,
+        "unitPrice": 46.88,
+        "amount": 46.88
+      }
+    ],
+    "source": "IMG_1119.png: чек Ozon № 3057 от 26.11.2026 13:00, ФД 242190. Безналичная предоплата 884 ₽: товары 837,12 ₽ и доставка 46,88 ₽. Получение товаров и зачёт аванса не подтверждены."
+  },
+  {
+    "id": "c476",
+    "date": "unknown",
+    "product": "Сливки, йогурт и сахарная пудра — чек ВкусВилла № 11492",
+    "supplier": "ВкусВилл",
+    "category": "Прочее",
+    "price": 250,
+    "documentTotal": 250,
+    "paidCash": 250,
+    "paymentConfirmed": true,
+    "paymentMethod": "cash",
+    "detailLevel": "itemized",
+    "supplierKnown": true,
+    "priceComparisonEligible": false,
+    "documentNumber": "11492",
+    "documentKey": "vkusvill-kkm8506-3-check11492",
+    "sourceDocuments": [
+      "image.jpg"
+    ],
+    "documentLines": [
+      {
+        "product": "Сливки безлактозные ультрапастеризованные 10%, 200 мл",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 98,
+        "amount": 98
+      },
+      {
+        "product": "Йогурт термостатный безлактозный 2,5%",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 87,
+        "amount": 87
+      },
+      {
+        "product": "Пудра сахарная",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 65,
+        "amount": 65
+      }
+    ],
+    "source": "image.jpg: кассовый чек ВкусВилла № 11492. Три позиции на 98 + 87 + 65 = 250 ₽, оплата наличными 250 ₽. Дата на фото не видна. Сумма входит один раз только в общий итог, не распределяется на день или месяц и не используется для сравнения цен."
+  },
+  {
+    "id": "c477",
+    "date": "2026-12-03",
+    "product": "Кимчи, солёные огурцы, оливки Каламата и зелёные оливки — общая сумма",
+    "supplier": "Фуд Сити",
+    "category": "Овощи и фрукты",
+    "price": 2950,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261203-pickles-olives",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — кимчи, солёные огурцы, Каламата и зелёные оливки общей суммой 2 950 ₽. Вес, количество и разбивка по товарам не сообщены; сумма не используется для сравнения цен."
+  },
+  {
+    "id": "c478",
+    "date": "2026-12-03",
+    "product": "Гранадила, маракуйя, манго и драгон фрукт — общая сумма",
+    "supplier": "Фуд Сити",
+    "category": "Овощи и фрукты",
+    "price": 7300,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261203-fruits",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — гранадила, маракуйя, манго и драгон фрукт общей суммой 7 300 ₽. Вес, количество и разбивка по товарам не сообщены; сумма не используется для сравнения цен."
+  },
+  {
+    "id": "c479",
+    "date": "2026-12-03",
+    "product": "Творог и пармезан — общая сумма",
+    "supplier": "Фуд Сити",
+    "category": "Молочные продукты",
+    "price": 2490,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261203-dairy",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — творог и пармезан общей суммой 2 490 ₽. Вес, количество и разбивка по товарам не сообщены; сумма не используется для сравнения цен."
+  },
+  {
+    "id": "c480",
+    "date": "2026-12-03",
+    "product": "Голень индейки",
+    "supplier": "Фуд Сити",
+    "category": "Мясо и птица",
+    "price": 1450,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261203-turkey",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — голень индейки на 1 450 ₽ за покупку. Вес и количество не сообщены; сумма не используется для сравнения цен."
+  },
+  {
+    "id": "c481",
+    "date": "2026-12-01",
+    "product": "Заказ ВкусВилл № 755027460-1 — фактическая покупка",
+    "supplier": "ВкусВилл",
+    "category": "Прочее",
+    "price": 1274,
+    "documentTotal": 1274,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "priceComparisonEligible": false,
+    "documentKey": "vkusvill-order755027460-1",
+    "orderNumber": "755027460-1",
+    "sourceDocuments": [
+      "IMG_1162.png"
+    ],
+    "amountBasis": "order_total_purchase_confirmed_by_user",
+    "dateBasis": "order_day_month_year_from_context",
+    "purchaseConfirmed": true,
+    "purchaseConfirmationBasis": "user_message",
+    "deliveryAmount": 0,
+    "orderWeightKg": 1.323,
+    "documentLines": [
+      {
+        "product": "Смесь для компота «Таёжная», быстрозамороженная",
+        "quantity": 1,
+        "unit": "шт",
+        "amount": 285
+      }
+    ],
+    "unallocatedAmount": 989,
+    "source": "IMG_1162.png: заказ ВкусВилла № 755027460-1 от 1 декабря 16:29 на 1 274 ₽, доставка 0 ₽. Год 2026 — из текущего периода учёта. Пользователь подтвердил, что покупка произведена и является фактической; кассовый чек пока недоступен. Видна полностью одна позиция: смесь для компота «Таёжная» 285 ₽; оставшиеся 989 ₽ не распределены. Заказ учтён одной записью, без начисления товарной строки поверх итога."
+  },
+  {
+    "id": "c482",
+    "date": "2026-12-01",
+    "product": "Предоплата Ozon № 4177 — продукты, бумага для выпечки и доставка (ФД 237043)",
+    "supplier": "Ozon",
+    "category": "Прочее",
+    "price": 7310,
+    "documentTotal": 7310,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "priceComparisonEligible": false,
+    "documentKey": "ozon-prepayment-fd237043-fn121705",
+    "fiscalDocumentNumber": "237043",
+    "documentNumber": "4177",
+    "documentTime": "10:13",
+    "dateBasis": "fiscal_receipt",
+    "sourceDocuments": [
+      "IMG_1163.png",
+      "IMG_1164.png"
+    ],
+    "amountBasis": "fiscal_prepayment",
+    "paymentConfirmed": true,
+    "paymentStage": "prepayment",
+    "paymentMethod": "cashless",
+    "documentLines": [
+      {
+        "lineNumber": 1,
+        "product": "Молоко безлактозное 1,8%, 1 л × 12 шт., Parmalat Comfort",
+        "quantity": 1,
+        "unitPrice": 1706.56,
+        "amount": 1706.56
+      },
+      {
+        "lineNumber": 2,
+        "product": "Сито металлическое 6 см с ободом и ручкой",
+        "quantity": 1,
+        "unitPrice": 111.21,
+        "amount": 111.21
+      },
+      {
+        "lineNumber": 3,
+        "product": "Рис Жасмин длиннозерный Агро-Альянс, 500 г",
+        "quantity": 2,
+        "unitPrice": 129.54,
+        "amount": 259.08
+      },
+      {
+        "lineNumber": 4,
+        "product": "Смесь бурого и дикого риса Агро-Альянс, 500 г",
+        "quantity": 2,
+        "unitPrice": 161.57,
+        "amount": 323.14
+      },
+      {
+        "lineNumber": 5,
+        "product": "Рис Мистраль Италика круглозерный, 500 г",
+        "quantity": 3,
+        "unitPrice": 63.59,
+        "amount": 190.77
+      },
+      {
+        "lineNumber": 6,
+        "product": "Пакет майка OZON FRESH 35+14×61",
+        "quantity": 1,
+        "unitPrice": 7.75,
+        "amount": 7.75
+      },
+      {
+        "lineNumber": 7,
+        "product": "Рис бурый Агро-Альянс, 800 г",
+        "quantity": 2,
+        "unitPrice": 81.76,
+        "amount": 163.52
+      },
+      {
+        "lineNumber": 8,
+        "product": "Томаты Mutti протёртые, 700 г",
+        "quantity": 2,
+        "unitPrice": 342.85,
+        "amount": 685.7
+      },
+      {
+        "lineNumber": 9,
+        "product": "Макароны Pasteroni Ризо № 121, 1000 г",
+        "quantity": 1,
+        "unitPrice": 73,
+        "amount": 73
+      },
+      {
+        "lineNumber": 10,
+        "product": "Бумага для выпечки силиконизированная Bakery Line, 50 м, 38 см",
+        "quantity": 1,
+        "unitPrice": 337.47,
+        "amount": 337.47
+      },
+      {
+        "lineNumber": 11,
+        "product": "Макароны Pasteroni Ризо № 121, 1000 г",
+        "quantity": 1,
+        "unitPrice": 73,
+        "amount": 73
+      },
+      {
+        "lineNumber": 12,
+        "product": "Томаты Mutti протёртые, 500 г",
+        "quantity": 2,
+        "unitPrice": 296.27,
+        "amount": 592.54
+      },
+      {
+        "lineNumber": 13,
+        "product": "Масло оливковое Extra Vergine De Cecco, Италия, 1 л",
+        "quantity": 1,
+        "unitPrice": 1120.2,
+        "amount": 1120.2
+      },
+      {
+        "lineNumber": 14,
+        "product": "Каперсы Federici маринованные, 100 г",
+        "quantity": 2,
+        "unitPrice": 163.86,
+        "amount": 327.72
+      },
+      {
+        "lineNumber": 15,
+        "product": "Бумага для выпечки без силикона, пергамент, 50 м",
+        "quantity": 1,
+        "unitPrice": 301.56,
+        "amount": 301.56
+      },
+      {
+        "lineNumber": 16,
+        "product": "Макароны без глютена Фузилли № 48 Rummo, 400 г",
+        "quantity": 1,
+        "unitPrice": 396.34,
+        "amount": 396.34
+      },
+      {
+        "lineNumber": 17,
+        "product": "Доставка",
+        "quantity": 1,
+        "unitPrice": 640.44,
+        "amount": 640.44
+      }
+    ],
+    "unallocatedAmount": 0,
+    "source": "IMG_1163.png и IMG_1164.png: две части одного чека Ozon № 4177 от 01.12.2026 10:13, ФД 237043. Сопоставлены по совпадающим строкам 9–15, количествам, ценам и суммам. Предварительная оплата безналичными 7 310 ₽: товары 6 669,56 ₽ и доставка 640,44 ₽. Все 17 строк расшифрованы; их сумма равна итогу. Ранее учтённая сумма без даты перенесена на 01.12.2026, нового расхода нет. Две строки макарон по 73 ₽ сохранены раздельно. Получение товаров и зачёт аванса не подтверждены; строки и доставка не прибавляются поверх итога."
+  },
+  {
+    "id": "c483",
+    "date": "2026-12-03",
+    "product": "Смесь для компота",
+    "supplier": "Фуд Сити",
+    "category": "Прочее",
+    "price": 1800,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261203-compote-mix",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — смесь (компот) на 1 800 ₽ за покупку. Состав, вид смеси, вес и количество не сообщены; сумма не используется для сравнения цен."
+  },
+  {
+    "id": "c484",
+    "date": "2026-12-03",
+    "product": "Кальмар",
+    "supplier": "Фуд Сити",
+    "category": "Рыба и морепродукты",
+    "price": 1000,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261203-squid",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — кальмар на 1 000 ₽ за покупку. Вес и количество не сообщены; сумма не используется для сравнения цен."
+  },
+  {
+    "id": "c485",
+    "date": "2026-12-03",
+    "product": "Креветки",
+    "supplier": "Фуд Сити",
+    "category": "Рыба и морепродукты",
+    "price": 1700,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261203-shrimp",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — креветки на 1 700 ₽ за покупку. Вес и количество не сообщены; сумма не используется для сравнения цен."
+  },
+  {
+    "id": "c486",
+    "date": "2026-12-03",
+    "product": "Сибас",
+    "supplier": "Фуд Сити",
+    "category": "Рыба и морепродукты",
+    "price": 850,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261203-seabass",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — сибас на 850 ₽ за покупку. Вес и количество не сообщены; сумма не используется для сравнения цен."
+  },
+  {
+    "id": "c487",
+    "date": "2026-12-03",
+    "product": "Яйца",
+    "supplier": "Фуд Сити",
+    "category": "Яйца",
+    "price": 540,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261203-eggs",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — яйца на 540 ₽ за покупку. Количество и размер упаковки не сообщены; сумма не используется для сравнения цен."
+  },
+  {
+    "id": "c488",
+    "date": "2026-12-01",
+    "product": "Баранья нога",
+    "supplier": "Фуд Сити",
+    "category": "Мясо и птица",
+    "price": 2100,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261201-lamb-leg",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, баранья нога — 2 100 ₽. Пользователь отдельно уточнил день: 1 число, то есть 01.12.2026 в рамках указанного периода. Вес и количество не сообщены; сумма не используется как цена за килограмм или штуку."
+  },
+  {
+    "id": "c489",
+    "date": "2026-12-01",
+    "product": "Овощи, фрукты и зелень — накладная на 12 973 ₽",
+    "supplier": "Фуд Сити",
+    "category": "Овощи и фрукты",
+    "price": 12973,
+    "documentTotal": 12973,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "document_total_user_confirmed",
+    "dateBasis": "document_day_month_user_year",
+    "documentKey": "foodcity-20261201-file197-12973",
+    "sourceDocuments": [
+      "file197.jpg"
+    ],
+    "priceComparisonEligible": false,
+    "source": "Файл 197, image.jpg: рукописная накладная от 1.12, год 2026 и поставщик Фуд Сити — из сообщения пользователя. Указаны овощи, фрукты и зелень общей суммой 12 973 ₽; итог подтверждён пользователем. Товарных сумм, количеств и разбивки нет. Учтён один общий итог, без сравнения товарных цен."
+  },
+  {
+    "id": "c490",
+    "date": "2026-12-03",
+    "product": "Овощи, фрукты, зелень и дополнение — накладная на 10 010 ₽",
+    "supplier": "Фуд Сити",
+    "category": "Овощи и фрукты",
+    "price": 10010,
+    "documentTotal": 10010,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "document_total_user_confirmed",
+    "dateBasis": "document_day_month_user_year",
+    "documentKey": "foodcity-20261203-file198-10010",
+    "sourceDocuments": [
+      "file198.jpg"
+    ],
+    "priceComparisonEligible": false,
+    "documentLines": [
+      {
+        "product": "Овощи, фрукты и зелень — общая сумма",
+        "amount": 9510
+      },
+      {
+        "product": "Дополнение внизу накладной; названия прочитаны неуверенно",
+        "amount": 500
+      }
+    ],
+    "source": "Файл 198, image.jpg: рукописная накладная от 3.12, год 2026 и Фуд Сити — из сообщения пользователя. Основная сумма овощей, фруктов и зелени 9 510 ₽ плюс дополнение внизу 500 ₽ = 10 010 ₽, как указал пользователь. Названия дополнения не восстановлены предположениями. Обе суммы входят в один итог; товарные строки и общий итог повторно не начисляются. Вес, количество и удельные цены не установлены."
+  },
+  {
+    "id": "c491",
+    "date": "2026-12-03",
+    "product": "Три позиции с неясными названиями — накладная на 1 732 ₽",
+    "supplier": "Фуд Сити",
+    "category": "Прочее",
+    "price": 1732,
+    "documentTotal": 1732,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "document_total_user_confirmed",
+    "dateBasis": "document",
+    "documentKey": "foodcity-20261203-file199-1732",
+    "sourceDocuments": [
+      "file199.jpg"
+    ],
+    "priceComparisonEligible": false,
+    "documentLines": [
+      {
+        "product": "Строка 1 — название прочитано неуверенно",
+        "quantityAsWritten": "1,820",
+        "priceAsWritten": "550",
+        "amount": 1000
+      },
+      {
+        "product": "Строка 2 — название прочитано неуверенно",
+        "quantityAsWritten": "0,835",
+        "priceAsWritten": "350",
+        "amount": 292
+      },
+      {
+        "product": "Строка 3 — название прочитано неуверенно",
+        "quantityAsWritten": "0,880",
+        "priceAsWritten": "500",
+        "amount": 440
+      }
+    ],
+    "source": "Файл 199, image.jpg: накладная от 03.12.2026; Фуд Сити — со слов пользователя. Суммы трёх строк 1 000 + 292 + 440 = 1 732 ₽ совпадают с итогом и сообщением. Названия не читаются надёжно; единицы количества не подписаны, килограммы не подразумеваются. Учтён один итог 1 732 ₽, строки отдельно не начислены; сравнение цен исключено."
+  },
+  {
+    "id": "c492",
+    "date": "2026-12-01",
+    "product": "Мясо и кости — накладная на 4 100 ₽",
+    "supplier": "Фуд Сити",
+    "category": "Мясо и птица",
+    "price": 4100,
+    "documentTotal": 4100,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "document_total_user_confirmed",
+    "dateBasis": "document_day_user_month_year",
+    "documentKey": "foodcity-20261201-file200-4100",
+    "sourceDocuments": [
+      "file200.jpg"
+    ],
+    "priceComparisonEligible": false,
+    "documentLines": [
+      {
+        "product": "Задок",
+        "quantityAsWritten": "2,750",
+        "priceAsWritten": "700",
+        "amount": 1925
+      },
+      {
+        "product": "Мясная позиция — название сокращено и прочитано неуверенно",
+        "quantityAsWritten": "2,2",
+        "priceAsWritten": "900",
+        "amount": 1980
+      },
+      {
+        "product": "Кости",
+        "quantityAsWritten": "2",
+        "priceAsWritten": "100",
+        "amount": 200
+      }
+    ],
+    "documentLineTotal": 4105,
+    "documentTotalMinusLineTotal": -5,
+    "source": "Файл 200, image.jpg: рукописная накладная на 4 100 ₽, итог подтверждён пользователем. На бланке день 1; месяц написан неоднозначно, год не заполнен. Дата учёта 01.12.2026: день из бланка, декабрь и год — из сообщения пользователя о датах 01.12.26 и 03.12.26. Поставщик Фуд Сити — со слов пользователя. Суммы строк 1 925 + 1 980 + 200 = 4 105 ₽, на 5 ₽ выше принятого итога; разница не объявлена скидкой и не распределена. Единицы количеств не указаны. Строки не прибавляются к общему итогу, цены не сравниваются."
+  },
+  {
+    "id": "c493",
+    "date": "2026-12-01",
+    "product": "Мясо и птица — накладная на 2 150 ₽",
+    "supplier": "Фуд Сити",
+    "category": "Мясо и птица",
+    "price": 2150,
+    "documentTotal": 2150,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "document_total_user_confirmed",
+    "dateBasis": "document",
+    "documentKey": "foodcity-20261201-file201-2150",
+    "sourceDocuments": [
+      "file201.jpg"
+    ],
+    "priceComparisonEligible": false,
+    "documentLines": [
+      {
+        "product": "Строка 1 — сокращение прочитано неуверенно",
+        "quantityAsWritten": "1,495",
+        "priceAsWritten": "450",
+        "amount": 673
+      },
+      {
+        "product": "Бедро индейки (в документе «бед. индей.»)",
+        "quantityAsWritten": "1,120",
+        "priceAsWritten": "800",
+        "amount": 896
+      },
+      {
+        "product": "Грудка куриная (в документе «гр. кур.»)",
+        "quantityAsWritten": "1,120",
+        "priceAsWritten": "550",
+        "amount": 616
+      }
+    ],
+    "documentLineTotal": 2185,
+    "documentTotalMinusLineTotal": -35,
+    "source": "Файл 201, image.jpg: накладная от 01.12.2026 на 2 150 ₽; итог и Фуд Сити подтверждены пользователем. Суммы строк 673 + 896 + 616 = 2 185 ₽, на 35 ₽ выше принятого итога. Причина расхождения не установлена, скидка не выдумывается, разница по товарам не распределяется. Единицы количеств не указаны, название первой строки читается неоднозначно. Учтён только итог 2 150 ₽, без повторного начисления строк и без сравнения цен."
+  },
+  {
+    "id": "c494",
+    "date": "2026-12-01",
+    "product": "Хрен, сливки, маскарпоне и сметана — накладная К6-6562",
+    "supplier": "Фуд Сити",
+    "category": "Прочее",
+    "price": 1262,
+    "documentTotal": 1262,
+    "detailLevel": "itemized",
+    "supplierKnown": true,
+    "amountBasis": "invoice_total",
+    "dateBasis": "document",
+    "documentKey": "foodcity-k6-6562-20261201",
+    "documentNumber": "К6-6562",
+    "sourceDocuments": [
+      "file202.jpg"
+    ],
+    "priceComparisonEligible": false,
+    "documentLines": [
+      {
+        "product": "Хрен столовый Боярский АВС, 160 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 101,
+        "amount": 101
+      },
+      {
+        "product": "Сливки 20% безлактозные Parmalat Комфорт, 0,5 л",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 380,
+        "amount": 380
+      },
+      {
+        "product": "Маскарпоне Pretto 80%, 250 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 444,
+        "amount": 444
+      },
+      {
+        "product": "Сметана Брест-Литовск 15%, 300 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 106,
+        "amount": 106
+      },
+      {
+        "product": "Сметана Parmalat безлактозная 20%, 300 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 231,
+        "amount": 231
+      }
+    ],
+    "source": "Файл 202, image.jpg: расходная накладная ФУДСИТИ № К6-6562 от 01.12.2026, итог 1 262 ₽. Пять строк: 101 + 380 + 444 + 106 + 231 = 1 262 ₽. В колонке «Количество» по 1 шт.; числа 15, 12, 6 и 12 в товарных описаниях не умножают количество покупки. Документ учтён одной общей суммой, строки отдельно не начислены. Кассовое подтверждение оплаты не представлено. Этот дополнительный документ на 1 262 ₽ не входит в пять перечисленных пользователем итогов накладных. Итог набора не используется как цена единицы."
+  },
+  {
+    "id": "c495",
+    "date": "2026-12-03",
+    "product": "Тунец рубленый, 2 × 170 г — чек ВкусВилла № 8774",
+    "supplier": "ВкусВилл",
+    "category": "Рыба и морепродукты",
+    "price": 444,
+    "documentTotal": 444,
+    "detailLevel": "itemized",
+    "supplierKnown": true,
+    "amountBasis": "fiscal_receipt",
+    "dateBasis": "document",
+    "documentKey": "vkusvill-kkm8506-4-fd8774-20261203",
+    "documentNumber": "8774",
+    "fiscalDocumentNumber": "8774",
+    "documentTime": "20:03",
+    "sourceDocuments": [
+      "file196.jpg"
+    ],
+    "paymentConfirmed": true,
+    "paymentMethod": "cashless",
+    "priceComparisonEligible": false,
+    "documentLines": [
+      {
+        "product": "Тунец полосатый, филе рубленое, 170 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 222,
+        "amount": 222
+      },
+      {
+        "product": "Тунец полосатый, филе рубленое, 170 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 222,
+        "amount": 222
+      }
+    ],
+    "source": "Файл 196, image.jpg: кассовый чек АО ВкусВилл, продажа № 8774, ФД 8774, ККМ 8506.4, от 03.12.2026 20:03. Две отдельные товарные строки тунца по 170 г × 222 ₽, итог и безналичная оплата 444 ₽. Учтён один чек, его товарные строки и платёж повторно не начисляются. Это ВкусВилл по документу, не Фуд Сити."
+  },
+  {
+    "id": "c496",
+    "date": "2026-12-04",
+    "product": "Говядина, тонкий край и доставка — счёт № ЦБ-283, оплачен наличными",
+    "supplier": "ИП Иванов",
+    "category": "Мясо и птица",
+    "price": 8184.15,
+    "documentTotal": 8184.15,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "priceComparisonEligible": false,
+    "amountBasis": "invoice_total_payment_confirmed_by_user",
+    "paymentConfirmed": true,
+    "paymentConfirmationBasis": "user_message",
+    "paymentMethod": "cash",
+    "paidCash": 8184.15,
+    "paymentDate": null,
+    "accountingDateBasis": "invoice_date",
+    "documentDate": "2026-12-04",
+    "documentNumber": "ЦБ-283",
+    "documentKey": "ivanov-20261204-cb283",
+    "sourceDocuments": [
+      "file205.jpg"
+    ],
+    "documentLines": [
+      {
+        "product": "Говядина, тонкий край (поясничный отруб без кости), замороженная, в вакуумной упаковке",
+        "quantity": 2.711,
+        "unit": "кг",
+        "unitPrice": 2650,
+        "amount": 7184.15
+      },
+      {
+        "product": "Доставка по Москве",
+        "quantity": 1,
+        "unit": "услуга",
+        "unitPrice": 1000,
+        "amount": 1000
+      }
+    ],
+    "source": "Файл 205, image.jpg: счёт ИП Иванов № ЦБ-283 от 04.12.2026. Пользователь подтвердил оплату наличными. Учтён один итог с НДС 8 184,15 ₽: говядина 2,711 кг × 2 650 ₽/кг = 7 184,15 ₽ и доставка по Москве 1 000 ₽. НДС уже входит в итог и не прибавляется сверху. Дата учёта — дата счёта 04.12.2026; точная дата наличного платежа отдельно не сообщена. Получение товара не подтверждено; счёт и его оплата не являются двумя расходами. Товарные строки и доставка не начисляются поверх итога, в сравнении цен запись не участвует. Это новый счёт ЦБ-283, а не прежние ЦБ-261 или ЦБ-206."
+  },
+  {
+    "id": "c497",
+    "date": "2026-12-08",
+    "product": "Предоплата Ozon № 1505 — продукты, пакет и доставка (ФД 183926)",
+    "supplier": "Ozon",
+    "category": "Прочее",
+    "price": 1247,
+    "documentTotal": 1247,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "priceComparisonEligible": false,
+    "amountBasis": "fiscal_prepayment",
+    "dateBasis": "fiscal_receipt",
+    "paymentConfirmed": true,
+    "paymentStage": "prepayment",
+    "paymentMethod": "cashless",
+    "documentNumber": "1505",
+    "documentTime": "15:30",
+    "fiscalDocumentNumber": "183926",
+    "fiscalStorageNumber": "7380440903109023",
+    "documentKey": "ozon-20261208-prepayment-fd183926-check1505",
+    "sourceDocuments": [
+      "IMG_1190.png"
+    ],
+    "deliveryAmount": 139.95,
+    "documentLines": [
+      {
+        "product": "Яйцо куриное С0, 10 шт. в упаковке",
+        "quantity": 2,
+        "unit": "упаковка",
+        "unitPrice": 94.31,
+        "amount": 188.62
+      },
+      {
+        "product": "Тунец Капитан Вкусов, филе рубленое в натуральной заливке, 170 г",
+        "quantity": 2,
+        "unit": "шт",
+        "unitPrice": 153.8,
+        "amount": 307.6
+      },
+      {
+        "product": "Пакет майка OZON FRESH 35+14×61",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 7.9,
+        "amount": 7.9
+      },
+      {
+        "product": "Филе бедра индейки Индилайт, охлаждённое, 410 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 301.18,
+        "amount": 301.18
+      },
+      {
+        "product": "Шпинат, 50 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 84.1,
+        "amount": 84.1
+      },
+      {
+        "product": "Томаты Черри красные на ветке, Сладкая ягода, 200 г, РОСТ",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 156.8,
+        "amount": 156.8
+      },
+      {
+        "product": "Чечевица красная Агро-Альянс, 450 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 60.85,
+        "amount": 60.85
+      },
+      {
+        "product": "Доставка",
+        "quantity": 1,
+        "unit": "услуга",
+        "unitPrice": 139.95,
+        "amount": 139.95
+      }
+    ],
+    "unallocatedAmount": 0,
+    "source": "IMG_1190.png: кассовый чек Ozon № 1505 от 08.12.2026 15:30, ФД 183926. Предварительная оплата безналичными 1 247 ₽. Семь товарных строк с пакетом 1 107,05 ₽ и доставка 139,95 ₽; все восемь строк суммируются в итог 1 247 ₽. Яйца — две упаковки по 10 шт., тунец — две банки по 170 г. НДС входит в суммы. Это аванс: получение товаров и зачёт предоплаты не подтверждены, цены исключены из сравнения поставщиков. Учтён один платёж, товарные строки, доставка и итог не прибавляются повторно. Не связан с предыдущим чеком ВкусВилла № 8774 на тунец или другими предоплатами Ozon."
+  },
+  {
+    "id": "c498",
+    "date": "2026-12-09",
+    "product": "Голень индейки",
+    "supplier": "Фуд Сити",
+    "category": "Мясо и птица",
+    "price": 1100,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261209-turkey",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 09.12.2026 — голень индейки на 1 100 ₽ за покупку. Вес и количество не сообщены; сумма не используется для сравнения цен. Это новая покупка за 9 декабря, а не корректировка покупки от 3 декабря."
+  },
+  {
+    "id": "c499",
+    "date": "2026-12-09",
+    "product": "Огурцы солёные, кимчи, оливки Каламата и зелёные оливки — общая сумма",
+    "supplier": "Фуд Сити",
+    "category": "Овощи и фрукты",
+    "price": 1720,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261209-pickles-olives",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 09.12.2026 — огурцы солёные, кимчи, оливки Каламата и зелёные оливки общей суммой 1 720 ₽. Вес, количество и разбивка суммы между товарами не сообщены; сумма не используется для сравнения цен. Учтена одна групповая покупка, а не четыре покупки по 1 720 ₽. Это новая покупка за 9 декабря, а не корректировка покупки от 3 декабря."
+  },
+  {
+    "id": "c500",
+    "date": "2026-12-08",
+    "product": "Орехи ассорти — накладная, файл 196 от 08.12.2026",
+    "supplier": "Фуд Сити",
+    "category": "Крупы и бакалея",
+    "price": 1400,
+    "documentTotal": 1400,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "supplierBasis": "user_message_context",
+    "amountBasis": "document_total_confirmed_by_user",
+    "dateBasis": "document_date",
+    "documentKey": "foodcity-20261208-nuts-file196",
+    "sourceDocuments": [
+      "file196-08-12-2026.jpg"
+    ],
+    "documentLines": [
+      {
+        "product": "Орехи ассорти",
+        "amount": 1400
+      }
+    ],
+    "priceComparisonEligible": false,
+    "source": "Новая партия накладных, файл 196 (image.jpg): орехи ассорти, дата 08.12.2026 и итог 1 400 ₽ читаются на документе; сумма подтверждена пользователем. Поставщик Фуд Сити — из контекста сообщения пользователя о закупках этой партии. Количество, вес и цена за единицу не указаны. В расходы включён один итог 1 400 ₽, строка документа повторно не начисляется; запись исключена из сравнения цен. Это не прежний файл 196 с чеком ВкусВилла на 444 ₽ от 03.12.2026."
+  },
+  {
+    "id": "c501",
+    "date": "2026-12-09",
+    "product": "Бедро индейки, куриное филе и мясная позиция 3 — накладная, файл 197",
+    "supplier": "Фуд Сити",
+    "category": "Мясо и птица",
+    "price": 3150,
+    "documentTotal": 3150,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "supplierBasis": "user_message_context",
+    "amountBasis": "document_total_confirmed_by_user",
+    "dateBasis": "document_date",
+    "documentKey": "foodcity-20261209-poultry-file197",
+    "sourceDocuments": [
+      "file197-09-12-2026.jpg"
+    ],
+    "documentLines": [
+      {
+        "product": "Бедро индейки",
+        "quantityText": "2,240",
+        "priceText": "800",
+        "amount": 1750
+      },
+      {
+        "product": "Куриное филе",
+        "quantityText": "1",
+        "priceText": "560",
+        "amount": 550
+      },
+      {
+        "product": "Мясная позиция 3 — название неразборчиво",
+        "quantityText": "1,960",
+        "priceText": "450",
+        "amount": 850
+      }
+    ],
+    "documentLineTotal": 3150,
+    "priceComparisonEligible": false,
+    "source": "Новая партия накладных, файл 197 (image.jpg), дата 09.12.2026. Итог пользователя и документа — 3 150 ₽; записанные суммы строк 1 750 + 550 + 850 = 3 150 ₽. Читаются бедро индейки и куриное филе; название третьей строки не восстановлено. В графе количества указаны 2,240; 1; 1,960 без явных единиц измерения; в графе цены 800; 560; 450. Произведения этих значений не совпадают с записанными суммами строк; количества, цены и суммы не исправлены и не используются для сравнения цен. Поставщик Фуд Сити — по контексту сообщения пользователя. Учтён один итог документа; прежняя накладная file197 от 01.12.2026 не изменена."
+  },
+  {
+    "id": "c502",
+    "date": "2026-12-09",
+    "product": "Палтус и креветки — накладная, файл 198, дата подтверждена пользователем",
+    "supplier": "Фуд Сити",
+    "category": "Рыба и морепродукты",
+    "price": 2800,
+    "documentTotal": 2800,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "supplierBasis": "user_message_context",
+    "amountBasis": "document_total_confirmed_by_user",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-20261209-halibut-shrimp-file198",
+    "sourceDocuments": [
+      "file198-09-12-2026.jpg"
+    ],
+    "documentLines": [
+      {
+        "product": "Палтус",
+        "quantityText": "0,7",
+        "priceText": "1800",
+        "amount": 1300
+      },
+      {
+        "product": "Креветки",
+        "quantityText": "1 шт.",
+        "amount": 1500
+      }
+    ],
+    "documentLineTotal": 2800,
+    "priceComparisonEligible": false,
+    "source": "Новая партия накладных, файл 198 (image.jpg): палтус 1 300 ₽ и креветки 1 500 ₽, итог 2 800 ₽ совпадает с суммой пользователя. На документе даты нет; пользователь отдельно подтвердил 9 декабря, учтено 09.12.2026. Поставщик Фуд Сити — по контексту сообщения о партии. Для палтуса записаны количество 0,7 без единицы и цена 1800; произведение 1 260 ₽ не равно записанной сумме 1 300 ₽. Значения не исправлены и в сравнение цен не включены. Для креветок указано 1 шт., вес не сообщён. Учтён один итог, строки не начисляются повторно. Прежняя овощная накладная file198 от 03.12.2026 не изменена."
+  },
+  {
+    "id": "c503",
+    "date": "2026-12-09",
+    "product": "Овощи, фрукты и зелень — общая сумма накладной, файл 200",
+    "supplier": "Фуд Сити",
+    "category": "Овощи и фрукты",
+    "price": 18750,
+    "documentTotal": 18750,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "supplierBasis": "user_message_context",
+    "amountBasis": "document_total_confirmed_by_user",
+    "dateBasis": "document_day_month_user_year_context",
+    "documentKey": "foodcity-20261209-produce-file200",
+    "sourceDocuments": [
+      "file200-09-12-2026.jpg"
+    ],
+    "priceComparisonEligible": false,
+    "source": "Новая партия накладных, файл 200 (image.jpg): овощи, фрукты и зелень общей суммой 18 750 ₽, итог читается на документе и подтверждён пользователем. На документе указано 9 декабря без года; 2026 год — из контекста сообщения пользователя. Поставщик Фуд Сити — из сообщения о закупках партии. Отдельные товары, веса, количества и распределение суммы не указаны, не домыслены; учтена одна групповая покупка и исключена из сравнения цен. Прежняя мясная накладная file200 от 01.12.2026 не изменена."
+  },
+  {
+    "id": "c504",
+    "date": "2026-12-09",
+    "product": "Мясо, кости и баранина — накладная, файл 201, расхождение строк 20 ₽",
+    "supplier": "Фуд Сити",
+    "category": "Мясо и птица",
+    "price": 2350,
+    "documentTotal": 2350,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "supplierBasis": "user_message_context",
+    "amountBasis": "document_total_confirmed_by_user",
+    "dateBasis": "document_date",
+    "documentKey": "foodcity-20261209-meat-bones-file201",
+    "sourceDocuments": [
+      "file201-09-12-2026.jpg"
+    ],
+    "documentLines": [
+      {
+        "product": "Мясо — рукописное уточнение неразборчиво",
+        "quantityText": "1,750",
+        "priceText": "700",
+        "amount": 1220
+      },
+      {
+        "product": "Кости",
+        "quantityText": "2,7",
+        "priceText": "100",
+        "amount": 250
+      },
+      {
+        "product": "Баранина",
+        "quantityText": "1,4",
+        "priceText": "650",
+        "amount": 900
+      }
+    ],
+    "documentLineTotal": 2370,
+    "documentTotalMinusLineTotal": -20,
+    "priceComparisonEligible": false,
+    "source": "Новая партия накладных, файл 201 (image.jpg), дата 09.12.2026. Принят итог документа, подтверждённый пользователем, 2 350 ₽. Записанные суммы строк 1 220 + 250 + 900 = 2 370 ₽, на 20 ₽ больше итога. Расхождение сохранено: скидка или исправленная строка не домыслены, дополнительные 20 ₽ не начислены. Уточнение названия мяса в первой строке неразборчиво; кости и баранина читаются. Количества 1,750; 2,7; 1,4 и цены 700; 100; 650 перенесены как текст без домысливания единиц; произведения также отличаются от записанных сумм. Поставщик Фуд Сити — по контексту сообщения пользователя. Строки и итог учтены без двойного начисления, запись исключена из сравнения цен; прежняя накладная file201 от 01.12.2026 не изменена."
+  },
+  {
+    "id": "c505",
+    "date": "2026-12-09",
+    "product": "Яйца, масло растительное, масло сливочное и пармезан (Аргентина) — общая сумма",
+    "supplier": "Фуд Сити",
+    "category": "Прочее",
+    "price": 2130,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261209-eggs-oils-butter-parmesan",
+    "priceComparisonEligible": false,
+    "source": "Сообщение пользователя: Фуд Сити, 09.12.2026 — яйца, масло растительное, масло сливочное и пармезан (Аргентина) общей суммой 2 130 ₽. Вес, количество, отдельные цены и распределение суммы по товарам не сообщены; учтена одна групповая покупка, сумма исключена из сравнения удельных цен. Это отдельная покупка, не товарные строки пяти приложенных накладных на 28 450 ₽; суммы по четырём товарам не начисляются повторно."
+  },
+  {
+    "id": "c506",
+    "date": "2026-12-09",
+    "product": "Покупка ВкусВилла — чек № 1148, полный расчёт ранее внесённым авансом",
+    "supplier": "ВкусВилл",
+    "category": "Прочее",
+    "price": 1802,
+    "documentTotal": 1802,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "priceComparisonEligible": false,
+    "amountBasis": "previously_unrecorded_advance_confirmed_by_full_settlement",
+    "dateBasis": "advance_payment_date_confirmed_by_user",
+    "paymentConfirmed": true,
+    "paymentConfirmationBasis": "fiscal_advance_offset_and_user_payment_date",
+    "advancePayment": {
+      "amount": 1802,
+      "date": "2026-12-09",
+      "dateBasis": "user_message",
+      "paymentMethod": null
     },
-    {
-      "product": "Макароны Barilla Пенне Ригате № 73, 450 г",
-      "quantity": 2,
-      "unitPrice": 83.36,
-      "amount": 166.72
+    "documentDate": "2026-12-09",
+    "documentTime": "12:52",
+    "documentNumber": "1148",
+    "fiscalDocumentNumber": "37486",
+    "documentKey": "vkusvill-20261209-fd37486-check1148",
+    "sourceDocuments": [
+      "IMG_1198.png",
+      "IMG_1199.png"
+    ],
+    "settlementReceipt": {
+      "date": "2026-12-09",
+      "time": "12:52",
+      "documentNumber": "1148",
+      "fiscalDocumentNumber": "37486",
+      "amount": 1802,
+      "advanceOffset": 1802,
+      "newPayment": 0,
+      "paidCash": 0,
+      "paidCashless": 0
     },
-    {
-      "product": "Кукуруза Бондюэль сладкая, 170 г",
-      "quantity": 2,
-      "unitPrice": 97.27,
-      "amount": 194.54
+    "documentLines": [
+      {
+        "product": "Пакет-майка ВкусВилл, малый",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 8,
+        "amount": 8
+      },
+      {
+        "product": "Хлебцы Зерновые",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 148,
+        "amount": 148
+      },
+      {
+        "product": "Сметана РостАгроЭкспорт 10%, 320 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 119,
+        "amount": 119
+      },
+      {
+        "product": "Изделие хлебобулочное Бородинский, бездрожжевой, нарезка, 270 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 98,
+        "amount": 98
+      },
+      {
+        "product": "Йогурт Teos Греческий 2%, 250 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 125,
+        "amount": 125
+      },
+      {
+        "product": "Редис дайкон, 600 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 165,
+        "amount": 165
+      },
+      {
+        "product": "Сметана безлактозная 15%, 350 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 161,
+        "amount": 161
+      },
+      {
+        "product": "Кисель Чёрная смородина",
+        "quantity": 6,
+        "unit": "шт",
+        "unitPrice": 68,
+        "amount": 408
+      },
+      {
+        "product": "Смесь для компота Таёжная, быстрозамороженная",
+        "quantity": 2,
+        "unit": "шт",
+        "unitPrice": 285,
+        "amount": 570
+      }
+    ],
+    "unallocatedAmount": 0,
+    "source": "IMG_1198.png и IMG_1199.png — две части одного чека ВкусВилла № 1148, ФД 37486, от 09.12.2026 12:52; на обоих снимках совпадает строка йогурта Teos за 125 ₽, она учтена один раз. Девять уникальных товарных строк: 8 + 148 + 119 + 98 + 125 + 165 + 161 + 408 + 570 = 1 802 ₽. Полный расчёт за счёт предварительной оплаты (аванса) на 1 802 ₽, наличными и безналичными по чеку 0 ₽. Ранее в дашборде аванс или покупка на 1 802 ₽ не найдены. В ответ на вопрос о дате первоначальной оплаты пользователь подтвердил 9 декабря. Сумма включена в учёт один раз за 09.12.2026 как ранее не отражённая оплата; сам чек зачёта, его строки и два снимка не создают повторных расходов. Способ первоначальной оплаты не сообщён. НДС входит в суммы. Не связан с заказом ВкусВилла от 01.12 на 1 274 ₽ или чеками на другие суммы. Реквизиты покупателя в публичный дашборд не переносятся, оригиналы сохранены отдельно; общий итог покупки не используется как удельная цена товара."
+  },
+  {
+    "id": "c507",
+    "date": "2026-12-09",
+    "product": "Фета (овечья)",
+    "supplier": "Фуд Сити",
+    "category": "Молочные продукты",
+    "price": 1600,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "priceComparisonEligible": false,
+    "amountBasis": "user_message",
+    "dateBasis": "user_message",
+    "documentKey": "foodcity-user-20261209-sheep-feta",
+    "source": "Сообщение пользователя: Фуд Сити, 09.12.2026 — фета (овечья) на 1 600 ₽ за покупку. Вес и количество не указаны, цена за единицу не рассчитывается; сумма исключена из сравнения цен. Это новая покупка за 9 декабря, не замена овечьей феты от 24 ноября на 1 900 ₽ и не часть ранее учтённой группы на 2 130 ₽ с пармезаном."
+  },
+  {
+    "id": "c508",
+    "date": "2026-12-10",
+    "product": "Томатная паста, копчёная паприка, лимоны и душистый перец — чек № 12711",
+    "supplier": "ВкусВилл",
+    "category": "Прочее",
+    "price": 263.6,
+    "documentTotal": 263.6,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "priceComparisonEligible": false,
+    "amountBasis": "fiscal_full_payment",
+    "dateBasis": "fiscal_receipt",
+    "paymentConfirmed": true,
+    "paymentConfirmationBasis": "fiscal_receipt",
+    "paymentMethod": "cashless",
+    "paidCashless": 263.6,
+    "paymentDate": "2026-12-10",
+    "documentDate": "2026-12-10",
+    "documentTime": "11:45",
+    "documentNumber": "12711",
+    "fiscalDocumentNumber": "12711",
+    "documentKey": "vkusvill-20261210-fd12711-kkm8506-3",
+    "sourceDocuments": [
+      "file206-vkusvill-12711-20261210.jpg"
+    ],
+    "documentLines": [
+      {
+        "product": "Томатная паста, 140 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 64,
+        "amount": 64
+      },
+      {
+        "product": "Паприка копчёная красная молотая",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 57,
+        "amount": 57
+      },
+      {
+        "product": "Лимоны",
+        "quantity": 0.28,
+        "unit": "кг",
+        "unitPrice": 220,
+        "amount": 61.6
+      },
+      {
+        "product": "Перец душистый, горошек",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 81,
+        "amount": 81
+      }
+    ],
+    "unallocatedAmount": 0,
+    "source": "Файл 206, image.jpg: АО ВкусВилл, продажа № 12711, ФД 12711, ККМ 8506.3, дата 10.12.2026 11:45. Четыре товарные строки: томатная паста 140 г — 1 шт. × 64 ₽; паприка копчёная красная молотая — 1 шт. × 57 ₽; лимоны — 0,28 кг × 220 ₽/кг = 61,60 ₽; перец душистый горошек — 1 шт. × 81 ₽. Итого и безналичная оплата 263,60 ₽, сумма строк совпадает с итогом. Это оплаченный чек, не зачёт аванса и не чек ВкусВилла № 1148 за 9 декабря. Итог учтён одной записью; платёж, товарные строки и включённый НДС не прибавлены повторно. Веса специй, кроме указанной массы томатной пасты, не домыслены; суммарная цена чека не используется как удельная цена товара. АТОЛ — марка кассы, поставщик по документу — ВкусВилл. Реквизиты покупателя в дашборд не переносятся, оригинал сохранён отдельно."
+  },
+  {
+    "id": "c509",
+    "date": "2026-12-11",
+    "product": "Говядина на кости, мякоть, куриное бедро, желатин и пакет — продажа № 192570",
+    "supplier": "ИП Базанкова Мария Викторовна",
+    "category": "Мясо и птица",
+    "price": 3330,
+    "documentTotal": 3330,
+    "grossAmount": 3331.2,
+    "discountAmount": 1.2,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "priceComparisonEligible": false,
+    "amountBasis": "fiscal_net_total_after_discount",
+    "dateBasis": "fiscal_receipt",
+    "paymentConfirmed": true,
+    "paymentConfirmationBasis": "fiscal_receipt",
+    "paymentMethod": "cash",
+    "paidCash": 3330,
+    "cashTendered": 5150,
+    "cashChange": 1820,
+    "paymentDate": "2026-12-11",
+    "documentDate": "2026-12-11",
+    "documentTime": "09:55",
+    "documentNumber": "192570",
+    "documentNumberType": "sale",
+    "shiftNumber": "2387",
+    "documentKey": "bazankova-20261211-sale192570-shift2387",
+    "sourceDocuments": [
+      "file208-bazankova-192570-20261211.jpg"
+    ],
+    "documentLines": [
+      {
+        "product": "Бульонка говяжья на кости",
+        "quantity": 0.456,
+        "unit": "кг",
+        "unitPrice": 949.66,
+        "amount": 433.04,
+        "grossAmount": 433.2,
+        "discountAmount": 0.16
+      },
+      {
+        "product": "Бульонка говяжья на кости",
+        "quantity": 1,
+        "unit": "кг",
+        "unitPrice": 949.67,
+        "amount": 949.67,
+        "grossAmount": 950,
+        "discountAmount": 0.33
+      },
+      {
+        "product": "Мякоть говяжья для варки, тушения",
+        "quantity": 0.85,
+        "unit": "кг",
+        "unitPrice": 1249.54,
+        "amount": 1062.11,
+        "grossAmount": 1062.5,
+        "discountAmount": 0.39
+      },
+      {
+        "product": "Бедро куриное без кожи, без кости",
+        "quantity": 0.934,
+        "unit": "кг",
+        "unitPrice": 749.73,
+        "amount": 700.25,
+        "grossAmount": 700.5,
+        "discountAmount": 0.25
+      },
+      {
+        "product": "Пакет большой",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 5,
+        "amount": 5,
+        "grossAmount": 5,
+        "discountAmount": 0
+      },
+      {
+        "product": "Желатин, 40 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 89.97,
+        "amount": 89.97,
+        "grossAmount": 90,
+        "discountAmount": 0.03
+      },
+      {
+        "product": "Желатин, 40 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 89.96,
+        "amount": 89.96,
+        "grossAmount": 90,
+        "discountAmount": 0.04
+      }
+    ],
+    "unallocatedAmount": 0,
+    "source": "Файл 208, image.jpg: кассовый чек ИП Базанкова Мария Викторовна, продажа № 192570, смена № 2387, дата 11.12.2026 09:55. Семь реальных товарных строк после скидок: 433,04 + 949,67 + 1 062,11 + 700,25 + 5 + 89,97 + 89,96 = 3 330 ₽. Две строки говядины на кости и две строки желатина сохранены раздельно, это не дубли. Общая стоимость до скидки 3 331,20 ₽, скидка 1,20 ₽ уже отражена в товарных суммах; второй раз не вычитается. Наличными передано и получено кассой 5 150 ₽, сдача 1 820 ₽, чистая оплата 3 330 ₽. В расходы включён один итог 3 330 ₽, не переданные наличные 5 150 ₽. НДС не начисляется: документ указывает сумму без НДС 3 330 ₽. Итог, строки, скидка, внесённые наличные и сдача не создают дополнительных расходов. Продавец сохранён под уже используемым в дашборде именем ИП Базанкова Мария Викторовна; прежние покупки не заменены. Кассир и адрес не перенесены в публичный дашборд, оригинал сохранён отдельно. Общий итог не используется как удельная цена товара."
+  },
+  {
+    "id": "c510",
+    "date": "2026-12-10",
+    "product": "Хлеб, томаты черри и пакет — ВкусВилл № 2972, расчёт авансом",
+    "supplier": "ВкусВилл",
+    "category": "Прочее",
+    "price": 383,
+    "documentTotal": 383,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "priceComparisonEligible": false,
+    "amountBasis": "previously_unrecorded_advance_confirmed_by_full_settlement",
+    "dateBasis": "advance_payment_date_confirmed_by_user",
+    "paymentConfirmed": true,
+    "paymentConfirmationBasis": "fiscal_advance_offset_and_user_payment_date",
+    "advancePayment": {
+      "amount": 383,
+      "date": "2026-12-10",
+      "dateBasis": "user_message",
+      "paymentMethod": null
     },
-    {
-      "product": "Рис Жасмин Агро-Альянс, 500 г",
-      "quantity": 2,
-      "unitPrice": 117.67,
-      "amount": 235.34
+    "documentDate": "2026-12-10",
+    "documentTime": "16:10",
+    "documentNumber": "2972",
+    "fiscalDocumentNumber": "88202",
+    "documentKey": "vkusvill-20261210-fd88202-check2972",
+    "sourceDocuments": [
+      "IMG_1202.png"
+    ],
+    "settlementReceipt": {
+      "date": "2026-12-10",
+      "time": "16:10",
+      "documentNumber": "2972",
+      "fiscalDocumentNumber": "88202",
+      "amount": 383,
+      "advanceOffset": 383,
+      "newPayment": 0,
+      "paidCash": 0,
+      "paidCashless": 0
     },
-    {
-      "product": "Кускус Агро-Альянс, 450 г",
-      "quantity": 2,
-      "unitPrice": 123.1,
-      "amount": 246.2
+    "documentLines": [
+      {
+        "product": "Пакет-майка ВкусВилл, малый",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 8,
+        "amount": 8
+      },
+      {
+        "product": "Хлеб «На кефире с сывороткой», нарезка",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 100,
+        "amount": 100
+      },
+      {
+        "product": "Томаты черри «Виноградные» сладкие, 200 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 275,
+        "amount": 275
+      }
+    ],
+    "unallocatedAmount": 0,
+    "source": "IMG_1202.png: ВкусВилл, чек № 2972, ФД 88202, от 2026-12-10 16:10. Полный расчёт зачётом предварительной оплаты на 383 ₽. Все 3 строк сходятся с итогом; НДС и доставка входят в суммы. Новая оплата по чеку — 0 ₽. Соответствующий аванс ранее в дашборде не найден; пользователь подтвердил дату первоначальной оплаты 2026-12-10. Эта первоначальная оплата впервые учтена одной записью, сам зачёт и товарные строки отдельно расходов не создают. Способ первоначальной оплаты не сообщён. Загрузки 210/213 (ВкусВилл) и 211/212 (Ozon) побайтно повторяются: по одному документу на каждую пару. Оригиналы сохранены отдельно, реквизиты покупателя не публикуются. Итог не является ценой за единицу товара и исключён из ценового сравнения."
+  },
+  {
+    "id": "c511",
+    "date": "2026-12-11",
+    "product": "Продукты, пакет и доставка — Ozon № 150, расчёт авансом",
+    "supplier": "Ozon",
+    "category": "Прочее",
+    "price": 1232.2,
+    "documentTotal": 1232.2,
+    "detailLevel": "undetailed",
+    "supplierKnown": true,
+    "priceComparisonEligible": false,
+    "amountBasis": "previously_unrecorded_advance_confirmed_by_full_settlement",
+    "dateBasis": "advance_payment_date_confirmed_by_user",
+    "paymentConfirmed": true,
+    "paymentConfirmationBasis": "fiscal_advance_offset_and_user_payment_date",
+    "advancePayment": {
+      "amount": 1232.2,
+      "date": "2026-12-11",
+      "dateBasis": "user_message",
+      "paymentMethod": null
     },
-    {
-      "product": "Кокосовый напиток Aroy-d 70%, 500 мл",
-      "quantity": 4,
-      "unitPrice": 219.98,
-      "amount": 879.92
+    "documentDate": "2026-12-11",
+    "documentTime": "15:30",
+    "documentNumber": "150",
+    "fiscalDocumentNumber": "206150",
+    "documentKey": "ozon-20261211-fd206150-check150",
+    "sourceDocuments": [
+      "IMG_1207.png"
+    ],
+    "settlementReceipt": {
+      "date": "2026-12-11",
+      "time": "15:30",
+      "documentNumber": "150",
+      "fiscalDocumentNumber": "206150",
+      "amount": 1232.2,
+      "advanceOffset": 1232.2,
+      "newPayment": 0
     },
-    {
-      "product": "Соль Полесье Экстра, 1 кг",
-      "quantity": 1,
-      "unitPrice": 20,
-      "amount": 20
-    },
-    {
-      "product": "Лавровый лист Ozon Fresh, 40 г",
-      "quantity": 1,
-      "unitPrice": 196.17,
-      "amount": 196.17
-    },
-    {
-      "product": "Перец чёрный Kotanyi горошком, 15 г",
-      "quantity": 2,
-      "unitPrice": 76.35,
-      "amount": 152.7
-    },
-    {
-      "product": "Приправа Kotanyi для картофеля с копчёной паприкой, 20 г",
-      "quantity": 2,
-      "unitPrice": 57.37,
-      "amount": 114.74
-    },
-    {
-      "product": "Томаты сушёные Ozon Fresh, 150 г",
-      "quantity": 1,
-      "unitPrice": 193.44,
-      "amount": 193.44
-    },
-    {
-      "product": "Доставка",
-      "quantity": 1,
-      "unitPrice": 200.93,
-      "amount": 200.93
-    }
-  ],
-  "source": "IMG_1107.png: Ozon, ФД 248546, предоплата безналичными 2 827 ₽, включая доставку 200,93 ₽. Дата и номер кассового чека не видны; учтено один раз только в общем итоге, без распределения по дням или месяцам. Предоплата не подтверждает получение товара."
-},
-{
-  "id": "c461",
-  "date": "2026-11-04",
-  "product": "Предоплата Ozon № 1112 — зачтена тремя чеками",
-  "supplier": "Ozon",
-  "category": "Без детализации",
-  "price": 3444,
-  "detailLevel": "undetailed",
-  "priceComparisonEligible": false,
-  "supplierKnown": true,
-  "sourceDocuments": [
-    "IMG_1108.png",
-    "IMG_1106.png",
-    "IMG_1105.png",
-    "IMG_1103.png"
-  ],
-  "documentKey": "ozon-prepayment-fd187691",
-  "documentNumber": "1112",
-  "fiscalDocumentNumber": "187691",
-  "documentTime": "10:37",
-  "dateBasis": "fiscal_receipt",
-  "amountBasis": "fiscal_prepayment",
-  "paymentConfirmed": true,
-  "paymentStage": "prepayment",
-  "paymentMethod": "cashless",
-  "documentLines": [
-    {
-      "product": "Масло кунжутное Real Tang, 150 мл",
-      "quantity": 1,
-      "unitPrice": 245.63,
-      "amount": 245.63
-    },
-    {
-      "product": "Булгур Агро-Альянс, 450 г",
-      "quantity": 2,
-      "unitPrice": 39,
-      "amount": 78
-    },
-    {
-      "product": "Средство для кухни SYNERGETIC, 0,5 л",
-      "quantity": 1,
-      "unitPrice": 202.4,
-      "amount": 202.4
-    },
-    {
-      "product": "Фетучини Rummo № 89, набор 500 г × 2",
-      "quantity": 1,
-      "unitPrice": 870,
-      "amount": 870
-    },
-    {
-      "product": "Средство для кухни BioMio, сменный блок 500 мл × 2",
-      "quantity": 1,
-      "unitPrice": 401.97,
-      "amount": 401.97
-    },
-    {
-      "product": "Гречка зелёная Агро-Альянс, 450 г",
-      "quantity": 2,
-      "unitPrice": 73.77,
-      "amount": 147.54
-    },
-    {
-      "product": "Перловая крупа Мистраль Барли, 500 г",
-      "quantity": 2,
-      "unitPrice": 153.76,
-      "amount": 307.52
-    },
-    {
-      "product": "Томаты Mutti протёртые, 500 г",
-      "quantity": 2,
-      "unitPrice": 278.8,
-      "amount": 557.6
-    },
-    {
-      "product": "Лапша SONOKO Удон, 300 г",
-      "quantity": 1,
-      "unitPrice": 112.76,
-      "amount": 112.76
-    },
-    {
-      "product": "Доставка",
-      "quantity": 1,
-      "unitPrice": 520.58,
-      "amount": 520.58
-    }
-  ],
-  "advanceStatus": "fully_offset",
-  "settlements": [
-    {
-      "date": "2026-11-05",
-      "documentNumber": "416",
-      "fiscalDocumentNumber": "44993",
-      "receiptTotal": 1969,
-      "delivery": 195.98,
-      "sourceDocument": "IMG_1106.png"
-    },
-    {
-      "date": "2026-11-06",
-      "documentNumber": "328",
-      "fiscalDocumentNumber": "54637",
-      "receiptTotal": 409,
-      "delivery": 128.6,
-      "sourceDocument": "IMG_1105.png"
-    },
-    {
-      "date": "2026-11-07",
-      "documentNumber": "3923",
-      "fiscalDocumentNumber": "47297",
-      "receiptTotal": 1066,
-      "delivery": 196,
-      "sourceDocument": "IMG_1103.png"
-    }
-  ],
-  "source": "IMG_1108.png: безналичная предоплата 3 444 ₽ от 04.11.2026 10:37. Все три зачёта сопоставлены с предоплатой Ozon № 1112 от 04.11.2026 (IMG_1108, ФД 187691) по составу, количествам, ценам и суммам доставки. Ранее предоплата на 3 444 ₽ не была учтена; она внесена один раз за 04.11.2026. Зачёты отдельно не начисляются."
-},
-{
-  "id": "c462",
-  "date": "2026-11-24",
-  "product": "Креветки",
-  "supplier": "Фуд Сити",
-  "category": "Рыба и морепродукты",
-  "price": 1700,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261124-shrimp",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 24.11.2026 — креветки, 1 700 ₽ за покупку. Вес и количество не указаны, чек не приложен."
-},
-{
-  "id": "c463",
-  "date": "2026-11-25",
-  "product": "Предоплата Ozon № 1894 — хозяйственные товары и доставка",
-  "supplier": "Ozon",
-  "category": "Прочее",
-  "price": 1405,
-  "detailLevel": "undetailed",
-  "priceComparisonEligible": false,
-  "supplierKnown": true,
-  "sourceDocuments": ["IMG_1109.png", "IMG_1117.png"],
-  "documentKey": "ozon-prepayment-20261125-fd6483",
-  "documentNumber": "1894",
-  "fiscalDocumentNumber": "6483",
-  "documentTime": "15:42",
-  "dateBasis": "fiscal_receipt",
-  "amountBasis": "fiscal_prepayment",
-  "paymentConfirmed": true,
-  "paymentStage": "prepayment",
-  "paymentMethod": "cashless",
-  "documentLines": [
-    {"product": "Губки Clean cat ЛОФТ, чёрные, 10 шт.", "quantity": 1, "unitPrice": 122.82, "amount": 122.82},
-    {"product": "Мешки для мусора, 30 л, 70 шт.", "quantity": 1, "unitPrice": 212.13, "amount": 212.13},
-    {"product": "Бумажные полотенца Zemma Стандарт, 1/2 листа, 4 рулона", "quantity": 3, "unitPrice": 151.78, "amount": 455.34},
-    {"product": "Пакеты для мусора прочные, 300 л, 10 шт.", "quantity": 2, "unitPrice": 209.37, "amount": 418.74},
-    {"product": "Доставка", "quantity": 1, "unitPrice": 195.97, "amount": 195.97}
-  ],
-  "settlementReceipt": {"documentNumber":"827","fiscalDocumentNumber":"94371","date":"2026-11-26","time":"19:04","amount":1405,"advanceOffset":1405,"newPayment":0,"source":"IMG_1117.png"},
-  "source": "IMG_1109.png: чек Ozon № 1894 от 25.11.2026 15:42, ФД 6483. Безналичная предоплата 1 405 ₽: хозяйственные товары 1 209,03 ₽ и доставка 195,97 ₽. Полностью зачтена чеком № 827 от 26.11.2026 19:04, ФД 94371 (IMG_1117.png): совпадают позиции, количества, цены и доставка. Нового списания нет."
-},
-{
-  "id": "c464",
-  "date": "2026-11-26",
-  "product": "Мочёные яблоки",
-  "supplier": "Фуд Сити",
-  "category": "Овощи и фрукты",
-  "price": 1000,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261126-soaked-apples",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 26.11.2026 — мочёные яблоки, 1 000 ₽ за покупку. Вес и количество не указаны."
-},
-{
-  "id": "c465",
-  "date": "2026-11-26",
-  "product": "Гранадила и маракуйя — общая сумма",
-  "supplier": "Фуд Сити",
-  "category": "Овощи и фрукты",
-  "price": 3100,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261126-granadilla-passionfruit",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 26.11.2026 — гранадила и маракуйя, 3 100 ₽ вместе. Разбивка суммы, вес и количество не указаны."
-},
-{
-  "id": "c466",
-  "date": "2026-11-26",
-  "product": "Баранья нога",
-  "supplier": "Фуд Сити",
-  "category": "Мясо и птица",
-  "price": 2850,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261126-lamb-leg",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 26.11.2026 — баранья нога, 2 850 ₽ за покупку. Вес и количество не указаны."
-},
-{
-  "id": "c467",
-  "date": "2026-11-26",
-  "product": "Оливки Каламата и крупные зелёные оливки — общая сумма",
-  "supplier": "Фуд Сити",
-  "category": "Овощи и фрукты",
-  "price": 1950,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261126-olives",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 26.11.2026 — оливки Каламата и крупные зелёные оливки, 1 950 ₽ вместе. Разбивка суммы, вес и количество не указаны."
-},
-{
-  "id": "c468",
-  "date": "2026-11-26",
-  "product": "Орехи и сухофрукты — общая сумма",
-  "supplier": "Фуд Сити",
-  "category": "Бакалея",
-  "price": 1100,
-  "documentTotal": 1100,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "documentKey": "foodcity-20261126-img1111",
-  "priceComparisonEligible": false,
-  "source": "IMG_1111.jpeg: товарный чек на 1 100 ₽, орехи и сухофрукты без разбивки. Поставщик и дата подтверждены сообщением; отдельного подтверждения оплаты нет."
-},
-{
-  "id": "c469",
-  "date": "2026-11-26",
-  "product": "Накладная на 3 000 ₽ — без расшифровки товара",
-  "supplier": "Фуд Сити",
-  "category": "Прочее",
-  "price": 3000,
-  "documentTotal": 3000,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "documentKey": "foodcity-20261126-img1112",
-  "priceComparisonEligible": false,
-  "source": "IMG_1112.jpeg: итог 3 000 ₽ по накладной и сообщению. Наименование и единица измерения не подтверждены. Дата учёта и поставщик — из сообщения; отдельного подтверждения оплаты нет."
-},
-{
-  "id": "c470",
-  "date": "2026-11-26",
-  "product": "Накладная «кур.»",
-  "supplier": "Фуд Сити",
-  "category": "Мясо и птица",
-  "price": 1194,
-  "documentTotal": 1194,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "documentKey": "foodcity-20261126-img1113",
-  "priceComparisonEligible": false,
-  "documentLines": [{"product":"кур.","qty":2.17,"unitPrice":550,"amount":1194}],
-  "source": "IMG_1113.jpeg: «кур.», количество 2,170, цена 550 ₽ без указанной единицы; 2,170 × 550 = 1 193,50 ₽, записанный и подтверждённый итог — 1 194 ₽. Поставщик из сообщения; отдельного подтверждения оплаты нет."
-},
-{
-  "id": "c471",
-  "date": "2026-11-26",
-  "product": "Овощи и фрукты — общая сумма по накладной",
-  "supplier": "Фуд Сити",
-  "category": "Овощи и фрукты",
-  "price": 10130,
-  "documentTotal": 10130,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "documentKey": "foodcity-20261126-img1114",
-  "priceComparisonEligible": false,
-  "source": "IMG_1114.jpeg: накладная на овощи и фрукты, 10 130 ₽ без разбивки. Поставщик и полная дата из сообщения; отдельного подтверждения оплаты нет."
-},
-{
-  "id": "c472",
-  "date": "unknown",
-  "product": "Сметана, хлеб и два вида киселя — чек ВкусВилла",
-  "supplier": "ВкусВилл",
-  "category": "Прочее",
-  "price": 488,
-  "documentTotal": 488,
-  "paidCash": 488,
-  "detailLevel": "itemized",
-  "supplierKnown": true,
-  "documentKey": "vkusvill-fd11181-check197154",
-  "priceComparisonEligible": false,
-  "documentLines": [
-    {"product":"Сметана 15% Вологодская, 300 г","qty":1,"unit":"шт","unitPrice":135,"amount":135},
-    {"product":"Хлеб Бородинский бездрожжевой, нарезка, 270 г","qty":1,"unit":"шт","unitPrice":95,"amount":95},
-    {"product":"Вишнёвый кисель, 30 г","qty":2,"unit":"шт","unitPrice":65,"amount":130},
-    {"product":"Кисель Чёрная смородина","qty":2,"unit":"шт","unitPrice":64,"amount":128}
-  ],
-  "source": "IMG_1116.jpeg: ВкусВилл, продажа № 197154, ФД 11181. Итог и оплата наличными — 488 ₽. 1 000 ₽ получено, 512 ₽ сдача; учитывается только итог. Полная дата срезана на фото."
-},
-{
-  "id": "c473",
-  "date": "2026-11-26",
-  "product": "Говядина, тонкий край и доставка — оплаченный счёт № ЦБ-261",
-  "supplier": "ИП Иванов",
-  "category": "Мясо и птица",
-  "price": 8633.60,
-  "documentTotal": 8633.60,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "priceComparisonEligible": false,
-  "amountBasis": "invoice_total_payment_confirmed_by_user",
-  "paymentConfirmed": true,
-  "paymentConfirmationBasis": "user_message",
-  "paymentDate": null,
-  "accountingDateBasis": "invoice_date",
-  "documentDate": "2026-11-26",
-  "documentNumber": "ЦБ-261",
-  "documentKey": "ivanov-20261126-cb261",
-  "sourceDocuments": ["IMG_1115.jpeg"],
-  "documentLines": [
-    {"product":"Говядина, тонкий край (поясничный отруб без кости), замороженная, в вакуумной упаковке","quantity":2.936,"unit":"кг","unitPrice":2600,"amount":7633.60},
-    {"product":"Доставка Подмосковье 10–20 км от МКАД","quantity":1,"unit":"услуга","unitPrice":1000,"amount":1000}
-  ],
-  "source": "IMG_1115.jpeg: счёт ИП Иванов № ЦБ-261 от 26.11.2026, оплата подтверждена пользователем. Учтён один итог с НДС 8 633,60 ₽: говядина 7 633,60 ₽ и доставка 1 000 ₽. Дата учёта — дата счёта; дата и способ платежа не сообщены. Получение товара не подтверждено."
-},
-{
-  "id": "c474",
-  "date": "2026-11-26",
-  "product": "Предоплата Ozon № 688 — мисо-паста и доставка",
-  "supplier": "Ozon",
-  "category": "Крупы и бакалея",
-  "price": 464,
-  "detailLevel": "undetailed",
-  "priceComparisonEligible": false,
-  "supplierKnown": true,
-  "sourceDocuments": ["IMG_1118.png"],
-  "documentKey": "ozon-prepayment-20261126-fd133521",
-  "documentNumber": "688",
-  "fiscalDocumentNumber": "133521",
-  "documentTime": "09:46",
-  "dateBasis": "fiscal_receipt",
-  "amountBasis": "fiscal_prepayment",
-  "paymentConfirmed": true,
-  "paymentStage": "prepayment",
-  "paymentMethod": "cashless",
-  "documentLines": [
-    {"product":"Мисо-паста из соевых бобов тёмная, Genso, Китай, 1 кг","quantity":1,"unitPrice":439.39,"amount":439.39},
-    {"product":"Доставка","quantity":1,"unitPrice":24.61,"amount":24.61}
-  ],
-  "source": "IMG_1118.png: чек Ozon № 688 от 26.11.2026 09:46, ФД 133521. Безналичная предоплата 464 ₽: мисо-паста 439,39 ₽ и доставка 24,61 ₽. Получение товара и зачёт аванса не подтверждены."
-},
-{
-  "id": "c475",
-  "date": "2026-11-26",
-  "product": "Предоплата Ozon № 3057 — рисовый уксус, соевый соус и доставка",
-  "supplier": "Ozon",
-  "category": "Крупы и бакалея",
-  "price": 884,
-  "detailLevel": "undetailed",
-  "priceComparisonEligible": false,
-  "supplierKnown": true,
-  "sourceDocuments": ["IMG_1119.png"],
-  "documentKey": "ozon-prepayment-20261126-fd242190",
-  "documentNumber": "3057",
-  "fiscalDocumentNumber": "242190",
-  "documentTime": "13:00",
-  "dateBasis": "fiscal_receipt",
-  "amountBasis": "fiscal_prepayment",
-  "paymentConfirmed": true,
-  "paymentStage": "prepayment",
-  "paymentMethod": "cashless",
-  "documentLines": [
-    {"product":"Уксус рисовый Tamaki, 470 мл","quantity":1,"unitPrice":223.48,"amount":223.48},
-    {"product":"Соевый соус WADAKAN Honjozo Koikuchi, тёмный без сахара, Япония, 1 л","quantity":1,"unitPrice":613.64,"amount":613.64},
-    {"product":"Доставка","quantity":1,"unitPrice":46.88,"amount":46.88}
-  ],
-  "source": "IMG_1119.png: чек Ozon № 3057 от 26.11.2026 13:00, ФД 242190. Безналичная предоплата 884 ₽: товары 837,12 ₽ и доставка 46,88 ₽. Получение товаров и зачёт аванса не подтверждены."
-},
-{
-  "id": "c476",
-  "date": "unknown",
-  "product": "Сливки, йогурт и сахарная пудра — чек ВкусВилла № 11492",
-  "supplier": "ВкусВилл",
-  "category": "Прочее",
-  "price": 250,
-  "documentTotal": 250,
-  "paidCash": 250,
-  "paymentConfirmed": true,
-  "paymentMethod": "cash",
-  "detailLevel": "itemized",
-  "supplierKnown": true,
-  "priceComparisonEligible": false,
-  "documentNumber": "11492",
-  "documentKey": "vkusvill-kkm8506-3-check11492",
-  "sourceDocuments": ["image.jpg"],
-  "documentLines": [
-    {"product":"Сливки безлактозные ультрапастеризованные 10%, 200 мл","quantity":1,"unit":"шт","unitPrice":98,"amount":98},
-    {"product":"Йогурт термостатный безлактозный 2,5%","quantity":1,"unit":"шт","unitPrice":87,"amount":87},
-    {"product":"Пудра сахарная","quantity":1,"unit":"шт","unitPrice":65,"amount":65}
-  ],
-  "source": "image.jpg: кассовый чек ВкусВилла № 11492. Три позиции на 98 + 87 + 65 = 250 ₽, оплата наличными 250 ₽. Дата на фото не видна. Сумма входит один раз только в общий итог, не распределяется на день или месяц и не используется для сравнения цен."
-},
-{
-  "id": "c477",
-  "date": "2026-12-03",
-  "product": "Кимчи, солёные огурцы, оливки Каламата и зелёные оливки — общая сумма",
-  "supplier": "Фуд Сити",
-  "category": "Овощи и фрукты",
-  "price": 2950,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261203-pickles-olives",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — кимчи, солёные огурцы, Каламата и зелёные оливки общей суммой 2 950 ₽. Вес, количество и разбивка по товарам не сообщены; сумма не используется для сравнения цен."
-},
-{
-  "id": "c478",
-  "date": "2026-12-03",
-  "product": "Гранадила, маракуйя, манго и драгон фрукт — общая сумма",
-  "supplier": "Фуд Сити",
-  "category": "Овощи и фрукты",
-  "price": 7300,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261203-fruits",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — гранадила, маракуйя, манго и драгон фрукт общей суммой 7 300 ₽. Вес, количество и разбивка по товарам не сообщены; сумма не используется для сравнения цен."
-},
-{
-  "id": "c479",
-  "date": "2026-12-03",
-  "product": "Творог и пармезан — общая сумма",
-  "supplier": "Фуд Сити",
-  "category": "Молочные продукты",
-  "price": 2490,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261203-dairy",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — творог и пармезан общей суммой 2 490 ₽. Вес, количество и разбивка по товарам не сообщены; сумма не используется для сравнения цен."
-},
-{
-  "id": "c480",
-  "date": "2026-12-03",
-  "product": "Голень индейки",
-  "supplier": "Фуд Сити",
-  "category": "Мясо и птица",
-  "price": 1450,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261203-turkey",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — голень индейки на 1 450 ₽ за покупку. Вес и количество не сообщены; сумма не используется для сравнения цен."
-},
-{
-  "id": "c481",
-  "date": "2026-12-01",
-  "product": "Заказ ВкусВилл № 755027460-1 — фактическая покупка",
-  "supplier": "ВкусВилл",
-  "category": "Прочее",
-  "price": 1274,
-  "documentTotal": 1274,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "priceComparisonEligible": false,
-  "documentKey": "vkusvill-order755027460-1",
-  "orderNumber": "755027460-1",
-  "sourceDocuments": ["IMG_1162.png"],
-  "amountBasis": "order_total_purchase_confirmed_by_user",
-  "dateBasis": "order_day_month_year_from_context",
-  "purchaseConfirmed": true,
-  "purchaseConfirmationBasis": "user_message",
-  "deliveryAmount": 0,
-  "orderWeightKg": 1.323,
-  "documentLines": [
-    {"product":"Смесь для компота «Таёжная», быстрозамороженная","quantity":1,"unit":"шт","amount":285}
-  ],
-  "unallocatedAmount": 989,
-  "source": "IMG_1162.png: заказ ВкусВилла № 755027460-1 от 1 декабря 16:29 на 1 274 ₽, доставка 0 ₽. Год 2026 — из текущего периода учёта. Пользователь подтвердил, что покупка произведена и является фактической; кассовый чек пока недоступен. Видна полностью одна позиция: смесь для компота «Таёжная» 285 ₽; оставшиеся 989 ₽ не распределены. Заказ учтён одной записью, без начисления товарной строки поверх итога."
-},
-{
-  "id": "c482",
-  "date": "2026-12-01",
-  "product": "Предоплата Ozon № 4177 — продукты, бумага для выпечки и доставка (ФД 237043)",
-  "supplier": "Ozon",
-  "category": "Прочее",
-  "price": 7310,
-  "documentTotal": 7310,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "priceComparisonEligible": false,
-  "documentKey": "ozon-prepayment-fd237043-fn121705",
-  "fiscalDocumentNumber": "237043",
-  "documentNumber": "4177",
-  "documentTime": "10:13",
-  "dateBasis": "fiscal_receipt",
-  "sourceDocuments": ["IMG_1163.png", "IMG_1164.png"],
-  "amountBasis": "fiscal_prepayment",
-  "paymentConfirmed": true,
-  "paymentStage": "prepayment",
-  "paymentMethod": "cashless",
-  "documentLines": [
-    {"lineNumber":1,"product":"Молоко безлактозное 1,8%, 1 л × 12 шт., Parmalat Comfort","quantity":1,"unitPrice":1706.56,"amount":1706.56},
-    {"lineNumber":2,"product":"Сито металлическое 6 см с ободом и ручкой","quantity":1,"unitPrice":111.21,"amount":111.21},
-    {"lineNumber":3,"product":"Рис Жасмин длиннозерный Агро-Альянс, 500 г","quantity":2,"unitPrice":129.54,"amount":259.08},
-    {"lineNumber":4,"product":"Смесь бурого и дикого риса Агро-Альянс, 500 г","quantity":2,"unitPrice":161.57,"amount":323.14},
-    {"lineNumber":5,"product":"Рис Мистраль Италика круглозерный, 500 г","quantity":3,"unitPrice":63.59,"amount":190.77},
-    {"lineNumber":6,"product":"Пакет майка OZON FRESH 35+14×61","quantity":1,"unitPrice":7.75,"amount":7.75},
-    {"lineNumber":7,"product":"Рис бурый Агро-Альянс, 800 г","quantity":2,"unitPrice":81.76,"amount":163.52},
-    {"lineNumber":8,"product":"Томаты Mutti протёртые, 700 г","quantity":2,"unitPrice":342.85,"amount":685.70},
-    {"lineNumber":9,"product":"Макароны Pasteroni Ризо № 121, 1000 г","quantity":1,"unitPrice":73,"amount":73},
-    {"lineNumber":10,"product":"Бумага для выпечки силиконизированная Bakery Line, 50 м, 38 см","quantity":1,"unitPrice":337.47,"amount":337.47},
-    {"lineNumber":11,"product":"Макароны Pasteroni Ризо № 121, 1000 г","quantity":1,"unitPrice":73,"amount":73},
-    {"lineNumber":12,"product":"Томаты Mutti протёртые, 500 г","quantity":2,"unitPrice":296.27,"amount":592.54},
-    {"lineNumber":13,"product":"Масло оливковое Extra Vergine De Cecco, Италия, 1 л","quantity":1,"unitPrice":1120.20,"amount":1120.20},
-    {"lineNumber":14,"product":"Каперсы Federici маринованные, 100 г","quantity":2,"unitPrice":163.86,"amount":327.72},
-    {"lineNumber":15,"product":"Бумага для выпечки без силикона, пергамент, 50 м","quantity":1,"unitPrice":301.56,"amount":301.56},
-    {"lineNumber":16,"product":"Макароны без глютена Фузилли № 48 Rummo, 400 г","quantity":1,"unitPrice":396.34,"amount":396.34},
-    {"lineNumber":17,"product":"Доставка","quantity":1,"unitPrice":640.44,"amount":640.44}
-  ],
-  "unallocatedAmount": 0,
-  "source": "IMG_1163.png и IMG_1164.png: две части одного чека Ozon № 4177 от 01.12.2026 10:13, ФД 237043. Сопоставлены по совпадающим строкам 9–15, количествам, ценам и суммам. Предварительная оплата безналичными 7 310 ₽: товары 6 669,56 ₽ и доставка 640,44 ₽. Все 17 строк расшифрованы; их сумма равна итогу. Ранее учтённая сумма без даты перенесена на 01.12.2026, нового расхода нет. Две строки макарон по 73 ₽ сохранены раздельно. Получение товаров и зачёт аванса не подтверждены; строки и доставка не прибавляются поверх итога."
-},
-{
-  "id": "c483",
-  "date": "2026-12-03",
-  "product": "Смесь для компота",
-  "supplier": "Фуд Сити",
-  "category": "Прочее",
-  "price": 1800,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261203-compote-mix",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — смесь (компот) на 1 800 ₽ за покупку. Состав, вид смеси, вес и количество не сообщены; сумма не используется для сравнения цен."
-},
-{
-  "id": "c484",
-  "date": "2026-12-03",
-  "product": "Кальмар",
-  "supplier": "Фуд Сити",
-  "category": "Рыба и морепродукты",
-  "price": 1000,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261203-squid",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — кальмар на 1 000 ₽ за покупку. Вес и количество не сообщены; сумма не используется для сравнения цен."
-},
-{
-  "id": "c485",
-  "date": "2026-12-03",
-  "product": "Креветки",
-  "supplier": "Фуд Сити",
-  "category": "Рыба и морепродукты",
-  "price": 1700,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261203-shrimp",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — креветки на 1 700 ₽ за покупку. Вес и количество не сообщены; сумма не используется для сравнения цен."
-},
-{
-  "id": "c486",
-  "date": "2026-12-03",
-  "product": "Сибас",
-  "supplier": "Фуд Сити",
-  "category": "Рыба и морепродукты",
-  "price": 850,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261203-seabass",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — сибас на 850 ₽ за покупку. Вес и количество не сообщены; сумма не используется для сравнения цен."
-},
-{
-  "id": "c487",
-  "date": "2026-12-03",
-  "product": "Яйца",
-  "supplier": "Фуд Сити",
-  "category": "Яйца",
-  "price": 540,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261203-eggs",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 03.12.2026 — яйца на 540 ₽ за покупку. Количество и размер упаковки не сообщены; сумма не используется для сравнения цен."
-},
-{
-  "id": "c488",
-  "date": "2026-12-01",
-  "product": "Баранья нога",
-  "supplier": "Фуд Сити",
-  "category": "Мясо и птица",
-  "price": 2100,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261201-lamb-leg",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, баранья нога — 2 100 ₽. Пользователь отдельно уточнил день: 1 число, то есть 01.12.2026 в рамках указанного периода. Вес и количество не сообщены; сумма не используется как цена за килограмм или штуку."
-},
-{
-  "id": "c489",
-  "date": "2026-12-01",
-  "product": "Овощи, фрукты и зелень — накладная на 12 973 ₽",
-  "supplier": "Фуд Сити",
-  "category": "Овощи и фрукты",
-  "price": 12973,
-  "documentTotal": 12973,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "document_total_user_confirmed",
-  "dateBasis": "document_day_month_user_year",
-  "documentKey": "foodcity-20261201-file197-12973",
-  "sourceDocuments": ["file197.jpg"],
-  "priceComparisonEligible": false,
-  "source": "Файл 197, image.jpg: рукописная накладная от 1.12, год 2026 и поставщик Фуд Сити — из сообщения пользователя. Указаны овощи, фрукты и зелень общей суммой 12 973 ₽; итог подтверждён пользователем. Товарных сумм, количеств и разбивки нет. Учтён один общий итог, без сравнения товарных цен."
-},
-{
-  "id": "c490",
-  "date": "2026-12-03",
-  "product": "Овощи, фрукты, зелень и дополнение — накладная на 10 010 ₽",
-  "supplier": "Фуд Сити",
-  "category": "Овощи и фрукты",
-  "price": 10010,
-  "documentTotal": 10010,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "document_total_user_confirmed",
-  "dateBasis": "document_day_month_user_year",
-  "documentKey": "foodcity-20261203-file198-10010",
-  "sourceDocuments": ["file198.jpg"],
-  "priceComparisonEligible": false,
-  "documentLines": [
-    {"product":"Овощи, фрукты и зелень — общая сумма","amount":9510},
-    {"product":"Дополнение внизу накладной; названия прочитаны неуверенно","amount":500}
-  ],
-  "source": "Файл 198, image.jpg: рукописная накладная от 3.12, год 2026 и Фуд Сити — из сообщения пользователя. Основная сумма овощей, фруктов и зелени 9 510 ₽ плюс дополнение внизу 500 ₽ = 10 010 ₽, как указал пользователь. Названия дополнения не восстановлены предположениями. Обе суммы входят в один итог; товарные строки и общий итог повторно не начисляются. Вес, количество и удельные цены не установлены."
-},
-{
-  "id": "c491",
-  "date": "2026-12-03",
-  "product": "Три позиции с неясными названиями — накладная на 1 732 ₽",
-  "supplier": "Фуд Сити",
-  "category": "Прочее",
-  "price": 1732,
-  "documentTotal": 1732,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "document_total_user_confirmed",
-  "dateBasis": "document",
-  "documentKey": "foodcity-20261203-file199-1732",
-  "sourceDocuments": ["file199.jpg"],
-  "priceComparisonEligible": false,
-  "documentLines": [
-    {"product":"Строка 1 — название прочитано неуверенно","quantityAsWritten":"1,820","priceAsWritten":"550","amount":1000},
-    {"product":"Строка 2 — название прочитано неуверенно","quantityAsWritten":"0,835","priceAsWritten":"350","amount":292},
-    {"product":"Строка 3 — название прочитано неуверенно","quantityAsWritten":"0,880","priceAsWritten":"500","amount":440}
-  ],
-  "source": "Файл 199, image.jpg: накладная от 03.12.2026; Фуд Сити — со слов пользователя. Суммы трёх строк 1 000 + 292 + 440 = 1 732 ₽ совпадают с итогом и сообщением. Названия не читаются надёжно; единицы количества не подписаны, килограммы не подразумеваются. Учтён один итог 1 732 ₽, строки отдельно не начислены; сравнение цен исключено."
-},
-{
-  "id": "c492",
-  "date": "2026-12-01",
-  "product": "Мясо и кости — накладная на 4 100 ₽",
-  "supplier": "Фуд Сити",
-  "category": "Мясо и птица",
-  "price": 4100,
-  "documentTotal": 4100,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "document_total_user_confirmed",
-  "dateBasis": "document_day_user_month_year",
-  "documentKey": "foodcity-20261201-file200-4100",
-  "sourceDocuments": ["file200.jpg"],
-  "priceComparisonEligible": false,
-  "documentLines": [
-    {"product":"Задок","quantityAsWritten":"2,750","priceAsWritten":"700","amount":1925},
-    {"product":"Мясная позиция — название сокращено и прочитано неуверенно","quantityAsWritten":"2,2","priceAsWritten":"900","amount":1980},
-    {"product":"Кости","quantityAsWritten":"2","priceAsWritten":"100","amount":200}
-  ],
-  "documentLineTotal": 4105,
-  "documentTotalMinusLineTotal": -5,
-  "source": "Файл 200, image.jpg: рукописная накладная на 4 100 ₽, итог подтверждён пользователем. На бланке день 1; месяц написан неоднозначно, год не заполнен. Дата учёта 01.12.2026: день из бланка, декабрь и год — из сообщения пользователя о датах 01.12.26 и 03.12.26. Поставщик Фуд Сити — со слов пользователя. Суммы строк 1 925 + 1 980 + 200 = 4 105 ₽, на 5 ₽ выше принятого итога; разница не объявлена скидкой и не распределена. Единицы количеств не указаны. Строки не прибавляются к общему итогу, цены не сравниваются."
-},
-{
-  "id": "c493",
-  "date": "2026-12-01",
-  "product": "Мясо и птица — накладная на 2 150 ₽",
-  "supplier": "Фуд Сити",
-  "category": "Мясо и птица",
-  "price": 2150,
-  "documentTotal": 2150,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "document_total_user_confirmed",
-  "dateBasis": "document",
-  "documentKey": "foodcity-20261201-file201-2150",
-  "sourceDocuments": ["file201.jpg"],
-  "priceComparisonEligible": false,
-  "documentLines": [
-    {"product":"Строка 1 — сокращение прочитано неуверенно","quantityAsWritten":"1,495","priceAsWritten":"450","amount":673},
-    {"product":"Бедро индейки (в документе «бед. индей.»)","quantityAsWritten":"1,120","priceAsWritten":"800","amount":896},
-    {"product":"Грудка куриная (в документе «гр. кур.»)","quantityAsWritten":"1,120","priceAsWritten":"550","amount":616}
-  ],
-  "documentLineTotal": 2185,
-  "documentTotalMinusLineTotal": -35,
-  "source": "Файл 201, image.jpg: накладная от 01.12.2026 на 2 150 ₽; итог и Фуд Сити подтверждены пользователем. Суммы строк 673 + 896 + 616 = 2 185 ₽, на 35 ₽ выше принятого итога. Причина расхождения не установлена, скидка не выдумывается, разница по товарам не распределяется. Единицы количеств не указаны, название первой строки читается неоднозначно. Учтён только итог 2 150 ₽, без повторного начисления строк и без сравнения цен."
-},
-{
-  "id": "c494",
-  "date": "2026-12-01",
-  "product": "Хрен, сливки, маскарпоне и сметана — накладная К6-6562",
-  "supplier": "Фуд Сити",
-  "category": "Прочее",
-  "price": 1262,
-  "documentTotal": 1262,
-  "detailLevel": "itemized",
-  "supplierKnown": true,
-  "amountBasis": "invoice_total",
-  "dateBasis": "document",
-  "documentKey": "foodcity-k6-6562-20261201",
-  "documentNumber": "К6-6562",
-  "sourceDocuments": ["file202.jpg"],
-  "priceComparisonEligible": false,
-  "documentLines": [
-    {"product":"Хрен столовый Боярский АВС, 160 г","quantity":1,"unit":"шт","unitPrice":101,"amount":101},
-    {"product":"Сливки 20% безлактозные Parmalat Комфорт, 0,5 л","quantity":1,"unit":"шт","unitPrice":380,"amount":380},
-    {"product":"Маскарпоне Pretto 80%, 250 г","quantity":1,"unit":"шт","unitPrice":444,"amount":444},
-    {"product":"Сметана Брест-Литовск 15%, 300 г","quantity":1,"unit":"шт","unitPrice":106,"amount":106},
-    {"product":"Сметана Parmalat безлактозная 20%, 300 г","quantity":1,"unit":"шт","unitPrice":231,"amount":231}
-  ],
-  "source": "Файл 202, image.jpg: расходная накладная ФУДСИТИ № К6-6562 от 01.12.2026, итог 1 262 ₽. Пять строк: 101 + 380 + 444 + 106 + 231 = 1 262 ₽. В колонке «Количество» по 1 шт.; числа 15, 12, 6 и 12 в товарных описаниях не умножают количество покупки. Документ учтён одной общей суммой, строки отдельно не начислены. Кассовое подтверждение оплаты не представлено. Этот дополнительный документ на 1 262 ₽ не входит в пять перечисленных пользователем итогов накладных. Итог набора не используется как цена единицы."
-},
-{
-  "id": "c495",
-  "date": "2026-12-03",
-  "product": "Тунец рубленый, 2 × 170 г — чек ВкусВилла № 8774",
-  "supplier": "ВкусВилл",
-  "category": "Рыба и морепродукты",
-  "price": 444,
-  "documentTotal": 444,
-  "detailLevel": "itemized",
-  "supplierKnown": true,
-  "amountBasis": "fiscal_receipt",
-  "dateBasis": "document",
-  "documentKey": "vkusvill-kkm8506-4-fd8774-20261203",
-  "documentNumber": "8774",
-  "fiscalDocumentNumber": "8774",
-  "documentTime": "20:03",
-  "sourceDocuments": ["file196.jpg"],
-  "paymentConfirmed": true,
-  "paymentMethod": "cashless",
-  "priceComparisonEligible": false,
-  "documentLines": [
-    {"product":"Тунец полосатый, филе рубленое, 170 г","quantity":1,"unit":"шт","unitPrice":222,"amount":222},
-    {"product":"Тунец полосатый, филе рубленое, 170 г","quantity":1,"unit":"шт","unitPrice":222,"amount":222}
-  ],
-  "source": "Файл 196, image.jpg: кассовый чек АО ВкусВилл, продажа № 8774, ФД 8774, ККМ 8506.4, от 03.12.2026 20:03. Две отдельные товарные строки тунца по 170 г × 222 ₽, итог и безналичная оплата 444 ₽. Учтён один чек, его товарные строки и платёж повторно не начисляются. Это ВкусВилл по документу, не Фуд Сити."
-},
-{
-  "id": "c496",
-  "date": "2026-12-04",
-  "product": "Говядина, тонкий край и доставка — счёт № ЦБ-283, оплачен наличными",
-  "supplier": "ИП Иванов",
-  "category": "Мясо и птица",
-  "price": 8184.15,
-  "documentTotal": 8184.15,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "priceComparisonEligible": false,
-  "amountBasis": "invoice_total_payment_confirmed_by_user",
-  "paymentConfirmed": true,
-  "paymentConfirmationBasis": "user_message",
-  "paymentMethod": "cash",
-  "paidCash": 8184.15,
-  "paymentDate": null,
-  "accountingDateBasis": "invoice_date",
-  "documentDate": "2026-12-04",
-  "documentNumber": "ЦБ-283",
-  "documentKey": "ivanov-20261204-cb283",
-  "sourceDocuments": ["file205.jpg"],
-  "documentLines": [
-    {"product":"Говядина, тонкий край (поясничный отруб без кости), замороженная, в вакуумной упаковке","quantity":2.711,"unit":"кг","unitPrice":2650,"amount":7184.15},
-    {"product":"Доставка по Москве","quantity":1,"unit":"услуга","unitPrice":1000,"amount":1000}
-  ],
-  "source": "Файл 205, image.jpg: счёт ИП Иванов № ЦБ-283 от 04.12.2026. Пользователь подтвердил оплату наличными. Учтён один итог с НДС 8 184,15 ₽: говядина 2,711 кг × 2 650 ₽/кг = 7 184,15 ₽ и доставка по Москве 1 000 ₽. НДС уже входит в итог и не прибавляется сверху. Дата учёта — дата счёта 04.12.2026; точная дата наличного платежа отдельно не сообщена. Получение товара не подтверждено; счёт и его оплата не являются двумя расходами. Товарные строки и доставка не начисляются поверх итога, в сравнении цен запись не участвует. Это новый счёт ЦБ-283, а не прежние ЦБ-261 или ЦБ-206."
-},
-{
-  "id": "c497",
-  "date": "2026-12-08",
-  "product": "Предоплата Ozon № 1505 — продукты, пакет и доставка (ФД 183926)",
-  "supplier": "Ozon",
-  "category": "Прочее",
-  "price": 1247,
-  "documentTotal": 1247,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "priceComparisonEligible": false,
-  "amountBasis": "fiscal_prepayment",
-  "dateBasis": "fiscal_receipt",
-  "paymentConfirmed": true,
-  "paymentStage": "prepayment",
-  "paymentMethod": "cashless",
-  "documentNumber": "1505",
-  "documentTime": "15:30",
-  "fiscalDocumentNumber": "183926",
-  "fiscalStorageNumber": "7380440903109023",
-  "documentKey": "ozon-20261208-prepayment-fd183926-check1505",
-  "sourceDocuments": ["IMG_1190.png"],
-  "deliveryAmount": 139.95,
-  "documentLines": [
-    {"product":"Яйцо куриное С0, 10 шт. в упаковке","quantity":2,"unit":"упаковка","unitPrice":94.31,"amount":188.62},
-    {"product":"Тунец Капитан Вкусов, филе рубленое в натуральной заливке, 170 г","quantity":2,"unit":"шт","unitPrice":153.80,"amount":307.60},
-    {"product":"Пакет майка OZON FRESH 35+14×61","quantity":1,"unit":"шт","unitPrice":7.90,"amount":7.90},
-    {"product":"Филе бедра индейки Индилайт, охлаждённое, 410 г","quantity":1,"unit":"шт","unitPrice":301.18,"amount":301.18},
-    {"product":"Шпинат, 50 г","quantity":1,"unit":"шт","unitPrice":84.10,"amount":84.10},
-    {"product":"Томаты Черри красные на ветке, Сладкая ягода, 200 г, РОСТ","quantity":1,"unit":"шт","unitPrice":156.80,"amount":156.80},
-    {"product":"Чечевица красная Агро-Альянс, 450 г","quantity":1,"unit":"шт","unitPrice":60.85,"amount":60.85},
-    {"product":"Доставка","quantity":1,"unit":"услуга","unitPrice":139.95,"amount":139.95}
-  ],
-  "unallocatedAmount": 0,
-  "source": "IMG_1190.png: кассовый чек Ozon № 1505 от 08.12.2026 15:30, ФД 183926. Предварительная оплата безналичными 1 247 ₽. Семь товарных строк с пакетом 1 107,05 ₽ и доставка 139,95 ₽; все восемь строк суммируются в итог 1 247 ₽. Яйца — две упаковки по 10 шт., тунец — две банки по 170 г. НДС входит в суммы. Это аванс: получение товаров и зачёт предоплаты не подтверждены, цены исключены из сравнения поставщиков. Учтён один платёж, товарные строки, доставка и итог не прибавляются повторно. Не связан с предыдущим чеком ВкусВилла № 8774 на тунец или другими предоплатами Ozon."
-},
-{
-  "id": "c498",
-  "date": "2026-12-09",
-  "product": "Голень индейки",
-  "supplier": "Фуд Сити",
-  "category": "Мясо и птица",
-  "price": 1100,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261209-turkey",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 09.12.2026 — голень индейки на 1 100 ₽ за покупку. Вес и количество не сообщены; сумма не используется для сравнения цен. Это новая покупка за 9 декабря, а не корректировка покупки от 3 декабря."
-},
-{
-  "id": "c499",
-  "date": "2026-12-09",
-  "product": "Огурцы солёные, кимчи, оливки Каламата и зелёные оливки — общая сумма",
-  "supplier": "Фуд Сити",
-  "category": "Овощи и фрукты",
-  "price": 1720,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261209-pickles-olives",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 09.12.2026 — огурцы солёные, кимчи, оливки Каламата и зелёные оливки общей суммой 1 720 ₽. Вес, количество и разбивка суммы между товарами не сообщены; сумма не используется для сравнения цен. Учтена одна групповая покупка, а не четыре покупки по 1 720 ₽. Это новая покупка за 9 декабря, а не корректировка покупки от 3 декабря."
-},
-{
-  "id": "c500",
-  "date": "2026-12-08",
-  "product": "Орехи ассорти — накладная, файл 196 от 08.12.2026",
-  "supplier": "Фуд Сити",
-  "category": "Крупы и бакалея",
-  "price": 1400,
-  "documentTotal": 1400,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "supplierBasis": "user_message_context",
-  "amountBasis": "document_total_confirmed_by_user",
-  "dateBasis": "document_date",
-  "documentKey": "foodcity-20261208-nuts-file196",
-  "sourceDocuments": ["file196-08-12-2026.jpg"],
-  "documentLines": [{"product":"Орехи ассорти","amount":1400}],
-  "priceComparisonEligible": false,
-  "source": "Новая партия накладных, файл 196 (image.jpg): орехи ассорти, дата 08.12.2026 и итог 1 400 ₽ читаются на документе; сумма подтверждена пользователем. Поставщик Фуд Сити — из контекста сообщения пользователя о закупках этой партии. Количество, вес и цена за единицу не указаны. В расходы включён один итог 1 400 ₽, строка документа повторно не начисляется; запись исключена из сравнения цен. Это не прежний файл 196 с чеком ВкусВилла на 444 ₽ от 03.12.2026."
-},
-{
-  "id": "c501",
-  "date": "2026-12-09",
-  "product": "Бедро индейки, куриное филе и мясная позиция 3 — накладная, файл 197",
-  "supplier": "Фуд Сити",
-  "category": "Мясо и птица",
-  "price": 3150,
-  "documentTotal": 3150,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "supplierBasis": "user_message_context",
-  "amountBasis": "document_total_confirmed_by_user",
-  "dateBasis": "document_date",
-  "documentKey": "foodcity-20261209-poultry-file197",
-  "sourceDocuments": ["file197-09-12-2026.jpg"],
-  "documentLines": [
-    {"product":"Бедро индейки","quantityText":"2,240","priceText":"800","amount":1750},
-    {"product":"Куриное филе","quantityText":"1","priceText":"560","amount":550},
-    {"product":"Мясная позиция 3 — название неразборчиво","quantityText":"1,960","priceText":"450","amount":850}
-  ],
-  "documentLineTotal": 3150,
-  "priceComparisonEligible": false,
-  "source": "Новая партия накладных, файл 197 (image.jpg), дата 09.12.2026. Итог пользователя и документа — 3 150 ₽; записанные суммы строк 1 750 + 550 + 850 = 3 150 ₽. Читаются бедро индейки и куриное филе; название третьей строки не восстановлено. В графе количества указаны 2,240; 1; 1,960 без явных единиц измерения; в графе цены 800; 560; 450. Произведения этих значений не совпадают с записанными суммами строк; количества, цены и суммы не исправлены и не используются для сравнения цен. Поставщик Фуд Сити — по контексту сообщения пользователя. Учтён один итог документа; прежняя накладная file197 от 01.12.2026 не изменена."
-},
-{
-  "id": "c502",
-  "date": "2026-12-09",
-  "product": "Палтус и креветки — накладная, файл 198, дата подтверждена пользователем",
-  "supplier": "Фуд Сити",
-  "category": "Рыба и морепродукты",
-  "price": 2800,
-  "documentTotal": 2800,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "supplierBasis": "user_message_context",
-  "amountBasis": "document_total_confirmed_by_user",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-20261209-halibut-shrimp-file198",
-  "sourceDocuments": ["file198-09-12-2026.jpg"],
-  "documentLines": [
-    {"product":"Палтус","quantityText":"0,7","priceText":"1800","amount":1300},
-    {"product":"Креветки","quantityText":"1 шт.","amount":1500}
-  ],
-  "documentLineTotal": 2800,
-  "priceComparisonEligible": false,
-  "source": "Новая партия накладных, файл 198 (image.jpg): палтус 1 300 ₽ и креветки 1 500 ₽, итог 2 800 ₽ совпадает с суммой пользователя. На документе даты нет; пользователь отдельно подтвердил 9 декабря, учтено 09.12.2026. Поставщик Фуд Сити — по контексту сообщения о партии. Для палтуса записаны количество 0,7 без единицы и цена 1800; произведение 1 260 ₽ не равно записанной сумме 1 300 ₽. Значения не исправлены и в сравнение цен не включены. Для креветок указано 1 шт., вес не сообщён. Учтён один итог, строки не начисляются повторно. Прежняя овощная накладная file198 от 03.12.2026 не изменена."
-},
-{
-  "id": "c503",
-  "date": "2026-12-09",
-  "product": "Овощи, фрукты и зелень — общая сумма накладной, файл 200",
-  "supplier": "Фуд Сити",
-  "category": "Овощи и фрукты",
-  "price": 18750,
-  "documentTotal": 18750,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "supplierBasis": "user_message_context",
-  "amountBasis": "document_total_confirmed_by_user",
-  "dateBasis": "document_day_month_user_year_context",
-  "documentKey": "foodcity-20261209-produce-file200",
-  "sourceDocuments": ["file200-09-12-2026.jpg"],
-  "priceComparisonEligible": false,
-  "source": "Новая партия накладных, файл 200 (image.jpg): овощи, фрукты и зелень общей суммой 18 750 ₽, итог читается на документе и подтверждён пользователем. На документе указано 9 декабря без года; 2026 год — из контекста сообщения пользователя. Поставщик Фуд Сити — из сообщения о закупках партии. Отдельные товары, веса, количества и распределение суммы не указаны, не домыслены; учтена одна групповая покупка и исключена из сравнения цен. Прежняя мясная накладная file200 от 01.12.2026 не изменена."
-},
-{
-  "id": "c504",
-  "date": "2026-12-09",
-  "product": "Мясо, кости и баранина — накладная, файл 201, расхождение строк 20 ₽",
-  "supplier": "Фуд Сити",
-  "category": "Мясо и птица",
-  "price": 2350,
-  "documentTotal": 2350,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "supplierBasis": "user_message_context",
-  "amountBasis": "document_total_confirmed_by_user",
-  "dateBasis": "document_date",
-  "documentKey": "foodcity-20261209-meat-bones-file201",
-  "sourceDocuments": ["file201-09-12-2026.jpg"],
-  "documentLines": [
-    {"product":"Мясо — рукописное уточнение неразборчиво","quantityText":"1,750","priceText":"700","amount":1220},
-    {"product":"Кости","quantityText":"2,7","priceText":"100","amount":250},
-    {"product":"Баранина","quantityText":"1,4","priceText":"650","amount":900}
-  ],
-  "documentLineTotal": 2370,
-  "documentTotalMinusLineTotal": -20,
-  "priceComparisonEligible": false,
-  "source": "Новая партия накладных, файл 201 (image.jpg), дата 09.12.2026. Принят итог документа, подтверждённый пользователем, 2 350 ₽. Записанные суммы строк 1 220 + 250 + 900 = 2 370 ₽, на 20 ₽ больше итога. Расхождение сохранено: скидка или исправленная строка не домыслены, дополнительные 20 ₽ не начислены. Уточнение названия мяса в первой строке неразборчиво; кости и баранина читаются. Количества 1,750; 2,7; 1,4 и цены 700; 100; 650 перенесены как текст без домысливания единиц; произведения также отличаются от записанных сумм. Поставщик Фуд Сити — по контексту сообщения пользователя. Строки и итог учтены без двойного начисления, запись исключена из сравнения цен; прежняя накладная file201 от 01.12.2026 не изменена."
-},
-{
-  "id": "c505",
-  "date": "2026-12-09",
-  "product": "Яйца, масло растительное, масло сливочное и пармезан (Аргентина) — общая сумма",
-  "supplier": "Фуд Сити",
-  "category": "Прочее",
-  "price": 2130,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261209-eggs-oils-butter-parmesan",
-  "priceComparisonEligible": false,
-  "source": "Сообщение пользователя: Фуд Сити, 09.12.2026 — яйца, масло растительное, масло сливочное и пармезан (Аргентина) общей суммой 2 130 ₽. Вес, количество, отдельные цены и распределение суммы по товарам не сообщены; учтена одна групповая покупка, сумма исключена из сравнения удельных цен. Это отдельная покупка, не товарные строки пяти приложенных накладных на 28 450 ₽; суммы по четырём товарам не начисляются повторно."
-},
-{
-  "id": "c506",
-  "date": "2026-12-09",
-  "product": "Покупка ВкусВилла — чек № 1148, полный расчёт ранее внесённым авансом",
-  "supplier": "ВкусВилл",
-  "category": "Прочее",
-  "price": 1802,
-  "documentTotal": 1802,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "priceComparisonEligible": false,
-  "amountBasis": "previously_unrecorded_advance_confirmed_by_full_settlement",
-  "dateBasis": "advance_payment_date_confirmed_by_user",
-  "paymentConfirmed": true,
-  "paymentConfirmationBasis": "fiscal_advance_offset_and_user_payment_date",
-  "advancePayment": {"amount":1802,"date":"2026-12-09","dateBasis":"user_message","paymentMethod":null},
-  "documentDate": "2026-12-09",
-  "documentTime": "12:52",
-  "documentNumber": "1148",
-  "fiscalDocumentNumber": "37486",
-  "documentKey": "vkusvill-20261209-fd37486-check1148",
-  "sourceDocuments": ["IMG_1198.png","IMG_1199.png"],
-  "settlementReceipt": {"date":"2026-12-09","time":"12:52","documentNumber":"1148","fiscalDocumentNumber":"37486","amount":1802,"advanceOffset":1802,"newPayment":0,"paidCash":0,"paidCashless":0},
-  "documentLines": [
-    {"product":"Пакет-майка ВкусВилл, малый","quantity":1,"unit":"шт","unitPrice":8,"amount":8},
-    {"product":"Хлебцы Зерновые","quantity":1,"unit":"шт","unitPrice":148,"amount":148},
-    {"product":"Сметана РостАгроЭкспорт 10%, 320 г","quantity":1,"unit":"шт","unitPrice":119,"amount":119},
-    {"product":"Изделие хлебобулочное Бородинский, бездрожжевой, нарезка, 270 г","quantity":1,"unit":"шт","unitPrice":98,"amount":98},
-    {"product":"Йогурт Teos Греческий 2%, 250 г","quantity":1,"unit":"шт","unitPrice":125,"amount":125},
-    {"product":"Редис дайкон, 600 г","quantity":1,"unit":"шт","unitPrice":165,"amount":165},
-    {"product":"Сметана безлактозная 15%, 350 г","quantity":1,"unit":"шт","unitPrice":161,"amount":161},
-    {"product":"Кисель Чёрная смородина","quantity":6,"unit":"шт","unitPrice":68,"amount":408},
-    {"product":"Смесь для компота Таёжная, быстрозамороженная","quantity":2,"unit":"шт","unitPrice":285,"amount":570}
-  ],
-  "unallocatedAmount": 0,
-  "source": "IMG_1198.png и IMG_1199.png — две части одного чека ВкусВилла № 1148, ФД 37486, от 09.12.2026 12:52; на обоих снимках совпадает строка йогурта Teos за 125 ₽, она учтена один раз. Девять уникальных товарных строк: 8 + 148 + 119 + 98 + 125 + 165 + 161 + 408 + 570 = 1 802 ₽. Полный расчёт за счёт предварительной оплаты (аванса) на 1 802 ₽, наличными и безналичными по чеку 0 ₽. Ранее в дашборде аванс или покупка на 1 802 ₽ не найдены. В ответ на вопрос о дате первоначальной оплаты пользователь подтвердил 9 декабря. Сумма включена в учёт один раз за 09.12.2026 как ранее не отражённая оплата; сам чек зачёта, его строки и два снимка не создают повторных расходов. Способ первоначальной оплаты не сообщён. НДС входит в суммы. Не связан с заказом ВкусВилла от 01.12 на 1 274 ₽ или чеками на другие суммы. Реквизиты покупателя в публичный дашборд не переносятся, оригиналы сохранены отдельно; общий итог покупки не используется как удельная цена товара."
-},
-{
-  "id": "c507",
-  "date": "2026-12-09",
-  "product": "Фета (овечья)",
-  "supplier": "Фуд Сити",
-  "category": "Молочные продукты",
-  "price": 1600,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "priceComparisonEligible": false,
-  "amountBasis": "user_message",
-  "dateBasis": "user_message",
-  "documentKey": "foodcity-user-20261209-sheep-feta",
-  "source": "Сообщение пользователя: Фуд Сити, 09.12.2026 — фета (овечья) на 1 600 ₽ за покупку. Вес и количество не указаны, цена за единицу не рассчитывается; сумма исключена из сравнения цен. Это новая покупка за 9 декабря, не замена овечьей феты от 24 ноября на 1 900 ₽ и не часть ранее учтённой группы на 2 130 ₽ с пармезаном."
-},
-{
-  "id": "c508",
-  "date": "2026-12-10",
-  "product": "Томатная паста, копчёная паприка, лимоны и душистый перец — чек № 12711",
-  "supplier": "ВкусВилл",
-  "category": "Прочее",
-  "price": 263.60,
-  "documentTotal": 263.60,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "priceComparisonEligible": false,
-  "amountBasis": "fiscal_full_payment",
-  "dateBasis": "fiscal_receipt",
-  "paymentConfirmed": true,
-  "paymentConfirmationBasis": "fiscal_receipt",
-  "paymentMethod": "cashless",
-  "paidCashless": 263.60,
-  "paymentDate": "2026-12-10",
-  "documentDate": "2026-12-10",
-  "documentTime": "11:45",
-  "documentNumber": "12711",
-  "fiscalDocumentNumber": "12711",
-  "documentKey": "vkusvill-20261210-fd12711-kkm8506-3",
-  "sourceDocuments": ["file206-vkusvill-12711-20261210.jpg"],
-  "documentLines": [
-    {"product":"Томатная паста, 140 г","quantity":1,"unit":"шт","unitPrice":64,"amount":64},
-    {"product":"Паприка копчёная красная молотая","quantity":1,"unit":"шт","unitPrice":57,"amount":57},
-    {"product":"Лимоны","quantity":0.28,"unit":"кг","unitPrice":220,"amount":61.60},
-    {"product":"Перец душистый, горошек","quantity":1,"unit":"шт","unitPrice":81,"amount":81}
-  ],
-  "unallocatedAmount": 0,
-  "source": "Файл 206, image.jpg: АО ВкусВилл, продажа № 12711, ФД 12711, ККМ 8506.3, дата 10.12.2026 11:45. Четыре товарные строки: томатная паста 140 г — 1 шт. × 64 ₽; паприка копчёная красная молотая — 1 шт. × 57 ₽; лимоны — 0,28 кг × 220 ₽/кг = 61,60 ₽; перец душистый горошек — 1 шт. × 81 ₽. Итого и безналичная оплата 263,60 ₽, сумма строк совпадает с итогом. Это оплаченный чек, не зачёт аванса и не чек ВкусВилла № 1148 за 9 декабря. Итог учтён одной записью; платёж, товарные строки и включённый НДС не прибавлены повторно. Веса специй, кроме указанной массы томатной пасты, не домыслены; суммарная цена чека не используется как удельная цена товара. АТОЛ — марка кассы, поставщик по документу — ВкусВилл. Реквизиты покупателя в дашборд не переносятся, оригинал сохранён отдельно."
-},
-{
-  "id": "c509",
-  "date": "2026-12-11",
-  "product": "Говядина на кости, мякоть, куриное бедро, желатин и пакет — продажа № 192570",
-  "supplier": "ИП Базанкова Мария Викторовна",
-  "category": "Мясо и птица",
-  "price": 3330,
-  "documentTotal": 3330,
-  "grossAmount": 3331.20,
-  "discountAmount": 1.20,
-  "detailLevel": "undetailed",
-  "supplierKnown": true,
-  "priceComparisonEligible": false,
-  "amountBasis": "fiscal_net_total_after_discount",
-  "dateBasis": "fiscal_receipt",
-  "paymentConfirmed": true,
-  "paymentConfirmationBasis": "fiscal_receipt",
-  "paymentMethod": "cash",
-  "paidCash": 3330,
-  "cashTendered": 5150,
-  "cashChange": 1820,
-  "paymentDate": "2026-12-11",
-  "documentDate": "2026-12-11",
-  "documentTime": "09:55",
-  "documentNumber": "192570",
-  "documentNumberType": "sale",
-  "shiftNumber": "2387",
-  "documentKey": "bazankova-20261211-sale192570-shift2387",
-  "sourceDocuments": ["file208-bazankova-192570-20261211.jpg"],
-  "documentLines": [
-    {"product":"Бульонка говяжья на кости","quantity":0.456,"unit":"кг","unitPrice":949.66,"amount":433.04,"grossAmount":433.20,"discountAmount":0.16},
-    {"product":"Бульонка говяжья на кости","quantity":1,"unit":"кг","unitPrice":949.67,"amount":949.67,"grossAmount":950,"discountAmount":0.33},
-    {"product":"Мякоть говяжья для варки, тушения","quantity":0.850,"unit":"кг","unitPrice":1249.54,"amount":1062.11,"grossAmount":1062.50,"discountAmount":0.39},
-    {"product":"Бедро куриное без кожи, без кости","quantity":0.934,"unit":"кг","unitPrice":749.73,"amount":700.25,"grossAmount":700.50,"discountAmount":0.25},
-    {"product":"Пакет большой","quantity":1,"unit":"шт","unitPrice":5,"amount":5,"grossAmount":5,"discountAmount":0},
-    {"product":"Желатин, 40 г","quantity":1,"unit":"шт","unitPrice":89.97,"amount":89.97,"grossAmount":90,"discountAmount":0.03},
-    {"product":"Желатин, 40 г","quantity":1,"unit":"шт","unitPrice":89.96,"amount":89.96,"grossAmount":90,"discountAmount":0.04}
-  ],
-  "unallocatedAmount": 0,
-  "source": "Файл 208, image.jpg: кассовый чек ИП Базанкова Мария Викторовна, продажа № 192570, смена № 2387, дата 11.12.2026 09:55. Семь реальных товарных строк после скидок: 433,04 + 949,67 + 1 062,11 + 700,25 + 5 + 89,97 + 89,96 = 3 330 ₽. Две строки говядины на кости и две строки желатина сохранены раздельно, это не дубли. Общая стоимость до скидки 3 331,20 ₽, скидка 1,20 ₽ уже отражена в товарных суммах; второй раз не вычитается. Наличными передано и получено кассой 5 150 ₽, сдача 1 820 ₽, чистая оплата 3 330 ₽. В расходы включён один итог 3 330 ₽, не переданные наличные 5 150 ₽. НДС не начисляется: документ указывает сумму без НДС 3 330 ₽. Итог, строки, скидка, внесённые наличные и сдача не создают дополнительных расходов. Продавец сохранён под уже используемым в дашборде именем ИП Базанкова Мария Викторовна; прежние покупки не заменены. Кассир и адрес не перенесены в публичный дашборд, оригинал сохранён отдельно. Общий итог не используется как удельная цена товара."
-}
+    "documentLines": [
+      {
+        "product": "Мандарины Дар востока, с кислинкой, без косточек, 400 г",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 165.35,
+        "amount": 165.35
+      },
+      {
+        "product": "Пакет майка OZON FRESH 35+14×61",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 7.87,
+        "amount": 7.87
+      },
+      {
+        "product": "Мука Макфа пшеничная хлебопекарная, высший сорт, 2 кг",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 71,
+        "amount": 71
+      },
+      {
+        "product": "Морковь мытая, 1 кг",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 43.5,
+        "amount": 43.5
+      },
+      {
+        "product": "Дорадо потрошёная 250–500 г, Рыбастория, охлаждённая",
+        "quantity": 1,
+        "unit": "шт",
+        "unitPrice": 799.2,
+        "amount": 799.2
+      },
+      {
+        "product": "Курьерская доставка",
+        "quantity": 1,
+        "unit": "услуга",
+        "unitPrice": 145.28,
+        "amount": 145.28
+      }
+    ],
+    "unallocatedAmount": 0,
+    "source": "IMG_1207.png: Ozon, чек № 150, ФД 206150, от 2026-12-11 15:30. Полный расчёт зачётом предварительной оплаты на 1232.2 ₽. Все 6 строк сходятся с итогом; НДС и доставка входят в суммы. Новая оплата по чеку — 0 ₽. Соответствующий аванс ранее в дашборде не найден; пользователь подтвердил дату первоначальной оплаты 2026-12-11. Эта первоначальная оплата впервые учтена одной записью, сам зачёт и товарные строки отдельно расходов не создают. Способ первоначальной оплаты не сообщён. Загрузки 210/213 (ВкусВилл) и 211/212 (Ozon) побайтно повторяются: по одному документу на каждую пару. Оригиналы сохранены отдельно, реквизиты покупателя не публикуются. Итог не является ценой за единицу товара и исключён из ценового сравнения.",
+    "deliveryAmount": 145.28
+  }
 ];
   let purchases = [];
   let supplierItems = [];
@@ -8761,6 +9553,7 @@ const remainingInvoiceIds = new Set(['u15', 'u16', 'u17', 'u18', 'u19', 'u20', '
       document.getElementById('reconciliation-note').textContent += " Также по сообщению пользователя за 09.12.2026 добавлена овечья фета Фуд Сити на 1 600 ₽ одной записью. Вес и количество не сообщены, удельная цена не рассчитывается; прежняя фета за 24 ноября и группа покупок с пармезаном не изменены. Вместе с впервые учтённой оплатой ВкусВилла на 1 802 ₽ это две новые записи на 3 402 ₽, а не новая оплата по чеку зачёта. ";
       document.getElementById('reconciliation-note').textContent += " Файл 206: новый чек ВкусВилла № 12711, ФД 12711, ККМ 8506.3, от 10.12.2026 11:45 на 263,60 ₽, оплачен безналично. Четыре строки сходятся с итогом: томатная паста 64 ₽, копчёная паприка 57 ₽, лимоны 0,28 кг × 220 ₽/кг = 61,60 ₽, душистый перец 81 ₽. В расходы за 10 декабря внесён один итог 263,60 ₽, без повторного начисления оплаты, НДС и строк. Предыдущий чек зачёта № 1148 на 1 802 ₽ и покупки за 9 декабря не изменены. ";
       document.getElementById('reconciliation-note').textContent += " Файл 208: чек ИП Базанкова Мария Викторовна, продажа № 192570, от 11.12.2026 09:55, учтён за 11 декабря одной записью на 3 330 ₽. Семь товарных строк после скидок сходятся с итогом; две строки говядины на кости и две упаковки желатина сохранены раздельно. До скидки 3 331,20 ₽, скидка 1,20 ₽ уже применена; повторно её не вычитаем. Передано наличными 5 150 ₽, сдача 1 820 ₽, чистый расход 3 330 ₽. Оплата, сдача и товарные строки не начисляются сверх итога. Все прежние покупки сохранены. ";
+      document.getElementById('reconciliation-note').textContent += " По IMG_1202.png (ВкусВилл № 2972, ФД 88202, 10.12) и IMG_1207.png (Ozon № 150, ФД 206150, 11.12) подтверждён полный расчёт авансами 383 и 1 232,20 ₽. Первоначальные платежи ранее не найдены; пользователь подтвердил их даты — 10 и 11 декабря соответственно. Впервые учтено 1 615,20 ₽ двумя записями за эти даты, а новая оплата по самим чекам зачёта равна 0 ₽. Все 9 строк сходятся с итогами, доставка Ozon 145,28 ₽ уже включена. Повторные загрузки 210/213 и 211/212 не начислены. Прежние 555 записей сохранены без изменений. ";
      document.getElementById('selected-date-total').textContent = currency.format(total(filtered));
     renderSuppliers();
     tableBody.replaceChildren();
