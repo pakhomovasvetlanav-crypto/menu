@@ -365,7 +365,7 @@ a{color:inherit}
       <div class="header-right">
         <div class="header-meta">
       <div class="header-title">Меню и закупки</div>
-      <div class="header-sub">Меню: 22–26 сентября 2026 · закупки: 11 августа — 25 декабря 2026</div>
+      <div class="header-sub">Меню: 22–26 сентября 2026 · закупки: 11 августа — 29 декабря 2026</div>
         </div>
         <button class="theme-toggle" type="button" aria-label="Переключить тему" aria-pressed="false">
           <span class="theme-toggle-icon" aria-hidden="true">☀</span>
@@ -642,6 +642,11 @@ a{color:inherit}
           <h3 id="cb379-title">Счёт ИП Иванова № ЦБ-379: 9 041,60 ₽ по счёту, 9 050 ₽ оплачено наличными</h3>
           <p>Дата счёта и оплаты — 25.12.2026, фактическую сумму и наличный способ подтвердил пользователь. Строки счёта: говядина, тонкий край, 2,247 кг × 2 800 ₽/кг = 6 291,60 ₽; доставка — 1 500 ₽; филе командорского кальмара, 1 кг × 1 250 ₽/кг = 1 250 ₽. НДС уже включён в итог.</p>
           <p>В расходы включено 9 050 ₽ один раз. Разница со счётом — 8,40 ₽; её причина не установлена, по строкам она не распределена. Итог счёта, доставка и НДС отдельно не начисляются. Оплата не подтверждает получение товаров.</p>
+        </section>
+
+        <section class="reconciliation-card" id="ozon365-docs" aria-labelledby="ozon365-title">
+          <h3 id="ozon365-title">Ozon, чек № 365: предоплата 1 340 ₽ учтена один раз за 28 декабря</h3>
+          <p>Чек от 28.12.2026, 18:38, ФД 199531. По документу и безналичная предоплата — по 1 340 ₽: товарные строки и пакет — 1 200,04 ₽, доставка — 139,96 ₽. Это один платёж, а не два. Получение товаров и зачёт аванса этим чеком не подтверждаются. При подтверждённом зачёте этой предоплаты расход повторно не начисляется.</p>
         </section>
 
        <section class="procurement-layout">
@@ -10012,6 +10017,68 @@ const importedPurchases = [
       {"product": "Кальмар командорский, филе", "quantity": 1, "unit": "кг", "unitPrice": 1250, "amount": 1250}
     ], "vat22Included": 495.9, "vat10Included": 571.96,
     "source": "IMG_1299.png: счёт ИП Иванова № ЦБ-379 от 25.12.2026, итог 9 041,60 ₽. Говядина 6 291,60 ₽ + доставка 1 500 ₽ + филе кальмара 1 250 ₽ = 9 041,60 ₽. НДС 22% 495,90 ₽ и 10% 571,96 ₽ уже внутри итога. Пользователь уточнил фактическую наличную оплату 25.12.2026: 9 050 ₽. В расход внесена только оплата; разница со счётом 8,40 ₽ не выделена отдельной операцией и не распределена по строкам, её причина не установлена. Получение товара отдельно не подтверждено."
+  },
+  {
+    "id": "c564", "date": "2026-12-29", "product": "Лосось", "supplier": "Фуд Сити", "category": "Рыба и морепродукты", "price": 6200, "detailLevel": "undetailed", "sourceLabel": "Со слов пользователя", "priceComparisonEligible": false, "paymentMethod": "unknown",
+    "source": "Сообщение пользователя за 29.12.2026: Фуд Сити, лосось — 6 200 ₽ за покупку. Вес и способ оплаты не указаны; сумма не использована как цена за килограмм."
+  },
+  {
+    "id": "c565", "date": "2026-12-29", "product": "Палтус", "supplier": "Фуд Сити", "category": "Рыба и морепродукты", "price": 2700, "detailLevel": "undetailed", "sourceLabel": "Со слов пользователя", "priceComparisonEligible": false, "paymentMethod": "unknown",
+    "source": "Сообщение пользователя за 29.12.2026: Фуд Сити, палтус — 2 700 ₽ за покупку. Вес и способ оплаты не указаны; это не удельная цена."
+  },
+  {
+    "id": "c566", "date": "2026-12-29", "product": "Coca Cola", "supplier": "Фуд Сити", "category": "Напитки", "price": 1500, "detailLevel": "undetailed", "sourceLabel": "Со слов пользователя", "priceComparisonEligible": false, "paymentMethod": "unknown",
+    "source": "Сообщение пользователя за 29.12.2026: Фуд Сити, Coca Cola — 1 500 ₽ за покупку. Количество, объём и способ оплаты не указаны."
+  },
+  {
+    "id": "c567", "date": "2026-12-29", "product": "Соленья, изумрудные оливки, оливки каламата и маслины — общая сумма", "supplier": "Фуд Сити", "category": "Овощи и фрукты", "price": 3450, "detailLevel": "undetailed", "sourceLabel": "Со слов пользователя", "priceComparisonEligible": false, "paymentMethod": "unknown",
+    "source": "Сообщение пользователя за 29.12.2026: Фуд Сити, соленья, изумрудные оливки, оливки каламата и маслины — 3 450 ₽ за группу. Сумма не распределена по товарам. Количество и способ оплаты не указаны. В накладной из файла 230 перечислены овощи, фрукты, зелень и ягоды; соленья и оливки там не указаны."
+  },
+  {
+    "id": "c568", "date": "2026-12-29", "product": "Лаваш", "supplier": "Фуд Сити", "category": "Хлеб и выпечка", "price": 150, "detailLevel": "undetailed", "sourceLabel": "Со слов пользователя", "priceComparisonEligible": false, "paymentMethod": "unknown",
+    "source": "Сообщение пользователя за 29.12.2026: Фуд Сити, лаваш — 150 ₽ за покупку. Количество, вес и способ оплаты не указаны."
+  },
+  {
+    "id": "c569", "date": "2026-12-29", "product": "Язык говяжий", "supplier": "Фуд Сити", "category": "Мясо и птица", "price": 1700, "detailLevel": "undetailed", "sourceLabel": "Со слов пользователя", "priceComparisonEligible": false, "paymentMethod": "unknown",
+    "source": "Сообщение пользователя за 29.12.2026: Фуд Сити, язык говяжий — 1 700 ₽ за покупку. Вес, количество и способ оплаты не указаны."
+  },
+  {
+    "id": "c570", "date": "2026-12-29", "product": "Мякоть баранины и кости на бульон — общая сумма", "supplier": "Фуд Сити", "category": "Мясо и птица", "price": 1900, "detailLevel": "undetailed", "sourceLabel": "Со слов пользователя", "priceComparisonEligible": false, "paymentMethod": "unknown",
+    "source": "Сообщение пользователя за 29.12.2026: Фуд Сити, мякоть баранины и кости на бульон — 1 900 ₽ за группу. Сумма не распределена; вес и способ оплаты неизвестны. Накладная из файла 231 относится к курице и индейке."
+  },
+  {
+    "id": "c571", "date": "2026-12-29", "product": "Овощи, фрукты, зелень ассорти и ягоды — накладная", "supplier": "Фуд Сити", "category": "Овощи и фрукты", "price": 36500,
+    "documentTotal": 36500, "detailLevel": "undetailed", "sourceLabel": "По накладной", "priceComparisonEligible": false, "documentDateRaw": "29.12, год не заполнен", "dateBasis": "document_day_month_and_user_context", "amountBasis": "invoice_total", "paymentMethod": "unknown", "sourceDocuments": ["230-image.jpg"],
+    "source": "230-image.jpg: рукописная накладная за 29.12, год на бланке не заполнен; год 2026 и Фуд Сити — по сообщению о закупке. Итог 36 500 ₽. Указаны овощи, фрукты, зелень ассорти и ягоды без сумм и количеств по строкам. Оплата по накладной не подтверждена, её способ неизвестен. Итог учтён один раз; удельные цены неизвестны."
+  },
+  {
+    "id": "c572", "date": "2026-12-29", "product": "Курица и индейка — накладная", "supplier": "Фуд Сити", "category": "Мясо и птица", "price": 3115,
+    "documentTotal": 3115, "documentLineTotal": 3115, "detailLevel": "undetailed", "sourceLabel": "По накладной", "priceComparisonEligible": false, "documentDate": "2026-12-29", "amountBasis": "invoice_total", "paymentMethod": "unknown", "sourceDocuments": ["231-image.jpg"],
+    "documentLines": [
+      {"product": "Бед. кур.", "quantityRaw": "1,055", "unitPrice": 600, "amount": 633},
+      {"product": "Филе кур.", "quantityRaw": "0,950", "unitPrice": 600, "amount": 570},
+      {"product": "Бед. индей.", "quantityRaw": "2,390", "unitPrice": 800, "amount": 1912}
+    ],
+    "source": "231-image.jpg: рукописная накладная от 29.12.2026, Фуд Сити по сообщению о закупке. Три строки: бед. кур. 1,055 × 600 = 633 ₽; филе кур. 0,950 × 600 = 570 ₽; бед. индей. 2,390 × 800 = 1 912 ₽. Сумма строк равна итогу 3 115 ₽. Единицы количества не обозначены. Оплата не подтверждена, её способ неизвестен. Строки не прибавлены к итогу, цены не включены в справочник."
+  },
+  {
+    "id": "c573", "date": "2026-12-29", "product": "Пармезан и яйца — общая сумма", "supplier": "Фуд Сити", "category": "Прочее", "price": 1720,
+    "documentTotal": 1720, "detailLevel": "undetailed", "sourceLabel": "Оплата по QR", "priceComparisonEligible": false, "paymentMethod": "cashless", "paymentConfirmed": true, "paymentConfirmationBasis": "approved_qr_terminal_receipt", "paidCashless": 1720, "receiptNumber": "0006", "documentDate": "2026-12-29", "documentTime": "10:53", "sourceDocuments": ["232-image.jpg"],
+    "source": "232-image.jpg: терминальный чек № 0006 за 29.12.2026, 10:53, павильон А 020. Оплата 1 720 ₽ по QR одобрена. Пармезан, яйца и Фуд Сити — из сообщения пользователя; на платёжном чеке нет списка товаров и названия продавца. Банк не принят за поставщика. Сообщение и чек учтены как одна оплата, разбивки суммы и количества нет."
+  },
+  {
+    "id": "c574", "date": "2026-12-28", "product": "Предоплата Ozon по чеку № 365", "supplier": "Ozon", "legalSeller": "ООО Интернет Решения", "category": "Прочее", "price": 1340,
+    "documentTotal": 1340, "documentLineTotal": 1340, "detailLevel": "undetailed", "priceComparisonEligible": false, "paymentStage": "prepayment", "amountBasis": "fiscal_prepayment", "paymentMethod": "cashless", "paymentConfirmed": true, "paidCashless": 1340, "receiptNumber": "365", "documentDate": "2026-12-28", "documentTime": "18:38", "fiscalDocumentNumber": "199531", "sourceDocuments": ["233-IMG_1349.png"], "deliveryAmount": 139.96, "vat10Included": 108.42, "vat22Included": 26.59,
+    "documentLines": [
+      {"product": "Филе бедра индейки Пава-Пава, охлаждённое, 450 г", "quantity": 1, "unitPrice": 289.07, "amount": 289.07},
+      {"product": "Томаты черри красные на ветке, 200 г", "quantity": 1, "unitPrice": 282.37, "amount": 282.37},
+      {"product": "Тунец Капитан Вкусов, филе рубленое в натуральной заливке, 170 г", "quantity": 2, "unitPrice": 149.37, "amount": 298.74},
+      {"product": "Пакет-майка Ozon Fresh", "quantity": 1, "unitPrice": 7.5, "amount": 7.5},
+      {"product": "Соль Setra морская мелкая йодированная, 250 г", "quantity": 2, "unitPrice": 113.66, "amount": 227.32},
+      {"product": "Шпинат, 50 г", "quantity": 1, "unitPrice": 95.04, "amount": 95.04},
+      {"product": "Доставка", "quantity": 1, "unitPrice": 139.96, "amount": 139.96}
+    ],
+    "source": "IMG_1349.png (файл 233): Ozon, продавец ООО Интернет Решения, чек № 365, ФД 199531 от 28.12.2026, 18:38. «Предварительная оплата», безналичными 1 340 ₽. Товарные строки и пакет 1 200,04 ₽ + доставка 139,96 ₽ = 1 340 ₽; НДС уже включён. Учтён один аванс на дату чека; признаков зачёта нет, получение не подтверждено. При последующем зачёте этой предоплаты повторный расход не начисляется."
   }
 ];
   let purchases = [];
